@@ -571,20 +571,20 @@
       "heatAltitudeAcclimation": {
         "acclimationPercentage": 0,
         "altitudeAcclimation": 0,
-        "altitudeAcclimationDate": "2026-11-17",
-        "altitudeAcclimationLocalTimestamp": "2026-11-17T20:42:03.0",
+        "altitudeAcclimationDate": "2026-11-19",
+        "altitudeAcclimationLocalTimestamp": "2026-11-20T00:00:01.0",
         "altitudeTrend": null,
-        "calendarDate": "2026-11-17",
+        "calendarDate": "2026-11-20",
         "currentAltitude": 0,
-        "heatAcclimationDate": "2026-11-17",
-        "heatAcclimationPercentage": 81,
+        "heatAcclimationDate": "2026-11-19",
+        "heatAcclimationPercentage": 42,
         "heatTrend": "DEACCLIMATIZING",
         "previousAcclimationPercentage": 0,
         "previousAltitude": 0,
         "previousAltitudeAcclimation": 0,
-        "previousAltitudeAcclimationDate": "2026-11-17",
-        "previousHeatAcclimationDate": "2026-11-16",
-        "previousHeatAcclimationPercentage": 92
+        "previousAltitudeAcclimationDate": "2026-11-19",
+        "previousHeatAcclimationDate": "2026-11-18",
+        "previousHeatAcclimationPercentage": 55
       },
       "userId": 146756319
     },
