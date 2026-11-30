@@ -4,6 +4,180 @@ Newest entries at the top. AGENTS (Claude) appends here at the end of each revie
 
 ---
 
+## 2026-11-29 — W4 review; FTP 160 W; Base rebuilt for sub-6:30
+
+**What Enri said**
+- W4 is done.
+- The Saturday swim benchmark was skipped for a junior's graduation ceremony.
+- After this morning's FTP test, Zwift set FTP to 160 W.
+- Slight dizziness getting off the bike after the test, so the 10 min jog was skipped.
+- No breaststroke in any session this week, though Garmin logged breaststroke. Wed main set:
+  3×100 m → 1×300 m → 3×100 m. Fri: 4×200 m → 4×100 m.
+- At the review:
+  - W5 as normal: "Keep it as normal, don't reduce the time or intensity, I'm adjusting my sleep."
+  - The CSS test on Mon 7 Dec at 06:00, in place of the benchmark.
+  - Push W5 to the Garmin calendar and to Zwift.
+
+**Found**
+- **W4:** 7.5 h of the planned 9, load 867. Upper A (Tue), the swim benchmark (Sat) and the jog
+  (Sun) were missed.
+  - Thu: 30 min easy at 8:42/km, HR 147, then Legs light, 17 sets.
+  - Fri, the Zwift rehearsal: 107 W average, NP 119. The 25-min Z2 block averaged 114 W at HR 148,
+    but it swung 92–163 W from minute to minute on a hilly route.
+  - Sat: 26 min with the belt nudged from 7:50 to 7:02/km (HR 142 → 161), then 4 min at about
+    5:00/km (HR 181). Not in the plan, and the evening before the test.
+- **FTP test** (Zwift's FTP Test [Standard], 06:43, crank meter, 11 laps):
+  - 20 min at 167.9 W, so FTP is 160 W: 2.58 W/kg at 62 kg.
+  - Minute power 148–156 W for the first 5 min, 171–179 for minutes 6–9, 160–174 for 10–18, then
+    179 and 198. Halves of 162 and 174 W.
+  - HR averaged 163, then 182; max 192, above Garmin's cycling max of 188. Cadence 76–84.
+  - It started at about 153 W, 13 W above the plan's 140, and the +25 W step at minute 6 held.
+    Clean and negative-split.
+  - Garmin still has 155 W (3 Nov) in `raw/profile.json`.
+- **Dizziness:** the cool-down was 5 min at 50–94 W, and HR was 144 when the pedalling stopped.
+  Stopping hard exercise lets blood pool in the legs, and standing still makes it worse. The fix
+  is easy movement first, fluids, and sitting down (Cleveland Clinic, Harvard Health).
+- **Swim** (50 m pool, manual laps; * = rebuilt from a missed or split length):
+  - Wed 25: warm-up 200 m at 3:02/100. The 100s went 2:30, 2:41*, 2:44, 2:42, 2:56 and 2:41* on
+    about 40 s, with the 300 m continuous in 8:19 (2:46/100) in the middle. Cool-down 200 at 3:00.
+  - Fri 27: warm-up 200 at 2:49. The 200s went 2:27–2:35* (a 17 s stop after 150 m), 2:45, 2:57
+    and 2:45 /100, on about 1 min. The 100s went 2:38*, 3:02, 2:47 and 2:35. One lap (109 s,
+    1 length) is unclear and left out.
+  - Against 7 Nov (425 m continuous at 3:01/100, 25 m pool): about 15 s/100 faster, and in the
+    longer pool.
+  - The watch labels the freestyle as breaststroke, at 16–19 strokes a minute.
+    - 14 Nov had the same, so the 8 Nov reading ("the watch doesn't count freestyle") was wrong:
+      it counts the lengths and mislabels the stroke.
+    - The 14 Nov swim also ends with a 600 m "drill" lap in 12 s: 1.82 km in the table, about
+      1.2 km swum.
+- **Recovery:**
+  - 7-day HRV 45, 44, 44, 43, 43, 43, 42, 42 and 44 from 21 to 29 Nov, under that day's floor
+    (45–46) every day: 9 days.
+  - Nightly HRV over W4: 46, 46, 48, 41, 41, 38, 47. The baseline drifted from 46–62 (9 Nov) to
+    45–58.
+  - Sleep averaged 5.9 h: 5.2, 4.5, 6.8, 6.6, 4.6, 6.4 and 7.1. Readiness 5, 5, 46, 38, 22, 23, 44.
+  - The load was low: ACWR 0.8–0.9, training status PRODUCTIVE. Sleep, not load, is the likely
+    cause.
+- **Zones:** 67 % of W4's run time in Z0–2: Thursday 98 %, Saturday 35 %.
+- **Run zones moved:** Garmin's are now Z2 142–155, Z3 156–170, Z4 171–184 (resting HR 54),
+  against the 143–157 in `PLAN.md`.
+- **Hours:** 13.8, 10.4, 8.1 and 7.5 h in W1–W4. W5's 13.5 h is back at the W1 level.
+- **Zwift** runs on this Mac. Its custom-workouts folder holds Enri's own `.zwo` from 24 Nov, with
+  power as a share of FTP.
+- **Garmin calendar:** a third-party app, TRIwGPT, scheduled 10 workouts for 30 Nov – 6 Dec on
+  28 Nov ("Easy Aerobic Ride", "Long Easy Run" and others). Enri chose to unschedule them, and the
+  10 templates stay in the library.
+
+**Guardrails**
+- **FTP gate:** 7-day HRV was 44 against the 45 floor, tripped by 1 ms. Sleep (7.1 h) and
+  readiness (44) cleared. The test went ahead. A test ridden under-recovered can only understate
+  FTP, so 160 W stands.
+- **Sustained strain:** 7-day HRV under the floor for 9 days, through the recovery week. The rule
+  says to start the recovery week now and shift the block by a week.
+- **HRV under the floor for 3+ days:** fires too, so the next quality session would go easy and the
+  gym would drop to 2 sets.
+- **Enri kept W5 as written** on both: "Keep it as normal, don't reduce the time or intensity, I'm
+  adjusting my sleep."
+  - The override covers W5. The guardrails are back in force from the 6 Dec review. If 7-day HRV
+    is still under the floor then, it gets raised once.
+  - The short-night rule wasn't waived: under 5 h before the Sunday ride or the Monday swim, that
+    session goes easy and shorter.
+- **Zones:** 67 % in Z0–2 against 75 %, over two runs.
+
+**Agreed**
+- **FTP 160 W.** The bike zones are rebuilt: Z2 90–120 W, tempo 122–139, sweet spot 141–149,
+  threshold 152–160, race power 115–122.
+- **The CSS test replaces the benchmark:** Mon 7 Dec, 06:00, 25 m pool. Its precondition, 400 m
+  continuous, was met on 7 Nov.
+- **Base rebuilt for sub-6:30** (`PLAN.md`):
+  - **The week:** the 23–24 Nov trainer rules (Tuesday bike quality at 19:00 on Zwift plus a short
+    run; Legs on Wednesday at 06:30), and the Friday ride moves onto Zwift at 06:30. Two early
+    starts a week, Sunday and Monday. Road practice on the bars is on Sundays, plus an optional
+    outdoor Friday from W8.
+  - **Base 1:** tempo 3×10 → 3×12 → 3×15 min at 80–84 %, 85–90 rpm; Friday Z2 at 68 %; a 60 min
+    Monday swim with a continuous swim of 500 → 650 m.
+  - **Base 2:**
+    - sweet spot 3×12 → 3×15 → 2×20 min
+    - long rides with 2×10 → 2×15 → 2×20 min at 76–80 % on the bars
+    - CSS sets, and a continuous swim of 900 → 1,200 m
+    - the 4th swim, Thursday at 07:00, only if the W8 review finds 7-day sleep ≥ 6.5 h and HRV
+      over the floor
+    - W9 and W10 gain 0.5 h each
+  - **Swim milestones** move forward and onto Mondays: 800 m on 21 Dec, 1,200 m on 11 Jan, 1,500 m
+    on 15 Feb, 2,000 m on 1 Mar. Every dated swim goes in the Monday own swim, including the CSS
+    tests on 7 Dec, 18 Jan and 8 Mar. In W12 and W19 the CSS test (Mon) and the FTP test (Tue)
+    fall on back-to-back days.
+  - **Run caps:** easy at HR ≤ 155, long runs at 150–155, matching Garmin's Z2 and the zones
+    guardrail.
+  - **Cool-down rule:** at least 10 min of easy spinning, until HR is about 120, before stopping;
+    3 min before a brick run.
+  - **The guardrail floor** is that day's `hrv_baseline_low`, not a fixed number.
+- **Delivery:** trainer rides as `.zwo` files in Zwift's custom-workouts folder; outdoor rides,
+  runs, swims and the gym on the Garmin calendar.
+- **`ATHLETE.md`:** the freestyle lessons and the watch's labels, 7 Nov's 425 m, the block, the
+  week, FTP 160 and the dizziness.
+- **`CLAUDE.md`:** swim stroke labels and phantom lengths.
+
+**Dropped**
+- the Tue 04:45 outdoor ride and Tue-evening Legs (by the trainer rules)
+- the Fri 04:45 outdoor ride
+- the Saturday-dated swims, and the "Monday swim 30 min easy" rule that went with them (kept for
+  the 3 Apr and 17 Apr swims)
+- the Base 1 swim of 12–16×50 → 6×100, and the 400 m milestone on 26 Dec
+- the 200 m breaststroke benchmark
+
+**Pushed** (29 Nov, as agreed)
+
+| Date | Garmin calendar | Zwift, Custom Workouts |
+|---|---|---|
+| Mon 30 | Swim · 6×100 + 500 continuous (new), Strength · Upper A (new) | |
+| Tue 1 | Run · Brick 10' (new) | Ride - 3x10' tempo + spin-ups (new) |
+| Wed 2 | Strength · Legs (new) | |
+| Thu 3 | Run · 8× bridge hills (new) | |
+| Fri 4 | | Ride - Z2 60' (new) |
+| Sat 5 | Run · LR 13 km (new), Strength · Upper B (new) | |
+| Sun 6 | Ride · Long 2:15 Z2 (new), Run · Brick 10' | |
+
+- **The three gym workouts** are the full `PLAN.md` tables in straight sets: one group per
+  exercise, with lap-button rests. Reps are the top of each range, with the range in the step note.
+- **Substitutions** (Garmin's catalogue):
+  - The Copenhagen plank isn't in it, so Legs uses Side Plank with Feet on Bench, with the
+    `PLAN.md` name in the note.
+  - Pec deck or cable fly is Cable Crossover.
+  - The squat is Goblet Squat while it's being learnt.
+- **The own swim** ends its continuous 500 m on the lap button, so a missed length can't end it
+  early.
+- **Targets:** Garmin workouts carry HR targets only (floor 100). The watts are in the notes until
+  every device has 160 W.
+- **The `.zwo` files** are ASCII, so Zwift shows the names. Tempo is at 0.80 of FTP and Z2 at 0.68.
+  The tempo file ends with 3 min easy before the brick; the Z2 file with 10 min.
+- **Read back:** one calendar entry per planned item, and nothing else in W5. TRIwGPT's 10 entries
+  were unscheduled by their calendar ids, picked by `workoutProvider`.
+
+**Next**
+- **Before Tue 1:** set FTP to 160 W on Garmin Connect, the Edge and the watch. Optionally, the
+  cycling max HR to 192.
+- **Open Zwift → Workouts → Custom Workouts** and check that both rides appear.
+- **Mon 30:** weigh in.
+- **All week:** the lights-out times, and the short-night rule before the Sunday ride and the
+  Monday swim.
+- **W5 review, 6 Dec:**
+  - 7-day HRV against the floor, with the guardrails back in force
+  - sleep, the first full gym week, and the Saturday aerobic read
+  - push W6, with the CSS test on Mon 7 Dec
+- **The week file** `plan/2026-11-30.json` waits for the app's week-file schema, which is built
+  first in implementation plan v5. Neither exists yet.
+- **Still open:**
+  - the outer heel of the shoes (~590 km)
+  - TRIwGPT: if it pushes workouts again, disconnect it in Garmin Connect's connected apps
+  - clip-ons, or a cockpit swap, by mid-December
+
+**Sources**
+- [Cleveland Clinic: why you get dizzy after exercise or standing up quickly](https://health.clevelandclinic.org/get-dizzy-exercise-stand-quickly/)
+- [Harvard Health: exercising with low blood pressure](https://www.health.harvard.edu/heart-health/exercising-with-low-blood-pressure-advice-and-precautions)
+
+---
+
 ## 2026-11-24 — First trainer rides on Zwift; Upper A skipped; FTP test on Zwift
 
 **What Enri said**

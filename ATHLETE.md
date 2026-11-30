@@ -19,8 +19,14 @@
   - Freestyle: 50–200 m continuous on 28th October 2026.
   - 30th October 2026: two 400 m ladders with 30 s rests, 12:14 and 10:00. Each 100 m held more
     freestyle than the last, from 25 m to the full 100 m, and the rest was breaststroke.
-  - Lessons every Wednesday and Friday evening in a 50 m pool, about 1 h away by motorbike. The
-    breaststroke lengths in lesson data are the coach's warm-up, cool-down and drills.
+  - 7th November 2026: 425 m of continuous freestyle in the 25 m pool, about 3:01/100 m.
+  - Lessons every Wednesday and Friday evening in a 50 m pool, about 1 h away by motorbike.
+  - Since 25th November 2026 the lessons are all freestyle, main sets included. On 25th November:
+    300 m continuous in 8:19 (2:46/100 m), and 100s at 2:30–2:56. On 27th November: 4×200 m at
+    2:27–2:57/100 m and 4×100 m at 2:35–3:02.
+  - The watch logs most of this freestyle as breaststroke, in both pools: the lengths and the
+    manual laps are right, the stroke label is not. Lesson "breaststroke" before 25th November was
+    read as the coach's warm-up, cool-down and drills; some of it may have been freestyle too.
   - Own swims are in a 25 m pool 15 min from home by motorbike, at 06:00 to stay out of the sun.
   - The 30th October lesson was logged in drill mode, so more of it got counted: 2.1 km, against
     0.15–1 km in earlier lessons. Part of that jump is logging, not volume.
@@ -59,9 +65,8 @@
 
 ## Current block
 - **A race:** Ironman 70.3 Da Nang
-- **Phase:** W4, recover and test, to 29th November: the swim benchmark on the 28th and the FTP
-  test on the 29th. Base 1 from 30th November, with the Base weeks rebuilt for sub-6:30 at the W4
-  review on 29th November. Calendar and sessions in `PLAN.md`.
+- **Phase:** Base 1 from 30th November (W5–W7), with the Base weeks rebuilt for sub-6:30 at the
+  W4 review on 29th November. Calendar and sessions in `PLAN.md`.
 - **Weekly hours available:** 12+ (swim, bike, run, long run, long ride, brick, gym)
 - **Weekly hours target:**
   - Base: 13.5–15 h.
@@ -83,21 +88,22 @@
 ## Weekly schedule
 Trains every day. Only the swim lessons are fixed; the rest can move to fit the training plan.
 The week follows `PLAN.md`, which holds the sessions. This is its shape from 30th November.
-W4, to 29th November, has its own days in `PLAN.md`.
 
 | Day | Morning | Evening |
 |---|---|---|
 | Monday | own swim, 06:00 | gym: Upper A |
-| Tuesday | bike quality | gym: Legs |
-| Wednesday | — | swim lesson (fixed) |
+| Tuesday | sleep in | bike quality on Zwift, ~19:00, then a short run |
+| Wednesday | gym: Legs, 06:30 | swim lesson (fixed) |
 | Thursday | sleep in | run quality |
-| Friday | easy ride | swim lesson (fixed) |
+| Friday | easy ride on Zwift, ~06:30 | swim lesson (fixed) |
 | Saturday | long run | gym: Upper B |
 | Sunday | long ride + brick run | nap |
 
 - Badminton is paused until after 9th May 2027. It was on Monday, 19:00–21:00.
-- Four early starts a week: Sunday, Monday, Tuesday and Friday. Never on the morning after a
-  lesson night. Sunday lights-out is 21:30 for the Monday swim.
+- Two early starts a week: Sunday and Monday. Never on the morning after a lesson night. Sunday
+  lights-out is 21:30 for the Monday swim.
+- Since 29th November the Tuesday and Friday rides are on the trainer, to protect sleep. Sleep
+  averaged 5.9 h a night in the week to 29th November.
 
 Time constraints:
 - **Rides:** 04:00–06:30. Fewer vehicles, less dust and fewer people, so the ride is about
@@ -112,8 +118,9 @@ Garmin is the source of truth. `raw/profile.json` holds the current HR zones per
 zones, lactate threshold and FTP, refreshed on every sync. They are not copied here, because
 copies go stale.
 
-Not tested yet: bike FTP and swim CSS. Garmin's FTP left its 200 W placeholder on 25th October
-2026, the day of the 150 km ride, but not from a test.
+- **Bike FTP: 160 W**, tested on 29th November 2026 with Zwift's FTP Test [Standard]: 167.9 W for
+  20 min, on the crank meter. Zwift set 160 W itself; Garmin still had its 155 W estimate that day.
+- **Swim CSS:** not tested yet. The first test is on 7th December 2026.
 
 ## Injury history and constraints
 - No diagnosed injuries so far (22nd November 2026).
@@ -127,6 +134,9 @@ Not tested yet: bike FTP and swim CSS. Garmin's FTP left its 200 W placeholder o
     after the finish. Almost gone by the evening, and pain-free on stairs by 24th November.
 - Cramps: in the 18th October half marathon (see Race history). None in the 22nd November half,
   run at an even, HR-capped effort.
+- Dizziness: slight, getting off the bike after the 29th November FTP test, after a 5-min
+  cool-down that ended with HR at 144. The jog after it was skipped. Since then, trainer rides end
+  with at least 10 min of easy spinning before stopping.
 
 ## Equipments
 
