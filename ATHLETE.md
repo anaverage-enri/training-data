@@ -24,10 +24,15 @@
   - Since 25th November 2026 the lessons are all freestyle, main sets included. On 25th November:
     300 m continuous in 8:19 (2:46/100 m), and 100s at 2:30–2:56. On 27th November: 4×200 m at
     2:27–2:57/100 m and 4×100 m at 2:35–3:02.
+  - 30th November 2026, in the 25 m pool: 6×100 m at 2:39–2:50 on 30 s rest, then 500 m
+    continuous in 14:36 (2:55/100 m) at 3/10. Felt it could go much further; the walls give a
+    breath at every turn.
   - The watch logs most of this freestyle as breaststroke, in both pools: the lengths and the
     manual laps are right, the stroke label is not. Lesson "breaststroke" before 25th November was
     read as the coach's warm-up, cool-down and drills; some of it may have been freestyle too.
-  - Own swims are in a 25 m pool 15 min from home by motorbike, at 06:00 to stay out of the sun.
+  - Own swims are in a 25 m pool 15 min from home by motorbike. Morning swims start early to stay
+    out of the sun. The pool is cleaned on Monday mornings, so from 7th December 2026 the Monday
+    swim is at 16:30–17:00, ending work early (30th November 2026).
   - The 30th October lesson was logged in drill mode, so more of it got counted: 2.1 km, against
     0.15–1 km in earlier lessons. Part of that jump is logging, not volume.
   - One open-water swim so far: 500 m at Quy Nhơn, 12th August 2026.
@@ -87,11 +92,11 @@
 
 ## Weekly schedule
 Trains every day. Only the swim lessons are fixed; the rest can move to fit the training plan.
-The week follows `PLAN.md`, which holds the sessions. This is its shape from 30th November.
+The week follows `PLAN.md`, which holds the sessions. This is its shape from 7th December.
 
 | Day | Morning | Evening |
 |---|---|---|
-| Monday | own swim, 06:00 | gym: Upper A |
+| Monday | gym: Upper A, 06:30 | own swim, 16:30–17:00 |
 | Tuesday | sleep in | bike quality on Zwift, ~19:00, then a short run |
 | Wednesday | gym: Legs, 06:30 | swim lesson (fixed) |
 | Thursday | sleep in | run quality |
@@ -100,8 +105,8 @@ The week follows `PLAN.md`, which holds the sessions. This is its shape from 30t
 | Sunday | long ride + brick run | nap |
 
 - Badminton is paused until after 9th May 2027. It was on Monday, 19:00–21:00.
-- Two early starts a week: Sunday and Monday. Never on the morning after a lesson night. Sunday
-  lights-out is 21:30 for the Monday swim.
+- One early start a week: Sunday's 04:30 ride. Never on the morning after a lesson night. Sunday
+  lights-out stays 21:30, the catch-up night after the short Saturday one.
 - Since 29th November the Tuesday and Friday rides are on the trainer, to protect sleep. Sleep
   averaged 5.9 h a night in the week to 29th November.
 

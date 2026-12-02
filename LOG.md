@@ -4,6 +4,72 @@ Newest entries at the top. AGENTS (Claude) appends here at the end of each revie
 
 ---
 
+## 2026-11-30 — Own swim: 500 m continuous; the Monday swim moves to the afternoon
+
+**What Enri said**
+- The 25 m pool is cleaned on Monday mornings. The staff let Enri swim this morning, but from now
+  on Monday's swim and gym swap.
+- After the 500 m: "I think I could keep going for a lot more (maybe due to the shorter 25m pool
+  where I have 1-2s breather at every wall push-off/touch turn)".
+- The first drill was skipped: a bumped watch button made the 3 s lap. The drills were 50 m kick,
+  50 m kick and 50 m side kick.
+- At the review:
+  - The Monday swim at about 16:30 or 17:00, ending work early.
+  - Upper A on dated-swim Mondays: "As normal, but I'll reduce the weight during sets."
+  - The continuous swims a step earlier, with no rest at the walls.
+
+**Found**
+- **The swim** (25 m pool, 06:38, manual laps): 1.55 km in 51.8 min. The table's 1.6 km counts
+  the 3 s lap.
+  - Warm-up 200 m in 6:12 (3:06/100). Kick 50s in 1:52, 1:44 and 2:11.
+  - 6×100 on 30 s: 2:47, 2:39, 2:49, 2:47, 2:40 and 2:50, average 2:45. That's the fast end of
+    the 2:45–2:55 band, with two under it. Lap HR 135 → 150.
+  - 500 m continuous in 14:36 (2:55/100): 100s of 2:55, 2:53, 2:50, 2:58 and 3:00, lengths of
+    40–47 s. HR 143 average, 155 max, below the last of the 100s.
+  - After 26 s at the wall, the cool-down 100 went 2:51, faster than the 500's average.
+  - RPE 3/10, feel strong.
+  - The watch labelled every length breaststroke. Logged as freestyle apart from the kick.
+  - Against 7 Nov (425 m at 3:01/100, same pool): 75 m further and 6 s/100 faster, at an easy
+    effort.
+- **The walls:** 19 turns in the 500 m, each a breath and a push-off. The sea has neither, and
+  adds sighting and chop. Still, the 50 m pool, with half the walls, gave 300 m continuous at 2:46
+  on 25 Nov. Distance is no longer the limit; pace is: sub-6:30 needs CSS ≤ 2:15.
+- **Recovery:** slept 5.4 h, over the 5 h short-night line, so the swim as written was right.
+  Readiness 35. No weigh-in in Garmin today.
+
+**Agreed**
+- **Monday from 7 Dec:** Upper A at 06:30, the own swim at 16:30–17:00 (25 m pool, 60–75 min).
+  - One early start a week now: Sunday's 04:30 ride. Sunday lights-out stays 21:30, as the
+    catch-up night.
+  - The swims fall on Mon/Wed/Fri, about 48 h apart. The swim comes about 9 h after Upper A, so it
+    isn't fully fresh.
+- **Dated-swim Mondays** (the CSS tests on 7 Dec, 18 Jan and 8 Mar; the milestones on 21 Dec,
+  11 Jan, 15 Feb and 1 Mar): Upper A as written, with lighter weights. About one step down on each
+  lift is the guide.
+- **Continuous swims, a step earlier:**
+  - W7 (14 Dec): 800 m, was 650.
+  - Milestones: 1,000 m on 21 Dec, 1,500 m on 11 Jan, 2,000 m on 15 Feb, and 2,000 m without
+    push-offs, sighting every 6–8 strokes, on 1 Mar. They were 800, 1,200, 1,500 and 2,000 m.
+  - Base 2: 1,000 m continuous in W9 and W10 beside the 8×100, about 75 min.
+  - From W7, touch-and-go turns: one breath, no hanging on the wall.
+  - On a milestone Monday, the milestone replaces the 100s.
+  - The 7 Dec CSS test confirms the ladder.
+- **Docs:** `PLAN.md` (the week, the gym, the phase cells, the milestones, the season table, the CSS
+  slot), `ATHLETE.md` (the pool, the schedule, the 30 Nov swim) and `CLAUDE.md` (the phantom drill
+  lap).
+
+**Dropped**
+- the Monday 06:00 swim and its 05:20 alarm
+- Base 2's 900 → 1,000 → 1,200 m and Build's 1,300 m start
+
+**Next**
+- **Tonight:** Upper A as planned. The swap starts on Mon 7 Dec.
+- **W5 review, 6 Dec:** push W6 with Upper A on Monday morning at lighter weights and the CSS test
+  at 16:30–17:00. The calendar holds dates only, so W5 needs no change.
+- **Weigh in** in Garmin Connect.
+
+---
+
 ## 2026-11-29 — W4 review; FTP 160 W; Base rebuilt for sub-6:30
 
 **What Enri said**

@@ -85,8 +85,9 @@ value. It does not mean zero.
 - Swim strokes are unreliable: the watch labels most of my freestyle as breaststroke, in both
   pools. The 25 and 27 Nov 2026 lessons were all freestyle; for any other session, ask me what the
   set was. The lengths and my manual laps are right, so take the stroke from what I say. Drill-mode lengths share one time across their lap.
-  Watch for phantom lengths: a 10–60 s "length" with few strokes, or the 600 m lap in 12 s that
-  ends the 14 Nov swim (1.82 km in the table, about 1.2 km swum).
+  Watch for phantom lengths: a 10–60 s "length" with few strokes, or a drill lap far too fast to
+  be real: the 600 m in 12 s that ends the 14 Nov swim (1.82 km in the table, about 1.2 km swum),
+  or the 50 m in 3 s from a bumped button on 30 Nov (1.6 km in the table, 1.55 km swum).
 - `rpe` is my rating on Garmin's 10–100 scale (30 means 3/10). `feel` runs 0 very weak, 25 weak,
   50 normal, 75 strong, 100 very strong.
 - `weather_*` is the weather-station reading at the start. It is blank for indoor sessions.

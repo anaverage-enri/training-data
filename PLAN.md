@@ -155,17 +155,17 @@ for the headwind, the bridges and the U-turns.
 | 5 | 30 Nov | Base 1 | 13.5 | 2:15 + 10 | 13 km | |
 | 6 | 7 Dec | Base 1 | 14 | 2:30 + 10 | 14 km | Mon 7: CSS test |
 | 7 | 14 Dec | Base 1 | 14.5 | 2:45 + 10 | 15 km | Sun 20: aero bars on (target) |
-| 8 | 21 Dec | Recovery | 9 | 2:00 easy | 10 km | Mon 21: 800 m continuous |
+| 8 | 21 Dec | Recovery | 9 | 2:00 easy | 10 km | Mon 21: 1,000 m continuous |
 | 9 | 28 Dec | Base 2 | 14.5 | 2:45 + 15, 2×10 min at 76–80 % | 15 km | Fri 1 Jan: 2:00 ride; Thu swim if cleared |
 | 10 | 4 Jan | Base 2 | 15 | 3:00 + 15, 2×15 min at 76–80 % | 16 km | |
-| 11 | 11 Jan | Base 2 | 15 | 3:00 + 15, 2×20 min at 76–80 % | 16 km | Mon 11: 1,200 m continuous |
+| 11 | 11 Jan | Base 2 | 15 | 3:00 + 15, 2×20 min at 76–80 % | 16 km | Mon 11: 1,500 m continuous |
 | 12 | 18 Jan | Recovery + tests | 9.5 | Sun 24: **sea trip 1** + 1:30 easy | 10 km | Mon 18 CSS, Tue 19 FTP |
 | 13 | 25 Jan | Build | 14.5 | 3:15 + 20, 2×30 min race power | 17 km, last 3 at 70.3 effort | |
 | 14 | 1 Feb | Build / Tết | 13 | Fri 5 (holiday): 3:15 + 20 | Thu 4 (holiday): 17 km | Sat 6–Sun 7: family |
 | 15 | 8 Feb | Tết recovery | 8.5 | Tue 9 (holiday): 2:00; Sun 14: 2:30 | Sat 13: 12 km | holiday to Wed 10 |
-| 16 | 15 Feb | Build | 14.5 | 3:15 + 20, 2×40 min race power | 17 km, last 4 at 70.3 | Mon 15: 1,500 m continuous |
+| 16 | 15 Feb | Build | 14.5 | 3:15 + 20, 2×40 min race power | 17 km, last 4 at 70.3 | Mon 15: 2,000 m continuous |
 | 17 | 22 Feb | Build | 15 | 3:30 + 25, 3×30 min race power | 18 km, last 5 at 70.3 | |
-| 18 | 1 Mar | Build | 15.5 | 3:30 + 30, 2×45 min race power | 18 km, 3×3 km at 70.3 | Mon 1: 2,000 m continuous |
+| 18 | 1 Mar | Build | 15.5 | 3:30 + 30, 2×45 min race power | 18 km, 3×3 km at 70.3 | Mon 1: 2,000 m, no push-offs |
 | 19 | 8 Mar | Recovery + tests | 9.5 | Sun 14: **sea trip 2** + 2:00 on the coast | 10 km | Mon 8 CSS, Tue 9 FTP, **swim decision** |
 | 20 | 15 Mar | Specific | 14.5 | 3:30 + 30, 90 min race power | 18 km, last 6 at 70.3 | |
 | 21 | 22 Mar | Specific | 15 | 3:45 + 40, 2×50 min race power | 18 km (19 if all green) | |
@@ -196,11 +196,12 @@ for the headwind, the bridges and the U-turns.
 
 ## The week
 
-The week from 30 Nov, rebuilt at the W4 review.
+The week from 30 Nov, rebuilt at the W4 review. Monday's two sessions swap from 7 Dec, because
+the pool is cleaned on Monday mornings (30 Nov).
 
 | Day | Morning | Evening | Lights-out |
 |---|---|---|---|
-| Mon | **own swim**, 06:00, 25 m pool, 60 min | **gym: Upper A**, in the old badminton slot | 22:30 |
+| Mon | **gym: Upper A**, 06:30 | **own swim**, 16:30–17:00, 25 m pool, 60–75 min | 22:30 |
 | Tue | sleep in | **bike quality** on Zwift at ~19:00, then a 10–15 min run straight off | 22:30 |
 | Wed | **gym: Legs**, 06:30–07:30 | swim lesson | ~23:00 |
 | Thu | sleep in; from W9, an optional easy swim at 07:00 | **run quality** at ~18:30 | 22:30 |
@@ -208,23 +209,25 @@ The week from 30 Nov, rebuilt at the W4 review.
 | Sat | **long run**, from ~06:30 | **gym: Upper B**, in the afternoon | 21:30 |
 | Sun | **long ride** from 04:30 + brick run | 20–30 min nap, before 15:00 | 21:30 |
 
-- Two early starts a week: Sunday and Monday. Every other morning starts at about 06:00 or later,
-  and there is never an early start the morning after a lesson night.
+- One early start a week: Sunday's 04:30 ride. Every other morning starts at about 06:00 or
+  later, and there is never an early start the morning after a lesson night. From 7 Dec, Monday
+  starts with the gym at 06:30, like Wednesday.
 - Sleep is what held recovery back in W4 (5.9 h a night, with HRV under the floor), so the
   Tuesday and Friday rides are on the trainer. The cost is one outdoor ride a week: road practice
   on the aero bars happens on Sundays, plus an optional outdoor Friday from W8.
-- The lights-out times are part of the plan. The early starts only work with them.
+- The lights-out times are part of the plan. The early start only works with them.
 - There is no Wednesday run because the lesson takes the evening.
 - The Saturday run starts at 06:30 rather than mid-morning to keep the time in the heat down.
-- The own swim is Monday at 06:00, out of the sun, at the 25 m pool 15 min from home. With the
-  two lessons the swims fall Mon/Wed/Fri, one every 2–2.5 days, rather than three in about 3 days
-  and then none for 4. The dated swims (milestones and CSS tests) go in this slot.
+- The own swim is Monday at 16:30–17:00 from 7 Dec, at the 25 m pool 15 min from home. Enri ends
+  work early for it. The pool is cleaned on Monday mornings (30 Nov), so the 06:00 slot is gone.
+  With the two lessons the swims fall Mon/Wed/Fri, all late in the day: about 48 h apart, and
+  3 days over the weekend, rather than three in about 3 days and then none for 4. The dated swims
+  (milestones and CSS tests) go in this slot.
 - **The 4th swim**, from W9: Thursday at 07:00, 30–40 min of easy technique (drills from the
   lessons and easy freestyle). It starts only if the W8 review finds 7-day sleep of at least 6.5 h
   and 7-day HRV over the floor.
-- Sunday lights-out is 21:30 for that swim. An alarm at about 05:20 still leaves about 8 h in
-  bed, so Sunday night stays the catch-up night after the short Saturday one. Keep the Sunday nap
-  before 15:00.
+- Sunday lights-out stays 21:30: the catch-up night after the short Saturday one, with about
+  8.5 h in bed before the Monday gym. Keep the Sunday nap before 15:00.
 - If the feels-like temperature is above 35 °C at 18:30, start Thursday's run at 19:30 and cut
   the hard part by a third.
 - Badminton pauses until after 9 May. It was the one high-impact, side-to-side, Z4–Z5 session of
@@ -235,11 +238,13 @@ The week from 30 Nov, rebuilt at the W4 review.
   - The lesson that evening works the arms.
   - Thursday's run is about 35 h later, and Saturday's long run 3 days later.
   - No leg session falls on the evening before a key session.
-- **Upper A on Monday evening.** The legs rest after the long ride, Tuesday's ride is untouched,
-  and the Wednesday lesson is 48 h later. The 06:00 swim comes about 13 h earlier, so the swim
-  is done fresh.
+- **Upper A on Monday morning, 06:30, from 7 Dec** (it was Monday evening until 30 Nov). The legs
+  rest after the long ride, Tuesday's ride is untouched, and the Wednesday lesson is about
+  2.5 days later. The own swim comes about 9 h after it, so the swim isn't fully fresh. On a
+  dated-swim Monday, Upper A runs with lighter weights (see **Swim milestones**).
 - **Upper B on Saturday afternoon.**
-  - The next lesson is 4 days later, and the Monday swim about 40 h later.
+  - The next lesson is 4 days later. From 7 Dec, Upper A is about 40 h later and the Monday swim
+    about 50 h later.
   - Sunday's ride is untouched.
   - Skip it when the Saturday holds a sea trip, a simulation or family time.
 - **Saturday night is the risk.** Before the plan, it averaged 4.2 h ahead of the Sunday long
@@ -291,9 +296,9 @@ Z4 171–184.
 
 | Phase | Tue bike quality | Fri ride | Thu run quality (by HR in heat) | Mon own swim | Gym |
 |---|---|---|---|---|---|
-| Base 1, W5–7 | 1:15 on Zwift: tempo 3×10 → 3×12 → 3×15 min at 80–84 % (128–135 W), 85–90 rpm, + 6×1 min spin-ups; a 10 min run straight off | 1:00 Z2 on Zwift at about 68 % (109 W), 85–90 rpm | 8×30–45 s uphill on bridge ramps; W7 6×2 min at 10K effort | 60 min: 200 easy, 4×50 drill, 6×100 steady, then one continuous swim: 500 m in W5, the CSS test in W6, 650 m in W7 | Upper A 45 min + Legs 50–55 (moderate loads) + Upper B 45 |
-| Base 2, W9–11 | 1:30 on Zwift: sweet spot 3×12 → 3×15 → 2×20 min at 88–93 % (141–149 W); a 15 min run straight off | 1:00–1:15 Z2 on the bars, on Zwift or outdoors | 3×8 → 3×10 → 4×10 min at HR 173–180 | 8×100 m at CSS + 5 s; continuous 900 → 1,000 → 1,200 m. Plus the Thursday swim if the W8 review clears it | Upper A 45 + Legs 55 (add pogo hops and A-skips) + Upper B 45 |
-| Build, W13–18 | 1:30: threshold 4×8 → 3×10 → 2×15 → 2×20 min | 1:15 with 2×15 min at race power | tempo 2×15 → 25 → 30 min at HR 170–178; every other week 5×1 km at 10K effort | CSS sets 8–10×100 m at CSS + 5 s; 3×400 m with sighting; continuous 1,300 → 2,000 m | Upper A 45 + Legs 35 (squat and RDL 3×5–6, the rest at 2 sets) + Upper B 30 (2 sets) |
+| Base 1, W5–7 | 1:15 on Zwift: tempo 3×10 → 3×12 → 3×15 min at 80–84 % (128–135 W), 85–90 rpm, + 6×1 min spin-ups; a 10 min run straight off | 1:00 Z2 on Zwift at about 68 % (109 W), 85–90 rpm | 8×30–45 s uphill on bridge ramps; W7 6×2 min at 10K effort | 60–65 min: 200 easy, 4×50 drill, 6×100 steady, then one continuous swim: 500 m in W5, the CSS test in W6, 800 m in W7 | Upper A 45 min + Legs 50–55 (moderate loads) + Upper B 45 |
+| Base 2, W9–11 | 1:30 on Zwift: sweet spot 3×12 → 3×15 → 2×20 min at 88–93 % (141–149 W); a 15 min run straight off | 1:00–1:15 Z2 on the bars, on Zwift or outdoors | 3×8 → 3×10 → 4×10 min at HR 173–180 | about 75 min: 8×100 m at CSS + 5 s; continuous 1,000 m in W9 and W10, then the 1,500 m milestone on 11 Jan. Plus the Thursday swim if the W8 review clears it | Upper A 45 + Legs 55 (add pogo hops and A-skips) + Upper B 45 |
+| Build, W13–18 | 1:30: threshold 4×8 → 3×10 → 2×15 → 2×20 min | 1:15 with 2×15 min at race power | tempo 2×15 → 25 → 30 min at HR 170–178; every other week 5×1 km at 10K effort | CSS sets 8–10×100 m at CSS + 5 s; 3×400 m with sighting; continuous 1,500 → 2,000 m: the 2,000 m milestone on 15 Feb, then 2,000 m without push-offs on 1 Mar | Upper A 45 + Legs 35 (squat and RDL 3×5–6, the rest at 2 sets) + Upper B 30 (2 sets) |
 | Specific, W20–25 | 1:30: 3×20 min at race power + 5×1 min at 110 % for the bridges | 1:15–1:30 with 30 min at race power | 30–40 min at 70.3 effort, or 3×10 min at threshold | 2,000 m continuous with sighting; 4×400 m at race pace; no push-offs from the wall | Upper 40 (A's four main lifts at 2 sets + lateral raise, face pull, ab wheel) + Legs 30 (squat and RDL 2×5, calves); no Upper B |
 | Taper, W26–27 | 1:00 with 3×8 min at race power | 45–60 min easy | 4×5 min at 70.3 effort | 1,500 m with 6×100 m at race pace | a short Upper and a short Legs in W26; none in W27 |
 
@@ -413,16 +418,21 @@ How the week is split:
 
 | Date | Milestone |
 |---|---|
-| Mon 21 Dec | 800 m |
-| Mon 11 Jan | 1,200 m |
-| Mon 15 Feb | 1,500 m |
-| Mon 1 Mar | 2,000 m |
+| Mon 21 Dec | 1,000 m |
+| Mon 11 Jan | 1,500 m |
+| Mon 15 Feb | 2,000 m |
+| Mon 1 Mar | 2,000 m without push-offs, sighting every 6–8 strokes |
 | Sat 3 Apr | 1.9 km in the sea |
 
 - Moved forward at the W4 review: the lessons already hold 300 m continuous and 4×200 m, and
-  425 m was done on 7 Nov. The 7 Dec CSS test confirms them.
+  425 m was done on 7 Nov. Moved forward again on 30 Nov: 500 m continuous went 2:55/100 at
+  RPE 3, with more left. The 7 Dec CSS test confirms them.
+- **Turns:** from W7, continuous swims and milestones are touch-and-go: one breath on the turn,
+  no hanging on the wall, because the sea has no walls. From 1 Mar, no push-offs either.
+- On a milestone Monday, the milestone replaces the 100s.
 - **Dated swims go in the Monday own swim**: the milestones above and the CSS tests on 7 Dec,
-  18 Jan and 8 Mar. Upper B is no longer skipped for them.
+  18 Jan and 8 Mar. Upper B is no longer skipped for them. Upper A runs as written that morning,
+  with lighter weights (Enri's call, 30 Nov). A guide: about one step down on each lift.
 - The 3 Apr sea swim and the 17 Apr simulation swim keep their Saturdays. Upper B is skipped those
   weeks, so Saturday never holds more than two sessions, and that week's Monday swim is 30 min
   easy.
@@ -450,7 +460,7 @@ and the short-night rule applies this week too.
 | Thu 3 | sleep in. ~18:30: 15 min easy, **8×30–45 s uphill** on a bridge ramp, 10 min easy. Heat rule; stop if the knee changes the stride |
 | Fri 4 | ~06:30 on Zwift: **Z2 60 min** at 109 W, 85–90 rpm, 10 min cool-down; lesson |
 | Sat 5 | **long run 13 km** outdoors from 06:30 at HR 150–155, 1–2 gels; **Upper B** in the afternoon; lights-out 21:30 |
-| Sun 6 | **long ride 2:15** from 04:30 on the hoods: Z2, ≤ 120 W and HR ≤ 147, 60 g of carbs an hour; straight into a 10 min brick; lights-out 21:30 for the CSS test |
+| Sun 6 | **long ride 2:15** from 04:30 on the hoods: Z2, ≤ 120 W and HR ≤ 147, 60 g of carbs an hour; straight into a 10 min brick; lights-out 21:30 |
 
 - **Before Tuesday:** set FTP to 160 W on Garmin Connect, the Edge and the watch. Zwift already
   has it.
@@ -460,7 +470,8 @@ and the short-night rule applies this week too.
 - **Weigh in** on Monday morning, in Garmin Connect.
 
 **W5 review, 6 Dec:** 7-day HRV against the floor, sleep, the first full gym week, the Saturday
-aerobic read; then push W6, with the CSS test on Monday 7 Dec.
+aerobic read; then push W6: Upper A on Monday 7 Dec at 06:30 with lighter weights, and the CSS
+test at 16:30–17:00.
 
 ---
 
@@ -500,9 +511,9 @@ Start a little under, check at fixed points, and add only what the effort proves
   19 Jan, and move the band by the checks.
 - A slightly low FTP is cheap: the next test corrects it. A fade costs the whole test.
 
-**CSS test** on Mon 7 Dec, Mon 18 Jan and Mon 8 Mar, in the Monday own swim (25 m pool, 06:00).
-The 7 Dec test replaces the 28 Nov swim benchmark, which was skipped. Its precondition, 400 m
-continuous, was met on 7 Nov (425 m).
+**CSS test** on Mon 7 Dec, Mon 18 Jan and Mon 8 Mar, in the Monday own swim (25 m pool,
+16:30–17:00). The 7 Dec test replaces the 28 Nov swim benchmark, which was skipped. Its
+precondition, 400 m continuous, was met on 7 Nov (425 m).
 - 400 m time trial, 10 min easy, then a 200 m time trial.
 - CSS per 100 m = (T400 − T200) / 2.
 - Press lap at the wall to end each trial. The watch counts the lengths but may label the freestyle
