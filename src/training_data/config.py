@@ -14,6 +14,8 @@ ACTIVITIES = RAW / "activities"         # <stamp>-<id>.fit and <stamp>-<id>.json
 WELLNESS = RAW / "wellness"             # one JSON per day
 PROFILE_FILE = RAW / "profile.json"     # zones, thresholds, personal records
 TABLES = REPO / "tables"
+PLAN = REPO / "plan"                    # one week file per Monday: plan/2026-11-30.json
+SCHEMA = REPO / "schema"                # JSON Schemas for the files Claude writes
 
 TOKENSTORE = Path.home() / ".garminconnect"
 

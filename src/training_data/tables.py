@@ -85,6 +85,7 @@ ACTIVITY_COLUMNS: dict[str, Any] = {
     "date":             ("summary.startTimeLocal", lambda t: t[:10]),
     "start":            ("summary.startTimeLocal", lambda t: t[11:16]),
     "activity_id":      "summary.activityId",
+    "fit":              "fit",          # file name in raw/activities/YYYY/MM/, or empty
     "name":             "summary.activityName",
     "sport":            "summary.activityType.typeKey",
     # volume

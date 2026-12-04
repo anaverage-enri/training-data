@@ -34,6 +34,7 @@ Garmin Connect.
 | `raw/activities/YYYY/MM/<stamp>-<id>.json` | everything Connect knows about one session | when a table row is not enough |
 | `raw/activities/YYYY/MM/<stamp>-<id>.fit` | the original FIT file | laps, lengths, sets, the per-second stream |
 | `raw/wellness/YYYY/MM/YYYY-MM-DD.json` | everything for one day, including every readiness snapshot | one day in detail |
+| `plan/YYYY-MM-DD.json` | one week of the plan as data, named by its Monday | what the app shows; see **Week files** |
 
 Read the tables first and open raw files one at a time. A month of raw JSON is over 1 MB; the two
 tables for the same month are under 20 KB.
@@ -76,6 +77,8 @@ value. It does not mean zero.
   the one derived column, duration minus the five zones. The six add up to `duration_min`.
 - `duration_min` is the length of the session. `moving_min` only means something for runs, rides
   and walks.
+- `fit` is the session's FIT file name. It lives in `raw/activities/YYYY/MM/`, where YYYY and MM
+  are its first six digits; the app finds the file through it.
 - `speed_kmh`: run pace in min/km is `60 / speed_kmh`; swim pace per 100 m is `6 / speed_kmh`.
 - `avg_power` and `norm_power` are running power on runs and the crank power meter on rides,
   indoors too (it is Zwift's power source). `tss` and `intensity_factor` exist only on rides
@@ -119,11 +122,34 @@ files, every workout block and every free-ride split is a lap.
 - It is hot and humid here: outdoor sessions start at 25–32 °C. Read heart rate and pace against
   `weather_feels_c` before calling a session a bad one.
 - Note when equipment changed. It creates step changes that look like fitness changes.
-- At the end of a review, append what we found and agreed to `LOG.md` under a dated heading. The
-  next sync commits it.
+- At the end of a review, append what we found and agreed to `LOG.md` under a dated heading, and
+  write or update the week file (**Week files**). The next sync commits both.
+
+## Week files
+
+The app (training-hub) shows the plan from data, not from `PLAN.md`. At every review that sets a
+week, write that week to `plan/<monday>.json`, named by the Monday it starts on:
+`plan/2026-11-30.json`. `PLAN.md` stays the narrative.
+
+- The format is `schema/plan-week.schema.json`; `plan/2026-11-23.json` (W4) is a worked example.
+- `label` is the plan's own name for the week ("W5"), never the ISO week number.
+- One entry per session, a rest day included (`"discipline": "rest"`). A brick is two entries:
+  the ride, then the run.
+- `title` is the Garmin workout name when there is one (`Run · 3×2 km @ HMP`), so the week file,
+  the calendar and the watch say the same thing.
+- `why` is one or two sentences on why this session, on this day: the app shows it on Today.
+  `details` holds steps and targets, in Markdown.
+- `minutes` drives the planned hours; mark a session `optional` to leave it out of them. Mark the
+  `key` sessions. Give a long run its `distance_km`, so the long-run guardrail can check it.
+- `guardrails` carries the week's thresholds from **Guardrails** in `PLAN.md`. When one changes
+  there, change it here.
+- A week that changes mid-week is rewritten in place. Check every file you write:
+  `uv run python -m training_data.plan plan/2026-11-30.json`
 
 ## Housekeeping
 
 - `raw/` and `tables/` are generated. Never edit them by hand. To add a column, add a line to
   `src/training_data/tables.py` and re-run `uv run python -m training_data.tables`.
 - Data is committed only by `./bin/sync.sh`, and only on `main`.
+- The app reads `tables/` columns by name and every file in `plan/`. Add columns freely; rename
+  or remove one only together with the app.

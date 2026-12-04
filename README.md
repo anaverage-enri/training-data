@@ -7,6 +7,7 @@
 .
 ├── .gitattributes           # file-type handling (binary / line endings)
 ├── .gitignore               # Python, env, sync logs and macOS artifacts
+├── .nojekyll                # GitHub Pages: serve every file as it is
 ├── .python-version          # 3.13, read by uv
 ├── pyproject.toml           # project metadata and dependencies
 ├── uv.lock                  # pinned dependency resolution
@@ -25,13 +26,16 @@
 ├── etc/
 │   └── com.enri.garmin-sync.plist.tmpl
 ├── docs/                    # implementation plans; superseded ones in archive/
+├── plan/                    # the plan as data, one week per file: <monday>.json
+├── schema/                  # JSON Schema for the week files
 ├── src/
 │   └── training_data/
 │       ├── config.py        # paths and tuning constants
 │       ├── garmin.py        # authenticated client + retry wrapper
 │       ├── fetch.py         # Garmin Connect -> raw/
 │       ├── tables.py        # raw/ JSON -> tables/ CSVs
-│       └── fit.py           # read one FIT file on demand
+│       ├── fit.py           # read one FIT file on demand
+│       └── plan.py          # check the week files against the schema
 ├── raw/
 │   ├── activities/YYYY/MM/  # <stamp>-<id>.fit and <stamp>-<id>.json
 │   ├── wellness/YYYY/MM/    # one JSON per day, all sources merged
@@ -76,7 +80,7 @@ repo or the environment.
 | Auth | `bin/login.py` | Interactive login, once per machine. Caches an OAuth token in `~/.garminconnect/`. |
 | Fetch | `fetch.py` | Downloads new FIT files, each activity's Connect detail and weather, a rolling 14-day window of daily wellness, and the current zones and thresholds into `raw/`. |
 | Tables | `tables.py` | Flattens `raw/` JSON into `tables/activities-YYYY.csv` and `tables/daily-YYYY.csv`. |
-| Sync | `bin/sync.sh` | Runs both, then commits `raw/`, `tables/` and `LOG.md` on `main` and pushes. |
+| Sync | `bin/sync.sh` | Runs both, then commits `raw/`, `tables/`, `LOG.md` and `plan/` on `main` and pushes. |
 | Schedule | launchd | Runs `bin/sync.sh` daily at 22:30; a missed run fires on wake. |
 
 `fit.py` is not a stage. It reads one FIT file when asked, and prints the
@@ -103,3 +107,11 @@ it, so an interrupted run finishes itself the next time.
 
 Thresholds and zones are not written down by hand anywhere: Garmin is the
 source of truth, and `raw/profile.json` is refreshed on every sync.
+
+## Published
+
+GitHub Pages serves this repo as it is on `main`, at
+`https://anaverage-enri.github.io/training-data/` (Settings → Pages → Deploy from a branch →
+`main`, `/ (root)`). `.nojekyll` turns Jekyll off, so every file is served as it is. The app,
+[training-hub](https://github.com/anaverage-enri/training-hub), reads the tables, the FIT files,
+the week files and the Markdown from there, so a sync reaches it within minutes.

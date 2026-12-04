@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/plan-week.schema.json",
+  "week_of": "2026-11-23",
+  "label": "W4",
+  "phase": "Recover and test",
+  "focus": "Recover from the Galaxy Run and set up the trainer, then test: the swim benchmark on Saturday and the FTP test on Sunday.",
+  "guardrails": {
+    "readiness_floor": 30,
+    "readiness_window": 5,
+    "readiness_hits": 3,
+    "hrv_days": 3,
+    "hrv_strain_days": 7,
+    "short_night_h": 5,
+    "acwr_max": 1.5,
+    "easy_run_share": 0.75,
+    "long_run_growth": 0.1
+  },
+  "sessions": [
+    {
+      "date": "2026-11-23",
+      "slot": "any",
+      "discipline": "rest",
+      "title": "Rest",
+      "why": "The day after the half marathon."
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "pm",
+      "discipline": "bike",
+      "title": "Ride · Easy spin 45'",
+      "minutes": 45,
+      "optional": true,
+      "why": "Set up the trainer and get a first easy spin on it.",
+      "details": "Zwift records, with the crank meter as its power source. Under ~115 W."
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "pm",
+      "discipline": "strength",
+      "title": "Strength · Upper A light",
+      "minutes": 45,
+      "why": "Keep the upper-body habit while you recover.",
+      "details": "Upper A at 2 sets per exercise."
+    },
+    {
+      "date": "2026-11-25",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Lesson",
+      "minutes": 90,
+      "why": "The fixed Wednesday lesson.",
+      "details": "If stairs still hurt (the outside of the left knee), see a physio."
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "pm",
+      "discipline": "run",
+      "title": "Run · Easy 30'",
+      "minutes": 30,
+      "why": "The first run after the race, only if stairs are pain-free.",
+      "details": "HR ≤ 150. Skip it if anything is sore."
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "pm",
+      "discipline": "strength",
+      "title": "Strength · Legs light",
+      "minutes": 30,
+      "why": "Learn the Legs lifts at an easy weight before Base starts.",
+      "details": "2×8 each: goblet squat, Romanian deadlift, split squat, leg curl, calf raises."
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "am",
+      "discipline": "bike",
+      "title": "Ride · Z2 60' + 3×1' hard",
+      "minutes": 60,
+      "why": "Rehearse Sunday's test setup on the trainer.",
+      "details": "Under ~115 W and HR ≤ 147 outside the 3×1 min. Set Zwift's power display to the 3-second average and its FTP to 140 W, and open the FTP Test [Standard] preview."
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Lesson",
+      "minutes": 90,
+      "why": "The fixed Friday lesson."
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "am",
+      "discipline": "run",
+      "title": "Run · Easy 30'",
+      "minutes": 30,
+      "why": "Easy legs the day before the FTP test."
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Benchmark",
+      "minutes": 45,
+      "key": true,
+      "why": "A starting point for the swim before Base.",
+      "details": "Hand-time all three: the longest continuous freestyle at an easy effort, a 100 m freestyle, a 200 m breaststroke. Lights-out 21:30."
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "am",
+      "discipline": "bike",
+      "title": "Ride · FTP Test [Standard]",
+      "minutes": 45,
+      "key": true,
+      "why": "The first tested FTP. Every bike target in Base comes from it.",
+      "details": "Zwift's FTP Test [Standard], after a full night with no 04:30 alarm. Start the 20 min at about 140 W. Any one of under 5 h of sleep, 7-day HRV under the floor or readiness under 30: ride 60–90 min Z2 instead and test on Tue 1 Dec."
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "am",
+      "discipline": "run",
+      "title": "Run · Jog 10'",
+      "minutes": 10,
+      "why": "Loosen up straight after the test."
+    }
+  ]
+}
+
