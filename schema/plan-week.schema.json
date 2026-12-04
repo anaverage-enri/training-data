@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "plan-week.schema.json",
+  "title": "Training week",
+  "description": "One week of the plan, written by Claude at a review. File: plan/<week_of>.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["week_of", "label", "phase", "sessions"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "week_of": {
+      "type": "string",
+      "format": "date",
+      "description": "The Monday the week starts on, YYYY-MM-DD. Also the file name."
+    },
+    "label": {
+      "type": "string",
+      "description": "The plan's own name for the week, as PLAN.md and LOG.md use it: W5."
+    },
+    "phase": { "type": "string", "description": "Base 1, Build, Taper..." },
+    "focus": { "type": "string", "description": "One or two sentences: what the week is for." },
+    "hours": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["low", "high"],
+      "properties": {
+        "low": { "type": "number", "minimum": 0 },
+        "high": { "type": "number", "minimum": 0 }
+      },
+      "description": "Target hours for the week, a range."
+    },
+    "guardrails": { "$ref": "#/$defs/guardrails" },
+    "sessions": { "type": "array", "items": { "$ref": "#/$defs/session" } }
+  },
+  "$defs": {
+    "session": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "slot", "discipline", "title", "why"],
+      "properties": {
+        "date": { "type": "string", "format": "date" },
+        "slot": { "enum": ["am", "pm", "any"] },
+        "discipline": { "enum": ["swim", "bike", "run", "strength", "other", "rest"] },
+        "title": {
+          "type": "string",
+          "description": "The Garmin workout name when there is one: Run · Easy 30'."
+        },
+        "minutes": { "type": "number", "minimum": 0 },
+        "distance_km": { "type": "number", "minimum": 0 },
+        "key": { "type": "boolean", "description": "A key session: protect it." },
+        "optional": { "type": "boolean", "description": "Left out of the planned hours." },
+        "why": { "type": "string", "description": "Why this session, on this day." },
+        "details": { "type": "string", "description": "Steps and targets, as Markdown." }
+      }
+    },
+    "guardrails": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "This week's thresholds, from Guardrails in PLAN.md.",
+      "properties": {
+        "readiness_floor": { "type": "number", "description": "A morning under this counts." },
+        "readiness_window": { "type": "integer", "description": "Mornings looked at." },
+        "readiness_hits": { "type": "integer", "description": "Mornings under the floor that fire it." },
+        "hrv_days": { "type": "integer", "description": "Days of 7-day HRV under the floor that fire it." },
+        "hrv_strain_days": { "type": "integer", "description": "Days that mean sustained strain." },
+        "short_night_h": { "type": "number", "description": "Sleep under this before an early start." },
+        "acwr_max": { "type": "number" },
+        "easy_run_share": { "type": "number", "description": "Least share of run time in Z0-2." },
+        "long_run_growth": { "type": "number", "description": "Most growth over the longest run of 30 days." }
+      }
+    }
+  }
+}
+
