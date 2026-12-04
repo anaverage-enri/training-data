@@ -457,15 +457,16 @@ and the short-night rule applies this week too.
 | Mon 30 | **own swim** 06:00, 25 m pool: 200 easy, 4×50 drill, 6×100 steady (2:45–2:55) on 30 s rest, 500 m continuous easy, 100 easy. Evening: **Upper A**, 3 sets, 2–3 reps in reserve |
 | Tue 1 | sleep in. ~19:00 on Zwift: **3×10 min tempo** at 128 W, 85–90 rpm, + 6×1 min spin-ups, 3 min easy; then straight into a 10 min run at HR ≤ 155 |
 | Wed 2 | **Legs** 06:30, moderate loads, 2–3 reps in reserve; lesson |
-| Thu 3 | sleep in. ~18:30: 15 min easy, **8×30–45 s uphill** on a bridge ramp, 10 min easy. Heat rule; stop if the knee changes the stride |
+| Thu 3 | sleep in. ~18:30: 15 min easy, **8×30–45 s uphill** on a bridge ramp, 10 min easy. Heat rule; stop if the knee changes the stride. No hill route on 3 Dec, so on the gym treadmill: 8×40–45 s at 5–6 %, walking 90 s between |
 | Fri 4 | ~06:30 on Zwift: **Z2 60 min** at 109 W, 85–90 rpm, 10 min cool-down; lesson |
 | Sat 5 | **long run 13 km** outdoors from 06:30 at HR 150–155, 1–2 gels; **Upper B** in the afternoon; lights-out 21:30 |
-| Sun 6 | **long ride 2:15** from 04:30 on the hoods: Z2, ≤ 120 W and HR ≤ 147, 60 g of carbs an hour; straight into a 10 min brick; lights-out 21:30 |
+| Sun 6 | **long ride 2:15 on Zwift** (moved indoors on 3 Dec): Z2 at 109 W, 85–90 rpm, HR ≤ 147, 60 g of carbs an hour; 3 min easy, then straight into a 10 min brick. Indoors there's no need for 04:30: a start at about 06:00 puts the brick at 08:00–08:30, the heat-practice window; lights-out 21:30 |
 
 - **Before Tuesday:** set FTP to 160 W on Garmin Connect, the Edge and the watch. Zwift already
   has it.
-- **Trainer rides:** two fans; Zwift records, so don't start the Edge or a watch ride. The two
-  rides are in Zwift under Custom Workouts: "Ride - 3x10' tempo + spin-ups" and "Ride - Z2 60'".
+- **Trainer rides:** two fans; Zwift records, so don't start the Edge or a watch ride. The three
+  rides are in Zwift under Custom Workouts: "Ride - 3x10' tempo + spin-ups", "Ride - Z2 60'" and
+  "Ride - Long 2:15 Z2" (Sunday, moved indoors on 3 Dec).
 - **The rest** is on the Garmin calendar.
 - **Weigh in** on Monday morning, in Garmin Connect.
 

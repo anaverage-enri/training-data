@@ -4,6 +4,67 @@ Newest entries at the top. AGENTS (Claude) appends here at the end of each revie
 
 ---
 
+## 2026-12-03 — Thursday hills on the treadmill; the Sunday ride on Zwift
+
+**What Enri said**
+- No hilly route for tonight's bridge hills.
+- The Friday and Sunday Zwift workouts were deleted by accident.
+- Told what had actually been deleted, Enri said:
+  - Restore only "Ride - Z2 60'", and keep their own "Z2 60' 3x1' hard" deleted.
+  - Move Sunday's 2:15 onto Zwift this week: "it's easier for me to arrange the brick run right
+    after".
+
+**Found**
+- **Zwift:** `workouts.files` logged two deletions at 23:06 on Mon 30 Nov:
+  - `Ride_Z2_60.zwo`, Friday's ride
+  - Enri's own `Z2_60__3x1__hard.zwo`, from 24 Nov
+- **Sunday:** the ride was never a Zwift file. It was on the Garmin calendar for the Edge, with the
+  brick.
+- The rest of W5's Garmin calendar was intact.
+- **Legs on Wednesday:** about 100 min on the watch, against the 50–55 planned. Read it at the
+  review.
+- **The tables stop at 30 Nov:** no sync job is loaded on this Mac. Run `./bin/sync.sh` by hand
+  until one is.
+
+**Agreed**
+- **Thu 3, run quality on the gym treadmill**, since there's no hill:
+  - 15 min easy at 1 %.
+  - 8 × 40–45 s at 5–6 %, about 5K effort, starting near 9 km/h at 6 %. Walk about 90 s between
+    reps, with the incline left where it is.
+  - 10 min easy.
+  - If the calves are tight from Wednesday, use 4 % and stop at 6 reps.
+  - Use the `Run · 8× bridge hills` workout as it is, from the watch's Treadmill activity, so the
+    row will be `treadmill_running`.
+  - Without a treadmill: flat strides on a straight, not on the loop, and no stairs.
+- **Sun 6, the long ride on Zwift:** "Ride - Long 2:15 Z2".
+  - 10 min warm-up, 2:02 at 68 % (109 W) at cadence 88, then 3 min easy and straight into the
+    brick.
+  - HR ≤ 147 and 60 g of carbs an hour, as before.
+  - Indoors there's no need for 04:30: a start at about 06:00 puts the brick at 08:00–08:30.
+
+**Done**
+- **Zwift, Custom Workouts:**
+  - `Ride_Z2_60_Base1.zwo` ("Ride - Z2 60'"): the deleted file's blocks, with "Base 1" in the
+    description, so W6 and W7's identical Friday ride can reuse it.
+  - `Ride_Long_2h15_Z2.zwo` ("Ride - Long 2:15 Z2").
+  - Both have new file names, because Zwift keeps hashes of deleted files.
+- **Garmin calendar:**
+  - `Ride · Long 2:15 Z2` was unscheduled from Sun 6 by its calendar id. The template stays in the
+    library.
+  - `Run · Brick 10'` stays on Sun 6.
+- **`PLAN.md`:** the W5 Thursday and Sunday rows, and the trainer-rides line.
+
+**Next**
+- **Tonight:** open Zwift → Workouts → Custom Workouts and check that both rides are listed. If one
+  disappears when Zwift starts, a deletion record took it: write it again under another name.
+- **W5 review, 6 Dec:**
+  - Read Thursday's treadmill hills.
+  - Ask whether Sundays stay on Zwift. Road practice on the aero bars from 20 Dec wants outdoor
+    rides.
+  - Ask whether Thu 10 Dec's hills need a treadmill version.
+
+---
+
 ## 2026-11-30 — Own swim: 500 m continuous; the Monday swim moves to the afternoon
 
 **What Enri said**

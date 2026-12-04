@@ -146,7 +146,8 @@
       "restricted": false,
       "trimmable": true,
       "typeId": 152,
-      "typeKey": "virtual_ride"
+      "typeKey": "virtual_ride",
+      "usesConnectedGps": false
     },
     "activityUUID": "333981b0-d5bf-451d-955b-f97f902060af",
     "aerobicTrainingEffect": 3.0999999046325684,
@@ -276,10 +277,10 @@
       "SCOPE_CONNECT_READ",
       "SCOPE_GCX_PET_READ",
       "SCOPE_GOLF_API_READ",
-      "SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
       "SCOPE_GCX_PET_WRITE",
       "SCOPE_DI_OAUTH_2_CREATE_DI_USER",
       "SCOPE_DIVE_API_WRITE",
+      "SCOPE_DI_OAUTH_2_DEVICE_WRITE",
       "SCOPE_DIVE_API_READ",
       "SCOPE_DI_OAUTH_2_CLIENT_READ",
       "SCOPE_CONNECT_WRITE",

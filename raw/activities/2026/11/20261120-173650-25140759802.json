@@ -142,7 +142,8 @@
       "restricted": false,
       "trimmable": false,
       "typeId": 27,
-      "typeKey": "lap_swimming"
+      "typeKey": "lap_swimming",
+      "usesConnectedGps": false
     },
     "activityUUID": "c7daf4c3-bb8d-4c96-9846-34f61bd15d5d",
     "aerobicTrainingEffect": 3.0,
@@ -248,10 +249,10 @@
       "SCOPE_CONNECT_READ",
       "SCOPE_GCX_PET_READ",
       "SCOPE_GOLF_API_READ",
-      "SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
       "SCOPE_GCX_PET_WRITE",
       "SCOPE_DI_OAUTH_2_CREATE_DI_USER",
       "SCOPE_DIVE_API_WRITE",
+      "SCOPE_DI_OAUTH_2_DEVICE_WRITE",
       "SCOPE_DIVE_API_READ",
       "SCOPE_DI_OAUTH_2_CLIENT_READ",
       "SCOPE_CONNECT_WRITE",
