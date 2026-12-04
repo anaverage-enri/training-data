@@ -174,7 +174,8 @@
       "restricted": false,
       "trimmable": false,
       "typeId": 164,
-      "typeKey": "breathwork"
+      "typeKey": "breathwork",
+      "usesConnectedGps": false
     },
     "activityUUID": "8f30f413-5657-409a-8a5e-88aa9de0a770",
     "aerobicTrainingEffect": 0.0,
@@ -290,10 +291,10 @@
       "SCOPE_CONNECT_READ",
       "SCOPE_GCX_PET_READ",
       "SCOPE_GOLF_API_READ",
-      "SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
       "SCOPE_GCX_PET_WRITE",
       "SCOPE_DI_OAUTH_2_CREATE_DI_USER",
       "SCOPE_DIVE_API_WRITE",
+      "SCOPE_DI_OAUTH_2_DEVICE_WRITE",
       "SCOPE_DIVE_API_READ",
       "SCOPE_DI_OAUTH_2_CLIENT_READ",
       "SCOPE_CONNECT_WRITE",

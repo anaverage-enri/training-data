@@ -322,7 +322,8 @@
       "restricted": false,
       "trimmable": true,
       "typeId": 1,
-      "typeKey": "running"
+      "typeKey": "running",
+      "usesConnectedGps": true
     },
     "activityUUID": "36ca1fa9-7ab1-47ff-b4bf-d2413e85caac",
     "aerobicTrainingEffect": 5.0,
@@ -535,10 +536,10 @@
       "SCOPE_CONNECT_READ",
       "SCOPE_GCX_PET_READ",
       "SCOPE_GOLF_API_READ",
-      "SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
       "SCOPE_GCX_PET_WRITE",
       "SCOPE_DI_OAUTH_2_CREATE_DI_USER",
       "SCOPE_DIVE_API_WRITE",
+      "SCOPE_DI_OAUTH_2_DEVICE_WRITE",
       "SCOPE_DIVE_API_READ",
       "SCOPE_DI_OAUTH_2_CLIENT_READ",
       "SCOPE_CONNECT_WRITE",
