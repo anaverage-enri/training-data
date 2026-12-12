@@ -375,7 +375,7 @@
     "minElevation": 12.0,
     "minRespirationRate": 24.0,
     "minTemperature": 32.0,
-    "moderateIntensityMinutes": 2,
+    "moderateIntensityMinutes": 5,
     "movingDuration": 633.3179931640625,
     "normPower": 204.0,
     "ownerDisplayName": "26dc30cf-54cc-420c-a2f3-7025ae58f36b",
@@ -511,7 +511,7 @@
       "ROLE_GCW_USER"
     ],
     "vO2MaxValue": 41.0,
-    "vigorousIntensityMinutes": 8,
+    "vigorousIntensityMinutes": 5,
     "waterEstimated": 172.0,
     "workoutId": 1776413828
   },
