@@ -63,7 +63,7 @@ In 2023, about 59 % of finishers went under 7:00.
 
 **Goal: sub-6:30**, set on 22 Nov after the Galaxy Run. Sub-7:00 is the fallback. The Base weeks
 were rebuilt around it at the W4 review on 29 Nov, on the tested FTP (160 W) and the lesson swim
-data. The CSS test on 7 Dec sets the swim paces.
+data. CSS 2:37/100 from the 7 Dec test sets the swim paces.
 
 | | Sub-7:00 line | Sub-6:30 line |
 |---|---|---|
@@ -88,17 +88,18 @@ data. The CSS test on 7 Dec sets the swim paces.
   bars fitted at today's numbers, the projection is about 6:48–6:55, under the sub-7 line.
 - **Bike:** the bars are worth about 11 min at 122 W on the model below. FTP is worth about 4–5
   min per 10 W, so 160 → 175 W is about 7 min.
-- **Swim:** the watch counts the lengths but labels most freestyle as breaststroke, so the lesson
-  laps time the freestyle. The CSS test on 7 Dec sets the paces.
+- **Swim:** CSS 2:37/100 on 7 Dec (400 m in 10:02, 200 m in 4:47). Sub-6:30 needs 2:15 by
+  mid-March, about 22 s/100 to find. Today's CSS projects roughly 53–56 min in the sea, with the
+  beach.
 - **Run:** the Galaxy Run's 2:08 sits close to the 2:05 marker. What's untested is the run after
   90 km in 35–40 °C. Pace at HR 148–157 was 7:40–8:35 on Aug–Oct mornings, against the marker's
   7:00 at HR 150–155.
 
 **Focus, in order:**
-1. **Bike, the most controllable minutes:** aero bars on by 20 Dec, then one fit; FTP from 160 W
-   toward 175 by the 9 Mar test; three rides every week, two of them on the trainer; cadence
-   85–90; fuelling to 90 g/h.
-2. **Swim, the biggest gap:** the lessons are all freestyle now. The CSS test on 7 Dec sets the
+1. **Bike, the most controllable minutes:** aero bars on (the 20 Dec target slipped; new date
+   open, 13 Dec), then one fit; FTP from 160 W toward 175 by the 9 Mar test; three rides every
+   week, two of them on the trainer; cadence 85–90; fuelling to 90 g/h.
+2. **Swim, the biggest gap:** the lessons are all freestyle now. CSS 2:37 on 7 Dec sets the
    paces, the milestones moved forward, and a 4th swim comes in from Base 2 if sleep and HRV allow.
 3. **Run, protect the speed:** easy at HR ≤ 155, long runs at HR 150–155, bricks and heat. No new
    speed work.
@@ -152,9 +153,9 @@ for the headwind, the bridges and the U-turns.
 |---|---|---|---|---|---|---|
 | 0–3 | 26 Oct | Galaxy block | — | — | Sun 22 Nov: **Galaxy Run**, 2:08:06 | done; in `LOG.md` |
 | 4 | 23 Nov | Recover + test | 9 (7.5 done) | Sun 29: FTP test, 160 W | — | done; the skipped swim benchmark became the 7 Dec CSS test |
-| 5 | 30 Nov | Base 1 | 13.5 | 2:15 + 10 | 13 km | |
-| 6 | 7 Dec | Base 1 | 14 | 2:30 + 10 | 14 km | Mon 7: CSS test |
-| 7 | 14 Dec | Base 1 | 14.5 | 2:45 + 10 | 15 km | Sun 20: aero bars on (target) |
+| 5 | 30 Nov | Base 1 | 13.5 (15.2 done) | 2:15 + 10 | 13 km | done; the long run went on the treadmill, Sunday's brick was missed (personal issue) |
+| 6 | 7 Dec | Base 1 | 14 (15.4 done) | 2:30 + 10 | 14 km | done; CSS 2:37/100 on Mon 7; Legs dropped after a 3 h night, and the long ride went to the evening without the brick |
+| 7 | 14 Dec | Base 1 | 14.5 | 2:45 + 10 | 15 km | the aero bars won't be on by Sun 20 (13 Dec): new date open |
 | 8 | 21 Dec | Recovery | 9 | 2:00 easy | 10 km | Mon 21: 1,000 m continuous |
 | 9 | 28 Dec | Base 2 | 14.5 | 2:45 + 15, 2×10 min at 76–80 % | 15 km | Fri 1 Jan: 2:00 ride; Thu swim if cleared |
 | 10 | 4 Jan | Base 2 | 15 | 3:00 + 15, 2×15 min at 76–80 % | 16 km | |
@@ -294,9 +295,15 @@ place.
 today; Garmin's run zones move with resting HR, and on 29 Nov they were Z2 142–155, Z3 156–170,
 Z4 171–184.
 
+**Why hills in Base 1, for a flat race:** the Thursday run in W5–W6 is strength work in running
+form, not race practice. Uphill, the landing impact peak drops away and push-off force rises (at
++9°: no impact peak, +75 % push-off; Gottschall & Kram 2005), which is kind to the outer left knee.
+Uphill intervals also improved 5 km time trials by about 2 % in trained runners (Barnes 2013).
+From W7 every Thursday is flat and moves toward race effort.
+
 | Phase | Tue bike quality | Fri ride | Thu run quality (by HR in heat) | Mon own swim | Gym |
 |---|---|---|---|---|---|
-| Base 1, W5–7 | 1:15 on Zwift: tempo 3×10 → 3×12 → 3×15 min at 80–84 % (128–135 W), 85–90 rpm, + 6×1 min spin-ups; a 10 min run straight off | 1:00 Z2 on Zwift at about 68 % (109 W), 85–90 rpm | 8×30–45 s uphill on bridge ramps; W7 6×2 min at 10K effort | 60–65 min: 200 easy, 4×50 drill, 6×100 steady, then one continuous swim: 500 m in W5, the CSS test in W6, 800 m in W7 | Upper A 45 min + Legs 50–55 (moderate loads) + Upper B 45 |
+| Base 1, W5–7 | 1:15 on Zwift: tempo 3×10 → 3×12 → 3×15 min at 80–84 % (128–135 W), 85–90 rpm, + 6×1 min spin-ups; a 10 min run straight off | 1:00 Z2 on Zwift at about 68 % (109 W), 85–90 rpm | 8×30–45 s uphill on bridge ramps; W7 6×2 min at 10K effort | 60–65 min: 200 easy, 4×50 drill, 6×100 steady (2:43–2:48 from W7: CSS + 5–10 s), then one continuous swim: 500 m in W5, the CSS test in W6, 800 m in W7 | Upper A 45 min + Legs 50–55 (moderate loads) + Upper B 45 |
 | Base 2, W9–11 | 1:30 on Zwift: sweet spot 3×12 → 3×15 → 2×20 min at 88–93 % (141–149 W); a 15 min run straight off | 1:00–1:15 Z2 on the bars, on Zwift or outdoors | 3×8 → 3×10 → 4×10 min at HR 173–180 | about 75 min: 8×100 m at CSS + 5 s; continuous 1,000 m in W9 and W10, then the 1,500 m milestone on 11 Jan. Plus the Thursday swim if the W8 review clears it | Upper A 45 + Legs 55 (add pogo hops and A-skips) + Upper B 45 |
 | Build, W13–18 | 1:30: threshold 4×8 → 3×10 → 2×15 → 2×20 min | 1:15 with 2×15 min at race power | tempo 2×15 → 25 → 30 min at HR 170–178; every other week 5×1 km at 10K effort | CSS sets 8–10×100 m at CSS + 5 s; 3×400 m with sighting; continuous 1,500 → 2,000 m: the 2,000 m milestone on 15 Feb, then 2,000 m without push-offs on 1 Mar | Upper A 45 + Legs 35 (squat and RDL 3×5–6, the rest at 2 sets) + Upper B 30 (2 sets) |
 | Specific, W20–25 | 1:30: 3×20 min at race power + 5×1 min at 110 % for the bridges | 1:15–1:30 with 30 min at race power | 30–40 min at 70.3 effort, or 3×10 min at threshold | 2,000 m continuous with sighting; 4×400 m at race pace; no push-offs from the wall | Upper 40 (A's four main lifts at 2 sets + lateral raise, face pull, ab wheel) + Legs 30 (squat and RDL 2×5, calves); no Upper B |
@@ -426,7 +433,7 @@ How the week is split:
 
 - Moved forward at the W4 review: the lessons already hold 300 m continuous and 4×200 m, and
   425 m was done on 7 Nov. Moved forward again on 30 Nov: 500 m continuous went 2:55/100 at
-  RPE 3, with more left. The 7 Dec CSS test confirms them.
+  RPE 3, with more left. The 7 Dec CSS test confirms them: 400 m in 10:02 at 2:31/100.
 - **Turns:** from W7, continuous swims and milestones are touch-and-go: one breath on the turn,
   no hanging on the wall, because the sea has no walls. From 1 Mar, no push-offs either.
 - On a milestone Monday, the milestone replaces the 100s.
@@ -446,33 +453,45 @@ How the week is split:
 
 ---
 
-## This week: W5, 30 Nov – 6 Dec
+## This week: W7, 14 – 20 Dec
 
-Base 1, 13.5 h, as written. Enri kept the full week after the sustained-strain guardrail fired at
-the W4 review ("I'm adjusting my sleep"). The guardrails are back in force from the 6 Dec review,
-and the short-night rule applies this week too.
+Base 1, 14.5 h, as written: the last Base 1 week before the W8 recovery week. At the W6 review no
+recovery guardrail fired. 7-day HRV was back over the floor from 9 Dec (45 against 43), and only
+the long-run HR cap fired (17 min over 155). Every W6 session set before 08:00 was moved, started
+late or missed; offered later morning starts, Enri kept the 06:30 slots and the lights-out times:
+"As written". The short-night rule stays in force. Sunday is on Zwift, on the hoods: the aero bars
+won't be on by 20 Dec.
 
 | Day | Session |
 |---|---|
-| Mon 30 | **own swim** 06:00, 25 m pool: 200 easy, 4×50 drill, 6×100 steady (2:45–2:55) on 30 s rest, 500 m continuous easy, 100 easy. Evening: **Upper A**, 3 sets, 2–3 reps in reserve |
-| Tue 1 | sleep in. ~19:00 on Zwift: **3×10 min tempo** at 128 W, 85–90 rpm, + 6×1 min spin-ups, 3 min easy; then straight into a 10 min run at HR ≤ 155 |
-| Wed 2 | **Legs** 06:30, moderate loads, 2–3 reps in reserve; lesson |
-| Thu 3 | sleep in. ~18:30: 15 min easy, **8×30–45 s uphill** on a bridge ramp, 10 min easy. Heat rule; stop if the knee changes the stride. No hill route on 3 Dec, so on the gym treadmill: 8×40–45 s at 5–6 %, walking 90 s between |
-| Fri 4 | ~06:30 on Zwift: **Z2 60 min** at 109 W, 85–90 rpm, 10 min cool-down; lesson |
-| Sat 5 | **long run 13 km** outdoors from 06:30 at HR 150–155, 1–2 gels; **Upper B** in the afternoon; lights-out 21:30 |
-| Sun 6 | **long ride 2:15 on Zwift** (moved indoors on 3 Dec): Z2 at 109 W, 85–90 rpm, HR ≤ 147, 60 g of carbs an hour; 3 min easy, then straight into a 10 min brick. Indoors there's no need for 04:30: a start at about 06:00 puts the brick at 08:00–08:30, the heat-practice window; lights-out 21:30 |
+| Mon 14 | **Upper A** 06:30, 3 sets, 2–3 reps in reserve, the smallest step on the lifts that reached the top of their range; under 5 h of sleep, easy and short (2 sets). Weigh in. 16:30–17:00, 25 m pool: 200 easy, 4×50 drill, **6×100 at 2:43–2:48** on 20 s rest, **800 m continuous** at about 2:50–2:55 with touch-and-go turns, 100 easy |
+| Tue 15 | sleep in. ~19:00 on Zwift: **3×15 min tempo** at 128 W, never above 135, ERG on, 85–90 rpm, 5 min easy between, + 6×1 min spin-ups, 3 min easy; then straight into a 10 min run at HR ≤ 155, started at a jog |
+| Wed 16 | **Legs** 06:30, moderate loads, 2–3 reps in reserve: the goblet squat and RDL one step up from 2 Dec; lesson |
+| Thu 17 | sleep in. ~18:30 on the loop (a lap takes about 2:15–2:20 at this effort) or the gym treadmill at 1 %: 15 min easy, **6×2 min at 10K effort** (about 10–10.5 km/h, RPE 7–8), a 2 min easy jog between, 10 min easy. Heat rule; stop if the knee changes the stride |
+| Fri 18 | ~06:30 on Zwift: **Z2 60 min** at 109 W, ERG on, 85–90 rpm, HR ≤ 147, then spin under 80 W until HR is about 120; lesson |
+| Sat 19 | **long run 15 km** from ~06:30, outdoors or on the treadmill at 1 %, HR 150–155, a gel at 30, 60 and 90 min; **Upper B** in the afternoon; lights-out 21:30 |
+| Sun 20 | **long ride 2:45 on Zwift** from ~06:00, on the hoods: Z2 at 109 W, 85–90 rpm, HR ≤ 147, 60 g of carbs an hour; 3 min easy, then straight into a 10 min brick at about 08:50, started at a jog; lights-out 21:30 |
 
-- **Before Tuesday:** set FTP to 160 W on Garmin Connect, the Edge and the watch. Zwift already
-  has it.
-- **Trainer rides:** two fans; Zwift records, so don't start the Edge or a watch ride. The three
-  rides are in Zwift under Custom Workouts: "Ride - 3x10' tempo + spin-ups", "Ride - Z2 60'" and
-  "Ride - Long 2:15 Z2" (Sunday, moved indoors on 3 Dec).
-- **The rest** is on the Garmin calendar.
-- **Weigh in** on Monday morning, in Garmin Connect.
+- **The 800 m:** touch-and-go turns from this week: one breath at the wall, no hanging on. Count
+  the 32 lengths and press lap at the wall. It is the step to the 1,000 m milestone on Mon 21.
+- **Tempo:** ERG on at 128 W. On 8 Dec blocks 1 and 3 ran 137–139 W, over the 135 W top of the
+  band, and block 3 ended at HR 162, against a cycling LTHR of 163.
+- **Thursday:** the first flat week. Jog the recoveries at 1 %. On 10 Dec, walking at 6 % kept HR
+  at 155–162 between the reps.
+- **Long run:** at the first touch of HR 155, take 0.3 km/h off the belt. On 12 Dec HR sat at
+  156–161 for 17 min, 7 of them in the last 15. Three gels: there were two on 12 Dec.
+- **Treadmill runs:** enter the belt's distance when you save. On 12 Dec the watch said 15.46 km
+  and the belt 14.0; on 10 Dec the watch read 10 % low.
+- **Trainer rides:** two fans on high from the start, a bottle an hour; Zwift records, so don't
+  start the Edge or a watch ride. In Zwift under Custom Workouts: "Ride - 3x15' tempo + spin-ups",
+  "Ride - Z2 60'" and "Ride - Long 2:45 Z2".
+- **The rest** is on the Garmin calendar: `Swim · 6×100 + 800 continuous`,
+  `Run · 6×2' @ 10K effort` and `Run · LR 15 km` are new.
+- **Weigh in** on Monday morning, in Garmin Connect: the last weigh-in was 4 Dec.
 
-**W5 review, 6 Dec:** 7-day HRV against the floor, sleep, the first full gym week, the Saturday
-aerobic read; then push W6: Upper A on Monday 7 Dec at 06:30 with lighter weights, and the CSS
-test at 16:30–17:00.
+**W7 review, 20 Dec:** the 800 m and the 1,000 m milestone on Mon 21; 7-day HRV and readiness
+against the guardrails; sleep against the lights-out times; the long-run HR cap; the new aero-bar
+date; then push W8, the recovery week.
 
 ---
 
@@ -519,6 +538,9 @@ precondition, 400 m continuous, was met on 7 Nov (425 m).
 - CSS per 100 m = (T400 − T200) / 2.
 - Press lap at the wall to end each trial. The watch counts the lengths but may label the freestyle
   as breaststroke.
+- **7 Dec: 400 m in 10:02.2, 200 m in 4:47.2, CSS 2:37/100 m**, all freestyle. The 400's 100 m
+  splits were 2:24, 2:34, 2:36 and 2:28: it went out too fast. On 18 Jan, start the 400 at about
+  2:30 and hold it.
 
 **Aerobic trend:** every review reads the pace at HR 150–155 over the first 30 min of the Saturday
 long run, against `weather_feels_c`. It needs no extra session.
@@ -599,7 +621,8 @@ than usual. They did not go with dehydration or blood sodium (Schwellnus 2011).
 
 - **Aero bars, then one bike fit.** The RS5's stock cockpit is a one-piece alloy aero bar and stem
   with no round section, so standard 31.8 mm clip-ons don't clamp to it.
-  - **Target: on by Sun 20 Dec.** Race power comes from tested FTP, and power on the bars is
+  - **Target: on by Sun 20 Dec.** Not met: the bars won't be on by then, and the new date is open
+    (13 Dec). Race power comes from tested FTP, and power on the bars is
     usually lower at first. About four weeks on the bars before the 19 Jan test let that test, and
     Build's race-power work from 25 Jan, be ridden on the bars.
   - **Worth asking the shop:** a separate round bar and stem. Standard clip-ons fit it, and the
@@ -651,6 +674,8 @@ than usual. They did not go with dehydration or blood sodium (Schwellnus 2011).
 - [Schwellnus 2011: cramps in 210 Ironman triathletes](https://bjsm.bmj.com/content/45/8/650)
 - [Muñoz 2014: intensity distribution in an Ironman season](https://abacus.universidadeuropea.com/entities/publication/c7dad279-88e8-4a40-a281-307f24c5f006)
 - [Frandsen 2025: single-run distance spikes and injury](https://pmc.ncbi.nlm.nih.gov/articles/PMC12421110)
+- [Gottschall & Kram 2005: ground reaction forces in downhill and uphill running](https://pubmed.ncbi.nlm.nih.gov/15652542/)
+- [Barnes 2013: uphill interval training, running economy and performance](https://pubmed.ncbi.nlm.nih.gov/23538293/)
 - [Bosquet 2007: taper meta-analysis](https://pubmed.ncbi.nlm.nih.gov/17762369/)
 - [Jeukendrup: carbohydrate intake during exercise](https://www.mysportscience.com/post/2015/05/27/recommendations-for-carb-intake-during-exercise)
 - [Rønnestad & Mujika 2014: strength training for running and cycling](https://www.inigomujika.com/en/2013/08/13/optimizing-strength-training-for-running-and-cycling-endurance-performance-a-review-2/3040/)

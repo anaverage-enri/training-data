@@ -4,6 +4,423 @@ Newest entries at the top. AGENTS (Claude) appends here at the end of each revie
 
 ---
 
+## 2026-12-15 — ERG reads a watt or two off; Thursday may use the loop
+
+**What Enri asked**
+- With ERG on, at a steady 84–88 rpm, the power sits a bit below the target instead of on it.
+- Why not run Thursday's 6×2' on the usual loop?
+
+**Found**
+- **ERG:** Zwift records its target each second as `target_power`, rounded to 5 W: the plan's
+  109 W went in as 110, and 128 W as 130 (note added to `CLAUDE.md`).
+  - 13 Dec: the crank meter averaged 108.6 W against 110, at 82–87 rpm, 108–109 in every
+    10 minutes. That's −1.4 W against Zwift's target and on the plan's 108.8.
+  - 6 and 11 Dec: the same block read +1.1 and +1.8 W. The two meters agree within a couple of
+    watts, and the gap shifts from ride to ride. ThinkRider rates the X2 Max at ±2 %.
+- **The loop:** about 167 × 89 m on the 12 Nov GPS, with bends of about 35–40 m radius: track-sized.
+  - At 10–10.5 km/h, the sideways pull in a bend is about 2 % of body weight.
+  - Of the three outer-left-knee episodes, one was on the loop (1 Nov, easy), one on a straight
+    treadmill (8 Nov) and one on the road (22 Nov).
+  - The 5 and 12 Nov quality runs on the loop (3×2 km and 2×4 km, aiming for 6:07/km) passed
+    without one.
+
+**Advised and changed**
+- Tonight's tempo: 126–132 W on the crank meter is on target, and the 135 W cap holds.
+  - Optional: zero the crank meter before rides, and run a spin-down in the ThinkRider app after an
+    easy ride with the trainer warm.
+  - No change to the FTP or the targets.
+- **Thursday:** the loop or the gym treadmill at 1 %.
+  - A lap at 10K effort takes about 2:15–2:20.
+  - If the track is quiet, run reps 2, 4 and 6 clockwise.
+  - Same heat rule and knee stop.
+  - Updated in `PLAN.md` and `plan/2026-12-14.json`. The Garmin workout's note still says "not the
+    loop".
+
+---
+
+## 2026-12-13 — W6 review; CSS 2:37; W7 as written
+
+**What Enri said**
+- W6 is done.
+- Slept in on Wednesday morning and missed Legs.
+- Missed the alarm on Sunday, moved the long ride to the evening, and couldn't fit the brick in.
+- At the review:
+  - Mornings for W7: "As written". Offered later morning starts, which was the recommendation, or
+    moving only Monday's Upper A after the swim.
+  - Sun 20 Dec: "Zwift; bars not yet". The aero bars won't be on by the 20 Dec target. No new
+    date yet.
+  - Saturday's long run: "right at 14km, I forgot to calibrate the distance when saving / the
+    speed was 7,5 - 7,9 km/h, adjusted accordingly to keep my heart rate below 155 / I took gels
+    at 40th and 80th minute".
+  - Swims: "Monday was all freestyle / Wed and Fri has drills with fins / I cannot recall the main
+    set of Wed / Fri main set includes 10x50m under 40 strokes per 50m, and 10x50m with pull
+    buoy".
+
+**Found**
+- **The week:**
+  - 11 of 13 sessions; Legs and Sunday's brick were missed.
+  - 15.4 h on the watch against 14 h. About 14.9 h without the 29 min the watch ran on after
+    Friday's lesson.
+  - Load 1,051 (W5: 1,056; W4: 867). Run 20.8 km with the belt's 14.0 (W5: 20.0).
+- **The mornings:**
+  - Every session set before 08:00 was moved, started late or missed:
+    - Upper A at 18:20, after the swim
+    - Legs dropped
+    - Friday's ride at 07:22
+    - the long run at 10:14
+    - the long ride at 18:15, without the brick
+  - Every afternoon and evening session ran on time.
+  - Asleep at 03:42, 01:32, 04:07, 00:57, 01:14, 00:33 and 00:15 for the nights ending Mon–Sun.
+    The median was 01:14, the same as W5, against lights-out targets of 21:30–23:00.
+  - Nights before a sleep-in gave 7.2 h and 7.0 h. Nights before an early alarm gave 5.2, 3.0,
+    5.6, 5.9 and 5.3 h.
+  - 7-day sleep: 5.60 h (W5: 5.75; W4: 5.89), with naps of about 28 min a day.
+  - Dropping Legs after 2.96 h (asleep 04:07 after Tuesday's evening session) was the short-night
+    rule working.
+  - The Sunday brick has been missed two weeks running.
+- **Bike:**
+  - **Tue 8, 3×12' tempo** (Zwift, 18:32): 137, 134 and 139 W at HR 153, 158 and 162, cadence
+    84–85.
+    - On 1 Dec's 3×10: 128, 127 and 137 W at HR 157, 163 and 167. Longer blocks, more watts, and
+      4–5 bpm less.
+    - Blocks 1 and 3 were over the 135 W cap, ridden above the ERG target. Block 3 ended at
+      HR 162, against a cycling LTHR of 163.
+  - **HR at 108–110 W after minute 15:** 146, 145 and 142 on the morning Z2 rides (27 Nov, 4 Dec,
+    11 Dec); 145 and 142 on the evening long rides (6 and 13 Dec).
+  - **Training status:** UNPRODUCTIVE since 9 Dec (STRAINED on 8 Dec). It comes from Garmin's
+    cycling VO2max, 45 → 44 → 43, which updates on every Zwift ride (1, 4, 6, 8, 11 and 13 Dec).
+    HR at power says the opposite, and run VO2max is flat at 42.7. Read the label as noise.
+  - **Fri 11, Z2 60'** (07:22): 45 min at 111 W, HR 140, cadence 87. Off the bike at HR about 139,
+    the second Friday short of the "spin to about 120" rule.
+  - **Sun 13, long 2:30** (Zwift, 18:15):
+    - 137 min at 107 W, HR 141, cadence 84 (W5: 82 → 79). 13 min over HR 147 (W5: 29 of 122).
+    - Decoupling 5.4 % from the first hour to the second (W5: 2.6 %). The first hour ran at
+      HR 137.6, 7 bpm under W5's.
+    - Fuel not reported.
+- **Swim:**
+  - **Mon 7, CSS test** (25 m pool, all freestyle):
+    - 300 m warm-up in 7:57. **400 m in 10:02.2**, with 100 m splits of 2:24, 2:34, 2:36 and 2:28:
+      out about 10 s/100 too fast. **200 m in 4:47.2.**
+    - **CSS = (602.2 − 287.2) / 2 = 157.5 s, 2:37/100 m.** HR 155 average on both trials, max 172
+      and 169.
+    - Paces from it: CSS + 5 s = 2:42; steady 2:43–2:48; easy 2:50–2:55.
+    - The gap to sub-6:30's CSS of 2:15 is about 22 s/100. The swim projects roughly 53–56 min in
+      the sea, with beach entry and exit, against lines of 52:00 (sub-7) and 47:00 (sub-6:30).
+    - The milestones still fit: 800 m in W7, 1,000 m on 21 Dec, 1,500 m on 11 Jan.
+  - **Lessons:**
+    - Wed 9: drills with fins; main set not recalled. 2.10 km in the table.
+    - Fri 11: drills with fins, then 10×50 m under 40 strokes per 50 m and 10×50 m with a pull
+      buoy. The laps at 1:10–1:25/100 are the fins or split lengths. The 2.55 km in the table
+      includes them.
+- **Run:**
+  - **Tue 8, brick** (19:50, 36.1 °C feels-like): 1.38 km at 7:41/km, HR 154 (max 163). On 1 Dec
+    it was 6:47/km at HR 164–172. The jog start worked.
+  - **Thu 10, treadmill hills:** as written.
+    - 8 reps of about 47 s at about 9.5 km/h and 6 %, with the 90 s walk timed by the watch.
+    - Rep HR 155–164, max 164–172. Walking at 6 % kept HR at 155–162 between reps.
+    - 5.45 km on the belt; the watch said 4.88, 10 % low.
+  - **Sat 12, long run** (treadmill, 10:14):
+    - **14.0 km on the belt.** The table holds the watch's 15.46 km, 10 % high, because no belt
+      distance was entered at save.
+    - 110.8 min at 7.5–7.9 km/h, HR 152 (max 161). 7.58 km/h on average with the breaks
+      (W5: 7.54 at HR 152).
+    - **Aerobic read:** minutes 5–30 at HR 151, about 7.4 km/h on the belt (the watch's 8.19 ×
+      14.0 / 15.46), against W5's 7.3. A little faster, inside one week's noise.
+    - **HR cap:** 17 min over 155, 7 of them in the last 15 min (HR 155–158). The watch's own
+      speed and power estimates rose over those minutes (8.45 → 8.61 km/h, 204 → 213 W).
+    - **Gels:** at 40 and 80 min, about 27 g/h (W5: 1 gel, about 15 g/h). The plan's three gels
+      come to about 40 g/h.
+  - **Zones:** 78 % of run time in Z0–2. W0–W5 were 49, 45, 27, 14, 67 and 74 %, so this is the
+    best yet.
+- **Gym:**
+  - **Upper A** (Mon 18:20, 71 min) and **Upper B** (Sat 18:18, 88 min), with rests of
+    90–180 s.
+  - One working weight after a ramp set: fly 20 kg × 15 × 3 (W5: 5 → 20 → 30, with 8 reps on the
+    last set), curl 10 × 15 × 3, face pull 10 × 15 × 3.
+  - **At the top of their range** (add the smallest step): bench 25 × 10, pulldown 25 × 10,
+    shoulder press 20 × 10, row 40 × 10, curl 15 × 12 and triceps 15 × 12 in A; incline press
+    30 × 12, pulldown 25 × 12, cable row 30 × 12, fly, face pull and curl in B. The lateral raise
+    and pushdown dropped on the last set: hold them.
+- **Recovery:**
+  - **HRV:** 7-day HRV 43, 43, 44, 44, 44, 45, 45. The floor went 44 → 43 on 9 Dec, so it's over
+    the floor since 9 Dec.
+    - BALANCED for the first time since 20 Nov, ending 18 days under the floor.
+    - Part of that is the floor sliding: 46 on 9 Nov, 43 now. Nightly HRV averaged 44.9 (W5: 43.0).
+  - **RHR:** 7-day 55 → 53; nightly 53.4 (W5: 54.9).
+  - **Readiness:** 21, 53, 21, 41, 43, 47, 48, averaging 39 (W5: 36; W4: 26).
+  - **ACWR:** 0.8–1.0.
+- **Admin:**
+  - Garmin Connect's cycling FTP has read 160 W since 7 Dec. Closed.
+  - No weigh-in since 4 Dec (61.2 kg).
+  - Shoes at about 629 km.
+
+**Guardrails** (back in force from this review)
+- **Clear:**
+  - HRV: 7-day over the floor since 9 Dec.
+  - Readiness: under 30 on 1 of the last 5 mornings.
+  - Sustained strain: STRAINED only on 8 Dec, MAINTAINING at the 6 Dec review.
+  - ACWR 0.8–1.0.
+  - Long-run length: 14 km against Galaxy's 21 km inside 30 days.
+  - Zones: 78 %.
+- **Short night:** 2.96 h before Wednesday's Legs. The session was dropped, so not breached.
+- **Long-run HR cap fires:** 17 min over 155 on Saturday. Reported once.
+- **W7 runs as written.**
+
+**Agreed**
+- **W7 as written** (`PLAN.md`, This week): the 06:30 mornings and the plan's lights-out times.
+  The short-night rule stays in force.
+- **Sunday 20 Dec** on Zwift, on the hoods: "Ride - Long 2:45 Z2" from about 06:00, with the brick
+  at about 08:50.
+- **Execution tips inside the caps:**
+  - ERG on and 128 W for the tempo, never above 135.
+  - Take 0.3 km/h off the belt at the first touch of 155.
+  - Three gels on the long run.
+  - Spin under 80 W until HR is about 120 after the trainer rides.
+  - Jog the recoveries on Thursday at 1 %.
+  - Enter the belt's distance at every treadmill save.
+- **Docs:**
+  - `PLAN.md`: the W6 and W7 rows, the CSS in Targets, Tests and the Base 1 swim paces, the bars
+    date, and This week.
+  - `ATHLETE.md`: CSS and the bars.
+  - `CLAUDE.md`: the 7, 9 and 11 Dec swims, and the 12 Dec treadmill distance.
+  - `plan/2026-12-14.json` passes `training_data.plan`: 13 sessions, 5 key, 14.8 h.
+
+**Pushed** (14 Dec, just after midnight)
+
+| Date | Garmin calendar | Zwift, Custom Workouts |
+|---|---|---|
+| Mon 14 | Strength · Upper A, Swim · 6×100 + 800 continuous (new) | |
+| Tue 15 | Run · Brick 10' | Ride - 3x15' tempo + spin-ups (new) |
+| Wed 16 | Strength · Legs | |
+| Thu 17 | Run · 6×2' @ 10K effort (new) | |
+| Fri 18 | | Ride - Z2 60' (`Ride_Z2_60_Base1.zwo`, kept) |
+| Sat 19 | Run · LR 15 km (new), Strength · Upper B | |
+| Sun 20 | Run · Brick 10' | Ride - Long 2:45 Z2 (new) |
+
+- **`Swim · 6×100 + 800 continuous`:** built from the W5 swim. 6×100 at 2:43–2:48 on 20 s rest,
+  then the 800 on the lap button with touch-and-go turns.
+- **`Run · 6×2' @ 10K effort`:** 15 min warm-up at HR 100–155, then 6 × (2 min rep + 2 min jog),
+  timed, with no trailing jog. 10 min cool-down.
+- **`Run · LR 15 km`:** one step at HR 100–155, ended on the lap button.
+- **The `.zwo` files:**
+  - `Ride_3x15_tempo.zwo`: 85 min, 3 × 15 min at 0.80.
+  - `Ride_Long_2h45_Z2.zwo`: 165 min, 152 min at 0.68.
+- **Read back:** the eight Garmin items for 14–20 Dec, once each, with no third-party items. Both
+  `.zwo` files parse.
+
+**Next**
+- **Mon 14:**
+  - Upper A at 06:30. Tonight's review ran past midnight, so under 5 h of sleep means the
+    short-night version: easy, 2 sets.
+  - Weigh in.
+  - The 800 m at 16:30.
+- **Garmin Connect:** edit 12 Dec's distance to 14.00 km before 25 Dec. Each sync refreshes the
+  last 14 days of activity summaries, and `distance_km` comes from the summary.
+- **W7 review, 20 Dec:**
+  - the 800 m, and the 1,000 m milestone on Mon 21
+  - the new aero-bar date
+  - sleep against the lights-out times
+  - the long-run HR cap
+  - push W8, the recovery week
+- **Still open:**
+  - aero bars, with no new date after 20 Dec
+  - what was eaten on the 6 and 13 Dec long rides (target 60 g/h)
+  - Wednesday's lesson main set
+  - shoes at about 629 km
+- **Uncommitted:** the W5- and W6-review edits to `PLAN.md`, `ATHLETE.md` and `CLAUDE.md`.
+  `sync.sh` commits `LOG.md` and `plan/` only. Stash `8th-december` is still listed.
+
+---
+
+## 2026-12-06 — W5 review; W6 as written; CSS test on 7 Dec
+
+**What Enri said**
+- W5 is done.
+- Thursday's quality run was on a treadmill: 15 min warm-up at 7–7.5 km/h, then 8×1 min at
+  9–10.5 km/h, faster each rep, with 45 s at 4 km/h between, all at 6 %, then 15 min cool-down.
+- Saturday's long run was on the treadmill too, at 1 %, with one gel at 40 min. Every 2.5 km Enri
+  slowed to drink and let HR come down.
+- A sudden personal issue on Sunday left time only for the long ride.
+- At the review:
+  - W6: "change nothing, I'm feeling fine, not strained, exhausted,... or anything / my HRV baseline
+    is changing as well".
+  - Monday as planned: Upper A at 06:30, the CSS test at 16:30.
+  - Saturday's long run on the treadmill, Sunday's ride on Zwift. "Why does Thu quality run focuse
+    on hills? I will race on flat course". After the answer: hills on the treadmill.
+  - Sleep: keep the plan's lights-out times.
+  - The lessons were all freestyle. Wed: 400 → 2×200 → 4×25 (25 m slow breaststroke, 25 m
+    freestyle with a fast kick) → 4×100 → 4×25. Fri: 8×100, then drills with fins.
+
+**Found**
+- **The week:** 15.2 h on the watch against 13.5 planned; load 1,056 (W4: 867), ACWR 1.0.
+  - Endurance was on plan: 10.8 h (swim 3.7, bike 4.5, run 2.6). Only Sunday's brick was missed.
+  - The gym took 4.35 h against about 2.4: sessions of 73, 100 and 88 min, with 32–36 min active.
+    Legs had a 31.7-min gap after the squats.
+- **Thu 3, treadmill hills:**
+  - Warm-up 15:00 at about 7.1 km/h, HR 140.
+  - Lap 2 (22 s) is the belt speeding up; lap 3 (1:48) holds rep 1 and its rest; reps 2–8 are the
+    63–67 s laps, rests 46–49 s.
+  - Rep max HR 156 → 172; rest-lap HR climbed 146 → 162. Cool-down 15:12 at HR 155.
+  - 44.6 min, 5.5 km on the belt, HR 149 avg, 173 max, RPE 3, feel strong.
+  - Against the written 8×40–45 s with a 90 s walk: a third to a half more work and half the rest.
+    9–10.5 km/h at 6 % is roughly 5:15 → 4:30/km on the flat (ACSM estimate). With HR climbing every
+    rep, it became an aerobic-interval session rather than short hill power.
+  - The `Run · 8× bridge hills` walk step ended on the lap button, so the 90 s was never timed.
+- **Sat 5, treadmill long run:** 13.01 km in 1:43:30, HR 152, 1 gel.
+  - 13.01 km is the belt's, saved at the end. The watch's own count was 13.43 km (its 13.00 km lap
+    ended 3 min before the stop), so its speeds read about 3 % high. On Thursday it read 1 % low.
+  - Five blocks of about 2.5 km, with about 1 min walking and drinking between (minutes 19, 39, 59,
+    79). HR fell 12–15 bpm at each break.
+  - HR held 152–156 from minute 8 to 95 while the belt rose in steps after each break: about
+    7.0 → 7.5 → 7.75 → 7.75 → 8.1 → 8.3 km/h. The last 8 min ran at HR 157–161; 23 min in Z3.
+  - Fuel: 1 gel in 1:43, about 15 g/h, against the plan's 30–60 g/h for runs over 75 min.
+  - **Aerobic read:** HR 150–155 over the first 30 min at about 7.3 km/h on the belt (about
+    8:15/km, 1 %). Indoors at 09:43, so it doesn't compare with the outdoor series (Aug–Oct
+    mornings: 7:40–8:35 at HR 148–157). A treadmill-only series from here.
+- **Tue 1, tempo + brick** (Zwift, 18:51):
+  - Tempo 128 W / HR 157, 127 W / HR 163, **137 W** / HR 167 (max 171), cadence 86–90. The easy
+    blocks at about 106 W sat at HR 154–160.
+  - Garmin's cycling LTHR is 163, so blocks 2–3 ran at threshold HR (Training Effect 3.6, "lactate
+    threshold"). Block 3 was 2 W over the 128–135 W band.
+  - Brick at 20:04, 28.9 °C / 34.4 °C feels-like: 1 km at 6:47/km (HR 164), then 3:13 at 6:58/km
+    (HR 170, max 172). The cap is 155.
+- **Fri 4, Z2 60'** (07:30): no HR for the first 4 min.
+  - Main 45 min at 117 W against 109 (ERG likely off): 114 W at HR 138, then 120 W at HR 149.
+  - The cool-down ran at 106 W (the file ramps 96 → 64), then 2 min at 111 W: off the bike at about
+    HR 153. The 29 Nov rule says spin easy to about 120.
+- **Sun 6, long ride 2:15** (Zwift, ERG, 18:40):
+  - 2:02 at 108 W. HR 137 → 145–150 by minutes 30–60. Enri then lowered the intensity to about
+    107 W, as the file says, and HR held 140–147. 29 of 122 min over 147.
+  - Decoupling 2.5 % (power:HR, first hour against second). Cadence 82 → 79.
+- **Lessons** (all freestyle):
+  - Wed 2, 50 m pool, about 2.05 km swum (2.1 in the table):
+    - warm-up 2×100 (2:38, 2:46) and 8×50 drill
+    - the coach's "400": the watch has 7 lengths (350 m). The first began about 31 s before the
+      lap, in two rest laps. **350 m in about 9:42, 2:46/100**: 25 Nov's pace (300 m at 2:46),
+      50 m further. No eighth length is in the file.
+    - 2×200: 5:34 (2:47/100), then 2:38 + 2:39 with a 13 s stop
+    - 4×100: 2:40, 3:10, 2:54, 2:33
+    - the 4×25s were 50 m lengths of half breaststroke, half freestyle, in 41–46 s. One was split
+      at the stroke switch (21 s + 29 s), a phantom 50 m.
+  - Fri 4: warm-up 2×100 (2:43, 2:36), 8×50 drill; **8×100 at about 2:46 on average** (2:42,
+    2:33, 2:42, 2:47, 2:53, 2:46, then a 200 in 5:46 with no lap press between the last two).
+    - The fins drills were entered in drill mode as 800 m + 100 m (13.5 + 1.5 min, HR 84–124):
+      1:41/100 at HR 111 is too fast and too easy for 900 m. Drill-mode distances are typed in by
+      hand. About 1.55 km plus the fins drills; 2.35 km in the table.
+- **Gym:**
+  - Loads climb every set (bench 10 → 12.5 → 15 kg, RDL 10 → 20 → 25, fly 5 → 20 → 30), so only
+    the last set is at working load. The weekly hard-set table in `PLAN.md` assumes three.
+  - The last sets of fly, rope pushdown and curl fell to 8 reps against ranges of 12–15 and 10–15,
+    past the 2–3 in reserve.
+  - Goblet squat 12 kg × 10 and RDL 25 kg × 10 are over their ranges: room to add load.
+- **Recovery:**
+  - 7-day HRV 43, 43, 42, 42, 43, 43, 43 against a floor of 44: under it for 16 days since 21 Nov.
+    Flat, not falling. Nightly HRV averaged 43.0 (W4: 43.9).
+  - The baseline band slid from 46–62 (9 Nov) to 44–56; RHR 7-day from 53 to 55.
+  - Readiness 35, 47, 25, 28, 49, 48, 18 (average 36; W4: 26).
+  - Training status PRODUCTIVE until 5 Dec, MAINTAINING on 6 Dec.
+- **Sleep:** 5.75 h a night (W4: 5.9), with naps of about 31 min a day.
+  - Asleep → awake for the nights ending Mon–Sun: 00:13 → 05:38, 01:19 → 08:30, 01:20 → 05:59,
+    01:14 → 07:49, 00:55 → 07:03, 23:36 → 06:43, 06:04 → 10:07 (the personal issue).
+  - Weeknight bedtimes ran 2–3 h after the plan's lights-out. That's about 1 h earlier than in
+    mid-November (about 01:50), but the 06:00–06:30 mornings moved wake-up by as much.
+- **Run zones:** 74 % of run time in Z0–2 (W0–W4: 49, 45, 27, 14, 67 %). The best yet.
+- **Bike:** cycling VO2max 46 → 44. It follows HR at power on indoor and evening rides.
+- **Weight:** 61.2 kg on 4 Dec, the first weigh-in since 18 Oct.
+- **Garmin Connect:** cycling FTP still 155 W (3 Nov). A 160 W FTP sits under Rowing power zones.
+
+**Guardrails**
+- **Sustained strain fires:** 7-day HRV under the floor for 7+ days (16). Raised once, as agreed
+  on 29 Nov.
+- **HRV under the floor for 3+ days fires** (the next quality session easy, the gym at 2 sets).
+- **Readiness < 30 on 3 of the last 5 mornings fires**, but only through Sunday's 18 after the
+  personal-issue night (2–3 Dec: 25, 28).
+- **Zones fire:** 74 % against 75 %. Tuesday's 10-min brick is the whole gap.
+- **Short night:** Tue → Wed 4.6 h, but Legs moved to 08:45; Sat → Sun 3.8 h, before an evening
+  easy ride. Not breached.
+- **ACWR** 1.0, **long run** (13 km against 21 km in 30 days), **pain** (none reported): clear.
+- **Enri kept W6 as written** on all of them: "change nothing, I'm feeling fine…". The override
+  covers W6. The guardrails are back in force from the 13 Dec review, and the short-night rule
+  stays in force all week.
+
+**Why hills for a flat race** (answered at the review)
+- Base 1's Thursday is strength work in running form, not race practice: leg strength and running
+  economy at low cost, inside "protect the speed, no new speed work".
+- Uphill, the landing impact peak drops away and push-off force rises: at +9°, no impact peak and
+  +75 % push-off; downhill raised impact 54 % (Gottschall & Kram 2005). 6 % is about 3.4°, so the
+  effect is smaller, in the same direction. Kind to the outer left knee.
+- Uphill intervals improved 5 km time trials by about 2 % in trained runners, and running economy
+  by 2.4 % at the hardest intensity (Barnes 2013).
+- W5–W6 are the only hill weeks. From W7 every Thursday is flat: 6×2 min at 10K effort, then Base
+  2's 3×8 → 4×10 min, Build's tempo and Specific's 70.3 effort.
+
+**Agreed**
+- **W6 as written** (`PLAN.md`, This week), with no new caps. The coaching points are execution
+  tips inside the plan's own caps:
+  - bricks start at a jog, about 8:30–9:00/km
+  - two fans on high and a bottle an hour on the trainer
+  - Friday with ERG on, and the cool-down spun to about HR 120
+  - long-ride cadence back to 85+
+  - 2–3 gels on the 14 km
+  - the gym at one working weight across the sets, with timed rests
+- **Mon 7:** Upper A at 06:30, about a step lighter; the CSS test at 16:30–17:00. The test replaces
+  the 6×100, as a milestone does.
+- **Thu 10:** hills on the treadmill in the written format: 8×40–45 s at 6 %, a 90 s walk timed by
+  the watch. The last hill week.
+- **Sat 12:** the 14 km on the treadmill, ended at the belt's 14.0 km.
+- **Sun 13:** the 2:30 on Zwift from about 06:00, the brick at about 08:35.
+- **Sleep:** the plan's lights-out times stay.
+- **Docs:**
+  - `PLAN.md`: This week, and the hills note by the run caps.
+  - `plan/2026-11-30.json`, the W5 backfill that closes the 29 Nov open item, and
+    `plan/2026-12-07.json`. Both pass `training_data.plan`.
+  - `ATHLETE.md`: weight and the 2 and 4 Dec swims.
+  - `CLAUDE.md`: the lesson strokes, drill-mode distances, split lengths, treadmill distance.
+
+**Pushed** (7 Dec, about 01:00)
+
+| Date | Garmin calendar | Zwift, Custom Workouts |
+|---|---|---|
+| Mon 7 | Swim · CSS test (new), Strength · Upper A | |
+| Tue 8 | Run · Brick 10' | Ride - 3x12' tempo + spin-ups (new) |
+| Wed 9 | Strength · Legs | |
+| Thu 10 | Run · 8× treadmill hills (new) | |
+| Fri 11 | | Ride - Z2 60' (`Ride_Z2_60_Base1.zwo`, kept) |
+| Sat 12 | Run · LR 14 km (new), Strength · Upper B | |
+| Sun 13 | Run · Brick 10' | Ride - Long 2:30 Z2 (new) |
+
+- **`Swim · CSS test`:** 25 m pool. 300 easy, 4×50 drill on 15 s, 2×50 build on 20 s, 2 min rest.
+  The 400 trial, the 10 min easy and the 200 trial each end on the lap button; 200 easy to finish.
+- **`Run · 8× treadmill hills`:** the bridge workout with a timed 90 s walk in place of the
+  lap-button walk.
+- **`Run · LR 14 km`:** one step at HR 100–155, ended on the lap button at the belt's 14.0 km.
+- **The `.zwo` files:** `Ride_3x12_tempo.zwo` (76 min, tempo at 0.80) and `Ride_Long_2h30_Z2.zwo`
+  (150 min: 10 min warm-up, 2:17 at 0.68, 3 min easy).
+- **Read back:** one calendar entry per Garmin item for 7–13 Dec and nothing else; no third-party
+  items. Both `.zwo` files parse, beside the three W5 files.
+
+**Next**
+- **Today:** the CSS test. If it isn't on the watch, swim a plain Pool Swim and press lap after
+  each trial.
+- **Garmin Connect:** set cycling FTP to 160 W.
+- **Weigh in** on Monday mornings.
+- **W6 review, 13 Dec:**
+  - the CSS result, the paces it sets, and whether the milestones still fit
+  - 7-day HRV with the guardrails back in force
+  - sleep against the lights-out times
+  - the treadmill aerobic read
+  - push W7, and ask whether Sunday goes outdoors on the aero bars
+- **Still open:**
+  - aero bars by 20 Dec (13 days)
+  - shoes at about 608 km (580 on 23 Nov plus 27.7 km)
+  - what was eaten on Sunday's ride (target 60 g/h)
+
+**Sources**
+- [Gottschall & Kram 2005: ground reaction forces during downhill and uphill running](https://pubmed.ncbi.nlm.nih.gov/15652542/)
+- [Barnes et al. 2013: effects of different uphill interval-training programs on running economy and performance](https://pubmed.ncbi.nlm.nih.gov/23538293/)
+
+---
+
 ## 2026-12-03 — Thursday hills on the treadmill; the Sunday ride on Zwift
 
 **What Enri said**

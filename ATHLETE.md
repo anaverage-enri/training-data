@@ -5,7 +5,7 @@
 - Job: Software Engineer
 - DOB: 25th October 1999
 - Height: 164cm
-- Weight: ~62kg
+- Weight: 61.2 kg (4th December 2026)
 
 ## Background
 - **Badminton:** since September 2024, 4–5 sessions a week for two years. Cut back once running
@@ -27,6 +27,11 @@
   - 30th November 2026, in the 25 m pool: 6×100 m at 2:39–2:50 on 30 s rest, then 500 m
     continuous in 14:36 (2:55/100 m) at 3/10. Felt it could go much further; the walls give a
     breath at every turn.
+  - 2nd December 2026 (lesson, 50 m pool): the coach's continuous 400 m was recorded as 7 lengths,
+    350 m in about 9:42 (2:46/100 m), the 25th November pace for 50 m more. 2×200 m at
+    2:39–2:47/100 m. 4th December: 8×100 m averaging about 2:46/100 m.
+  - 7th December 2026, the first CSS test, in the 25 m pool and all freestyle: 400 m in 10:02
+    (2:31/100 m, out at 2:24 for the first 100) and 200 m in 4:47 (2:24/100 m).
   - The watch logs most of this freestyle as breaststroke, in both pools: the lengths and the
     manual laps are right, the stroke label is not. Lesson "breaststroke" before 25th November was
     read as the coach's warm-up, cool-down and drills; some of it may have been freestyle too.
@@ -125,7 +130,8 @@ copies go stale.
 
 - **Bike FTP: 160 W**, tested on 29th November 2026 with Zwift's FTP Test [Standard]: 167.9 W for
   20 min, on the crank meter. Zwift set 160 W itself; Garmin still had its 155 W estimate that day.
-- **Swim CSS:** not tested yet. The first test is on 7th December 2026.
+- **Swim CSS: 2:37/100 m**, tested on 7th December 2026 in the 25 m pool: 400 m in 10:02 and
+  200 m in 4:47, all freestyle. The next tests are on 18th January and 8th March 2027.
 
 ## Injury history and constraints
 - No diagnosed injuries so far (22nd November 2026).
@@ -163,7 +169,7 @@ copies go stale.
 - Cockpit: the stock Branta one-piece alloy aero bar and stem, 80 mm stem and 380 mm bar, with the
   hoses in a groove under the bar. It has no round section, so standard 31.8 mm clip-ons don't
   fit. Clip-ons and the bike fit are pending, with the bars targeted for 20th December (23rd
-  November 2026).
+  November 2026). They won't be on by then; the new date is open (13th December 2026).
 - Tyres: GP5000S TR 700x32
 - Pedals: Shimano PD-R550
 - Power meter: built-in Branta Alloy Power Meter Crankset, on every ride since 27th September 2026
