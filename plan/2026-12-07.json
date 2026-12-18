@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/plan-week.schema.json",
+  "week_of": "2026-12-07",
+  "label": "W6",
+  "phase": "Base 1",
+  "focus": "The second Base 1 week, as written: the first CSS test sets the swim paces, the tempo grows to 3×12 min, the long run to 14 km and the long ride to 2:30.",
+  "hours": { "low": 13.5, "high": 14.5 },
+  "guardrails": {
+    "readiness_floor": 30,
+    "readiness_window": 5,
+    "readiness_hits": 3,
+    "hrv_days": 3,
+    "hrv_strain_days": 7,
+    "short_night_h": 5,
+    "acwr_max": 1.5,
+    "easy_run_share": 0.75,
+    "long_run_growth": 0.1
+  },
+  "sessions": [
+    {
+      "date": "2026-12-07",
+      "slot": "am",
+      "discipline": "strength",
+      "title": "Strength · Upper A",
+      "minutes": 45,
+      "why": "Upper-body strength, with lighter weights so this afternoon's CSS test isn't flat.",
+      "details": "06:30. As written, about one step lighter on each lift. Under 5 h of sleep: easy and short, 2 sets. One working weight across the sets, with a ramp set before the first two lifts."
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · CSS test",
+      "minutes": 50,
+      "key": true,
+      "why": "The first CSS test: it sets every swim pace in Base, and shows the gap to the 2:15/100 that sub-6:30 needs.",
+      "details": "25 m pool, 16:30–17:00. 300 easy, 4×50 drill, 2×50 build, 2 min rest. **400 m time trial**: hard and even, start near your 6×100 pace (2:40–2:45), empty it over the last 100. 10 min easy. **200 m time trial**: hard from the wall. 200 easy. Press lap at the wall to end each trial. CSS per 100 m = (T400 − T200) / 2. The test replaces the 6×100, as a milestone does."
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "pm",
+      "discipline": "bike",
+      "title": "Ride · 3×12' tempo + spin-ups",
+      "minutes": 76,
+      "key": true,
+      "why": "Tempo builds the muscular endurance for 90 km at race power; the blocks grow from 10 to 12 min.",
+      "details": "Zwift, Custom Workouts: \"Ride - 3x12' tempo + spin-ups\", ~19:00. 3×12 min at 128 W (80 %), 85–90 rpm, 5 min easy between; 6×1 min spin-ups; 3 min easy. ERG on, two fans on high from the start, a bottle an hour: on 1 Dec the evening blocks reached threshold HR."
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "pm",
+      "discipline": "run",
+      "title": "Run · Brick 10'",
+      "minutes": 10,
+      "why": "Running straight off the bike, the 70.3's second transition.",
+      "details": "HR ≤ 155. Start at a jog, about 8:30–9:00/km: off the bike the legs feel fresh but HR is already near 150. On 1 Dec it ran 6:47/km at HR 164–172."
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "am",
+      "discipline": "strength",
+      "title": "Strength · Legs",
+      "minutes": 55,
+      "why": "The one heavy leg session, about 35 h before Thursday's run.",
+      "details": "06:30. Moderate loads, 2–3 reps in reserve. The goblet squat (12 kg × 10) and the RDL (25 kg × 10) were over their ranges on 2 Dec: add the smallest step."
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Lesson",
+      "minutes": 90,
+      "why": "The fixed Wednesday lesson."
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "pm",
+      "discipline": "run",
+      "title": "Run · 8× treadmill hills",
+      "minutes": 45,
+      "key": true,
+      "why": "Short hills build leg strength and economy with little impact on the knee. The last hill week: from W7 every Thursday is flat.",
+      "details": "~18:30, gym treadmill, from the watch's Treadmill activity. 15 min easy at 1 %. **8×40–45 s at 6 %**, about 9–10.5 km/h (about 5K effort): press lap as you slow the belt. **Walk 90 s**, timed by the watch, incline left up. 10 min easy. Stop if the knee changes the stride."
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "am",
+      "discipline": "bike",
+      "title": "Ride · Z2 60'",
+      "minutes": 60,
+      "why": "Easy aerobic volume on the trainer, before the evening lesson.",
+      "details": "Zwift: \"Ride - Z2 60'\", ~06:30. 109 W (68 %), ERG on, 85–90 rpm, HR ≤ 147. 10 min cool-down: keep spinning until HR is about 120 before you get off."
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Lesson",
+      "minutes": 90,
+      "why": "The fixed Friday lesson."
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "am",
+      "discipline": "run",
+      "title": "Run · LR 14 km",
+      "minutes": 115,
+      "distance_km": 14,
+      "key": true,
+      "why": "The long run grows by 1 km. On the treadmill this week.",
+      "details": "Treadmill at 1 %, from ~06:30. HR 150–155, never above 155. Press lap at 14.0 km on the belt: the watch reads about 3 % high indoors. A gel at 30, 60 and 90 min; drink at every break. Save with the belt's distance."
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "pm",
+      "discipline": "strength",
+      "title": "Strength · Upper B",
+      "minutes": 45,
+      "why": "The physique session: chest, back, shoulders and arms, a second hit each week.",
+      "details": "Afternoon. One working weight across the sets, 2–3 reps in reserve. Lights-out 21:30."
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "am",
+      "discipline": "bike",
+      "title": "Ride · Long 2:30 Z2",
+      "minutes": 150,
+      "key": true,
+      "why": "The long ride grows 15 min. On Zwift, so the brick follows straight on.",
+      "details": "Zwift: \"Ride - Long 2:30 Z2\", from about 06:00. 109 W (68 %), 85–90 rpm, HR ≤ 147: lower the intensity if HR goes past it. 60 g of carbs an hour. 3 min easy, then straight into the brick."
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "am",
+      "discipline": "run",
+      "title": "Run · Brick 10'",
+      "minutes": 10,
+      "why": "Running off the long ride, in the heat-practice window at about 08:35.",
+      "details": "HR ≤ 155, started at a jog. Lights-out 21:30."
+    }
+  ]
+}

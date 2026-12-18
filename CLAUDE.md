@@ -86,11 +86,27 @@ value. It does not mean zero.
   FTP in `raw/profile.json`.
 - `cadence` is steps per minute on foot, rpm on the bike, strokes per minute in the pool.
 - Swim strokes are unreliable: the watch labels most of my freestyle as breaststroke, in both
-  pools. The 25 and 27 Nov 2026 lessons were all freestyle; for any other session, ask me what the
-  set was. The lengths and my manual laps are right, so take the stroke from what I say. Drill-mode lengths share one time across their lap.
+  pools. The 25 and 27 Nov and the 2 and 4 Dec 2026 lessons were all freestyle, apart from the
+  breaststroke halves of the 2 Dec 4×25s, and so was the 7 Dec CSS test. The 9 and 11 Dec
+  lessons had drills with fins: their fastest laps (1:48–1:52/100 on 9 Dec, 1:10–1:25/100 on
+  11 Dec) are fins or split lengths. The 11 Dec
+  main set was 10×50 m under 40 strokes per 50 m, then 10×50 m with a pull buoy; the 9 Dec main
+  set isn't known. For any other session, ask me what the set was. The
+  lengths and my manual laps are right, so take the stroke from what I say. Drill-mode lengths
+  share one time across their lap, and drill-mode distances are typed in by hand on the watch, so
+  they can be wrong: the 4 Dec fins drills went in as 800 m + 100 m, at 1:41/100 and HR 111.
   Watch for phantom lengths: a 10–60 s "length" with few strokes, or a drill lap far too fast to
   be real: the 600 m in 12 s that ends the 14 Nov swim (1.82 km in the table, about 1.2 km swum),
-  or the 50 m in 3 s from a bumped button on 30 Nov (1.6 km in the table, 1.55 km swum).
+  or the 50 m in 3 s from a bumped button on 30 Nov (1.6 km in the table, 1.55 km swum). A stroke
+  switch mid-length can split one length in two, a phantom 50 m (2 Dec: 21 s + 29 s). A double lap
+  press at a start can put the first part of a rep in the rest laps: the 2 Dec "400" began 31 s
+  before its lap.
+- Treadmill runs: `distance_km` is the belt's, entered when I save. The FIT stream's speed and lap
+  distances are the watch's own estimate, off by up to 10 % either way: 13.43 km against the
+  belt's 13.01 on 5 Dec, about 1 % low on 3 Dec, 4.88 km against 5.45 on the 10 Dec hills. Scale
+  the per-minute speeds by belt ÷ watch distance. When I forget to enter it, the table holds the
+  watch's estimate until the distance is edited in Garmin Connect, within the sync's 14-day
+  refresh: 15.46 km on 12 Dec, when the belt read 14.0.
 - `rpe` is my rating on Garmin's 10–100 scale (30 means 3/10). `feel` runs 0 very weak, 25 weak,
   50 normal, 75 strong, 100 very strong.
 - `weather_*` is the weather-station reading at the start. It is blank for indoor sessions.
@@ -111,7 +127,10 @@ value. It does not mean zero.
 **FIT units.** The `fit` command prints Garmin's raw fields: speed in m/s, distance in m, times in
 seconds, timestamps in UTC (I am UTC+7). For running, `avg_cadence` is strides per minute —
 double it for steps — and `avg_step_length` and `avg_vertical_oscillation` are in mm. In Zwift
-files, every workout block and every free-ride split is a lap.
+files, every workout block and every free-ride split is a lap. Zwift also writes its workout target
+for every second as a developer field, `target_power`, rounded to the nearest 5 W: 0.68 × 160 =
+108.8 W went in as 110, and 0.80 × 160 as 130. `read_fit` keys a record's `developer_fields` by
+the field's position in `field_description_mesgs`, not by its number.
 
 ## Working style
 

@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/plan-week.schema.json",
+  "week_of": "2026-12-14",
+  "label": "W7",
+  "phase": "Base 1",
+  "focus": "The last Base 1 week, as written: 800 m continuous with touch-and-go turns, the tempo grows to 3×15 min, the first flat Thursday at 10K effort, the long run to 15 km and the long ride to 2:45.",
+  "hours": { "low": 14, "high": 15 },
+  "guardrails": {
+    "readiness_floor": 30,
+    "readiness_window": 5,
+    "readiness_hits": 3,
+    "hrv_days": 3,
+    "hrv_strain_days": 7,
+    "short_night_h": 5,
+    "acwr_max": 1.5,
+    "easy_run_share": 0.75,
+    "long_run_growth": 0.1
+  },
+  "sessions": [
+    {
+      "date": "2026-12-14",
+      "slot": "am",
+      "discipline": "strength",
+      "title": "Strength · Upper A",
+      "minutes": 45,
+      "why": "Upper-body strength: chest, lats, shoulders and arms, the first of the week's two upper sessions.",
+      "details": "06:30. 3 sets, 2–3 reps in reserve. One working weight after a ramp set. The smallest step where every set reached the top of its range on 7 Dec: bench 25 × 10, pulldown 25 × 10, shoulder press 20 × 10, row 40 × 10, curl 15 × 12, triceps 15 × 12. Under 5 h of sleep: easy and short, 2 sets. Weigh in before breakfast."
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · 6×100 + 800 continuous",
+      "minutes": 65,
+      "key": true,
+      "why": "The 800 m is the step from 500 m to the 1,000 m milestone on 21 Dec, now with touch-and-go turns: the sea has no walls.",
+      "details": "25 m pool, 16:30–17:00. 200 easy, 4×50 drill on 15 s, **6×100 at 2:43–2:48** (CSS 2:37 + 5–10 s) on 20 s rest, 1 min rest, **800 m continuous** at about 2:50–2:55, touch-and-go turns: one breath at the wall, no hanging on. 100 easy. Press lap at the wall to end the 800."
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "pm",
+      "discipline": "bike",
+      "title": "Ride · 3×15' tempo + spin-ups",
+      "minutes": 85,
+      "key": true,
+      "why": "The last tempo step of Base 1: 45 min at 80 % builds the muscular endurance for 90 km at race power.",
+      "details": "Zwift, Custom Workouts: \"Ride - 3x15' tempo + spin-ups\", ~19:00. 3×15 min at 128 W (80 %), **never above 135 W**, ERG on, 85–90 rpm, 5 min easy between; 6×1 min spin-ups; 3 min easy. On 8 Dec blocks 1 and 3 ran 137–139 W. Two fans on high, a bottle an hour."
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "pm",
+      "discipline": "run",
+      "title": "Run · Brick 10'",
+      "minutes": 10,
+      "why": "Running straight off the bike, the 70.3's second transition.",
+      "details": "HR ≤ 155, from a jog at about 8:30–9:00/km. On 8 Dec it went 7:41/km at HR 154: do it the same way."
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "am",
+      "discipline": "strength",
+      "title": "Strength · Legs",
+      "minutes": 55,
+      "why": "The one heavy leg session, about 35 h before Thursday's run. Last week's was dropped after a 3-hour night.",
+      "details": "06:30. Moderate loads, 2–3 reps in reserve. Goblet squat and RDL one step up from 2 Dec (12 kg × 10, 25 kg × 10), the rest at 2 Dec's loads. Under 5 h of sleep: easy and short, 2 sets."
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Lesson",
+      "minutes": 90,
+      "why": "The fixed Wednesday lesson."
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "pm",
+      "discipline": "run",
+      "title": "Run · 6×2' @ 10K effort",
+      "minutes": 47,
+      "key": true,
+      "why": "The first flat Thursday after the hill weeks: short reps at 10K effort keep the half-marathon speed while Base builds the engine.",
+      "details": "~18:30 on the loop, or the gym treadmill at 1 %. 15 min easy, HR ≤ 155. **6×2 min at 10K effort**: about 10–10.5 km/h (5:45–6:00/km), RPE 7–8; HR lags, don't chase it. On the loop a lap at this effort takes about 2:15–2:20, so each rep ends just short of a lap: pace by feel, since the watch's pace jumps in the bends. If the track is quiet, run reps 2, 4 and 6 clockwise. **2 min easy jog** between: jog, don't walk. 10 min easy. If feels-like is over 35 °C at 18:30, start at 19:30 and do 4 reps. Stop if the knee changes the stride. On the treadmill, enter the belt's distance when you save."
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "am",
+      "discipline": "bike",
+      "title": "Ride · Z2 60'",
+      "minutes": 60,
+      "why": "Easy aerobic volume on the trainer before the evening lesson.",
+      "details": "Zwift: \"Ride - Z2 60'\", ~06:30. 109 W (68 %), ERG on, 85–90 rpm, HR ≤ 147. When the workout ends, keep spinning under 80 W until HR is about 120: on 11 Dec you got off at about 139."
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Lesson",
+      "minutes": 90,
+      "why": "The fixed Friday lesson."
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "am",
+      "discipline": "run",
+      "title": "Run · LR 15 km",
+      "minutes": 120,
+      "distance_km": 15,
+      "key": true,
+      "why": "The long run grows by 1 km, the last step before the recovery week.",
+      "details": "From ~06:30, outdoors or on the treadmill at 1 %. HR 150–155, never above 155: **at the first touch of 155, take 0.3 km/h off the belt** (on 12 Dec HR sat at 156–161 for 17 min, 7 of them in the last 15). A gel at 30, 60 and 90 min (12 Dec: 2). Treadmill: press lap at the belt's 15.0 km and **enter the belt's distance when you save** (12 Dec: the watch said 15.46, the belt 14.0)."
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "pm",
+      "discipline": "strength",
+      "title": "Strength · Upper B",
+      "minutes": 45,
+      "why": "The physique session: chest, back, shoulders and arms, a second hit each week.",
+      "details": "Afternoon. 3 sets, 2–3 reps in reserve, one working weight after a ramp set. The smallest step on the incline press (30 × 12), pulldown (25 × 12), cable row (30 × 12), fly (20 × 15), face pull (10 × 15) and curl (10 × 15): all at the top of their range on 12 Dec. Hold the lateral raise and pushdown, which dropped on the last set. Lights-out 21:30."
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "am",
+      "discipline": "bike",
+      "title": "Ride · Long 2:45 Z2",
+      "minutes": 165,
+      "key": true,
+      "why": "The longest ride of Base 1, on Zwift so the brick follows straight on. On the hoods: the aero bars aren't on yet.",
+      "details": "Zwift: \"Ride - Long 2:45 Z2\", from about 06:00. 109 W (68 %), ERG on, 85–90 rpm (84 on 13 Dec), HR ≤ 147: lower the intensity if HR goes past it. 60 g of carbs an hour, something every 20 min. 3 min easy, then straight into the brick."
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "am",
+      "discipline": "run",
+      "title": "Run · Brick 10'",
+      "minutes": 10,
+      "why": "Running off the long ride: it was missed the last two Sundays.",
+      "details": "HR ≤ 155, from a jog, at about 08:50. Lights-out 21:30."
+    }
+  ]
+}
