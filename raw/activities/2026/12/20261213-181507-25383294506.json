@@ -200,7 +200,7 @@
     "isElevationCorrected": false,
     "isFavorite": false,
     "isManualActivity": false,
-    "isPR": true,
+    "isPR": false,
     "isParent": false,
     "isPurposeful": false,
     "lapCount": 4,
@@ -247,7 +247,7 @@
     "powerTimeInZone_5": 36.0,
     "powerTimeInZone_6": 13.0,
     "powerTimeInZone_7": 1.0,
-    "pr": true,
+    "pr": false,
     "privacy": {
       "typeId": 2,
       "typeKey": "private"

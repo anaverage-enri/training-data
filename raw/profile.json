@@ -225,23 +225,23 @@
       "value": 150041.0625
     },
     {
-      "actStartDateTimeInGMTFormatted": "2026-12-13T11:15:07.0",
-      "activityId": 25383294506,
-      "activityName": "Zwift - Long 2:30 Z2",
-      "activityStartDateTimeInGMT": 1797160507000,
-      "activityStartDateTimeLocal": 1797185707000,
-      "activityStartDateTimeLocalFormatted": "2026-12-13T18:15:07.0",
+      "actStartDateTimeInGMTFormatted": "2026-12-20T11:22:55.0",
+      "activityId": 25453876234,
+      "activityName": "Zwift - Long 2:45 Z2",
+      "activityStartDateTimeInGMT": 1797765775000,
+      "activityStartDateTimeLocal": 1797790975000,
+      "activityStartDateTimeLocalFormatted": "2026-12-20T18:22:55.0",
       "activityType": "virtual_ride",
-      "id": 3097413209,
+      "id": 3101470622,
       "poolLengthUnit": null,
-      "prStartTimeGmt": 1797160507000,
-      "prStartTimeGmtFormatted": "2026-12-13T11:15:07.0",
+      "prStartTimeGmt": 1797765775000,
+      "prStartTimeGmtFormatted": "2026-12-20T11:22:55.0",
       "prStartTimeLocal": null,
       "prStartTimeLocalFormatted": null,
       "prTypeLabelKey": null,
       "status": "ACCEPTED",
       "typeId": 9,
-      "value": 460.0
+      "value": 492.0
     },
     {
       "actStartDateTimeInGMTFormatted": "2026-11-28T23:43:12.0",
@@ -367,14 +367,14 @@
       "activityType": null,
       "id": 2938770805,
       "poolLengthUnit": null,
-      "prStartTimeGmt": 1797613200000,
-      "prStartTimeGmtFormatted": "2026-12-18T17:00:00.0",
-      "prStartTimeLocal": 1797638400000,
-      "prStartTimeLocalFormatted": "2026-12-19T00:00:00.0",
+      "prStartTimeGmt": 1797699600000,
+      "prStartTimeGmtFormatted": "2026-12-19T17:00:00.0",
+      "prStartTimeLocal": 1797724800000,
+      "prStartTimeLocalFormatted": "2026-12-20T00:00:00.0",
       "prTypeLabelKey": null,
       "status": "ACCEPTED",
       "typeId": 16,
-      "value": 26.0
+      "value": 27.0
     },
     {
       "actStartDateTimeInGMTFormatted": "2026-11-27T10:37:54.0",
