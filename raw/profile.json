@@ -367,14 +367,14 @@
       "activityType": null,
       "id": 2938770805,
       "poolLengthUnit": null,
-      "prStartTimeGmt": 1797699600000,
-      "prStartTimeGmtFormatted": "2026-12-19T17:00:00.0",
-      "prStartTimeLocal": 1797724800000,
-      "prStartTimeLocalFormatted": "2026-12-20T00:00:00.0",
+      "prStartTimeGmt": 1797786000000,
+      "prStartTimeGmtFormatted": "2026-12-20T17:00:00.0",
+      "prStartTimeLocal": 1797811200000,
+      "prStartTimeLocalFormatted": "2026-12-21T00:00:00.0",
       "prTypeLabelKey": null,
       "status": "ACCEPTED",
       "typeId": 16,
-      "value": 27.0
+      "value": 28.0
     },
     {
       "actStartDateTimeInGMTFormatted": "2026-11-27T10:37:54.0",
@@ -446,27 +446,50 @@
       "value": 602.2030029296875
     },
     {
-      "actStartDateTimeInGMTFormatted": "2026-12-14T09:49:28.0",
-      "activityId": 25390983219,
-      "activityName": "Swim \u00b7 6\u00d7100 + 800 continuous",
-      "activityStartDateTimeInGMT": 1797241768000,
-      "activityStartDateTimeLocal": 1797266968000,
-      "activityStartDateTimeLocalFormatted": "2026-12-14T16:49:28.0",
+      "actStartDateTimeInGMTFormatted": "2026-12-21T09:24:45.0",
+      "activityId": 25460916750,
+      "activityName": "Swim \u00b7 1,000 m continuous",
+      "activityStartDateTimeInGMT": 1797845085000,
+      "activityStartDateTimeLocal": 1797870285000,
+      "activityStartDateTimeLocalFormatted": "2026-12-21T16:24:45.0",
       "activityType": "lap_swimming",
-      "id": 3097935482,
+      "id": 3101916639,
       "poolLengthUnit": {
         "factor": 100.0,
         "id": 1,
         "key": "meter"
       },
-      "prStartTimeGmt": 1797243865000,
-      "prStartTimeGmtFormatted": "2026-12-14T10:24:25.0",
+      "prStartTimeGmt": 1797846350000,
+      "prStartTimeGmtFormatted": "2026-12-21T09:45:50.0",
       "prStartTimeLocal": null,
       "prStartTimeLocalFormatted": null,
       "prTypeLabelKey": null,
       "status": "ACCEPTED",
       "typeId": 22,
-      "value": 1244.6180419921875
+      "value": 1219.4239501953125
+    },
+    {
+      "actStartDateTimeInGMTFormatted": "2026-12-21T09:24:45.0",
+      "activityId": 25460916750,
+      "activityName": "Swim \u00b7 1,000 m continuous",
+      "activityStartDateTimeInGMT": 1797845085000,
+      "activityStartDateTimeLocal": 1797870285000,
+      "activityStartDateTimeLocalFormatted": "2026-12-21T16:24:45.0",
+      "activityType": "lap_swimming",
+      "id": 3101916640,
+      "poolLengthUnit": {
+        "factor": 100.0,
+        "id": 1,
+        "key": "meter"
+      },
+      "prStartTimeGmt": 1797845948000,
+      "prStartTimeGmtFormatted": "2026-12-21T09:39:08.0",
+      "prStartTimeLocal": null,
+      "prStartTimeLocalFormatted": null,
+      "prTypeLabelKey": null,
+      "status": "ACCEPTED",
+      "typeId": 23,
+      "value": 1621.7950439453125
     }
   ],
   "power_zones": [

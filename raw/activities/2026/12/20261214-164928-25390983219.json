@@ -257,7 +257,7 @@
     "isElevationCorrected": false,
     "isFavorite": false,
     "isManualActivity": false,
-    "isPR": true,
+    "isPR": false,
     "isParent": false,
     "isPurposeful": false,
     "lapCount": 32,
@@ -276,7 +276,7 @@
     "ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/9829d88b-d1ab-4620-a931-89223571617a-prth.png",
     "parent": false,
     "poolLength": 2500.0,
-    "pr": true,
+    "pr": false,
     "privacy": {
       "typeId": 2,
       "typeKey": "private"
