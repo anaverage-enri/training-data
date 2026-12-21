@@ -155,8 +155,8 @@ for the headwind, the bridges and the U-turns.
 | 4 | 23 Nov | Recover + test | 9 (7.5 done) | Sun 29: FTP test, 160 W | — | done; the skipped swim benchmark became the 7 Dec CSS test |
 | 5 | 30 Nov | Base 1 | 13.5 (15.2 done) | 2:15 + 10 | 13 km | done; the long run went on the treadmill, Sunday's brick was missed (personal issue) |
 | 6 | 7 Dec | Base 1 | 14 (15.4 done) | 2:30 + 10 | 14 km | done; CSS 2:37/100 on Mon 7; Legs dropped after a 3 h night, and the long ride went to the evening without the brick |
-| 7 | 14 Dec | Base 1 | 14.5 | 2:45 + 10 | 15 km | the aero bars won't be on by Sun 20 (13 Dec): new date open |
-| 8 | 21 Dec | Recovery | 9 | 2:00 easy | 10 km | Mon 21: 1,000 m continuous |
+| 7 | 14 Dec | Base 1 | 14.5 (14.9 done) | 2:45 + 10 | 15 km | done; 800 m continuous at 2:46/100 on Mon 14; every morning session ran late or was skipped; the long run went 43 min over HR 155 |
+| 8 | 21 Dec | Recovery | 10.5 | 2:00 easy + 10 | 10 km | Mon 21: 1,000 m continuous; sessions at about 08:00, lights-out 23:30 (20 Dec) |
 | 9 | 28 Dec | Base 2 | 14.5 | 2:45 + 15, 2×10 min at 76–80 % | 15 km | Fri 1 Jan: 2:00 ride; Thu swim if cleared |
 | 10 | 4 Jan | Base 2 | 15 | 3:00 + 15, 2×15 min at 76–80 % | 16 km | |
 | 11 | 11 Jan | Base 2 | 15 | 3:00 + 15, 2×20 min at 76–80 % | 16 km | Mon 11: 1,500 m continuous |
@@ -357,7 +357,7 @@ How the week is split:
 |---|---|---|---|---|
 | 1 | Back squat; learn it as a goblet squat, or use the leg press if your back complains | 3 × 5–8 | 2–3 min | quads, glutes; bike power |
 | 2 | Romanian deadlift | 3 × 6–8 | 2 min | hamstrings, glutes; the run |
-| 3 | Bulgarian split squat, dumbbells | 2 × 8 per leg in W5–W7, then 3 | 90 s | single-leg strength |
+| 3 | Bulgarian split squat: one dumbbell, in the hand opposite the working leg | 2 × 8 per leg in W5–W7, then 3 | 90 s | single-leg strength, hip stability |
 | 4 | Leg curl | 3 × 10–12 | 60–90 s | hamstrings |
 | 5 | Standing calf raise, 3 s down | 3 × 10–12 | 60–90 s | calves, Achilles |
 | 6 | Seated calf raise, 3 s down | 3 × 12–15 | 60 s | soleus, for the cramps |
@@ -400,6 +400,12 @@ How the week is split:
 - **Tempo:** lower every rep over 2–3 s, the calf raises above all.
 - **Progression:** when every set reaches the top of its rep range, add the smallest step the
   next time.
+- **Suggested weights** (from 21 Dec): every push puts this week's weight on each lift, on the
+  watch (the step's target weight, with last time's sets in its note) and in **This week**. The
+  weights come from the last logged sets and the rule above: the smallest step is 2.5 kg on
+  dumbbells, and the next pin or plate on machines and cables. Recovery weeks keep last time's
+  weights at 2 sets. Log the weight the same way every time: one dumbbell's weight, a barbell's
+  total, a machine's pin.
 - **Technique:** learn the back squat as a goblet squat first. If the gym offers an induction,
   use it for the squat, the RDL and the bench.
 - **Logging:** record every session on the watch as Strength, so the sets and reps reach the
@@ -433,7 +439,8 @@ How the week is split:
 
 - Moved forward at the W4 review: the lessons already hold 300 m continuous and 4×200 m, and
   425 m was done on 7 Nov. Moved forward again on 30 Nov: 500 m continuous went 2:55/100 at
-  RPE 3, with more left. The 7 Dec CSS test confirms them: 400 m in 10:02 at 2:31/100.
+  RPE 3, with more left. The 7 Dec CSS test confirms them: 400 m in 10:02 at 2:31/100. On 14 Dec
+  the 800 went 22:12 (2:46/100), evenly paced, with touch-and-go turns at RPE 4.
 - **Turns:** from W7, continuous swims and milestones are touch-and-go: one breath on the turn,
   no hanging on the wall, because the sea has no walls. From 1 Mar, no push-offs either.
 - On a milestone Monday, the milestone replaces the 100s.
@@ -453,45 +460,107 @@ How the week is split:
 
 ---
 
-## This week: W7, 14 – 20 Dec
+## This week: W8, 21 – 27 Dec
 
-Base 1, 14.5 h, as written: the last Base 1 week before the W8 recovery week. At the W6 review no
-recovery guardrail fired. 7-day HRV was back over the floor from 9 Dec (45 against 43), and only
-the long-run HR cap fired (17 min over 155). Every W6 session set before 08:00 was moved, started
-late or missed; offered later morning starts, Enri kept the 06:30 slots and the lights-out times:
-"As written". The short-night rule stays in force. Sunday is on Zwift, on the hoods: the aero bars
-won't be on by 20 Dec.
+Recovery, about 10.5 h at about 62 % of W7's load. The lessons and the gym at 2 sets are 4.8 h of
+it, so the row moved up from 9 h. At the W7 review no recovery guardrail fired, but two others did:
+the zones (54 % of run time in Z0–2) and the long-run HR cap (43 min over 155). Every W7 session
+set before 08:00 ran late or was skipped, the third week running. Even so, sleep rose to 6.56 h
+and readiness to 54, because of the sleep-ins. For W8 Enri chose sessions at about 08:00 and
+lights-out by 23:30: "I'll try to address the sleeping schedule this week". The short-night rule
+stays in force. Sunday is on Zwift: the aero bars have no date yet.
 
-| Day | Session |
-|---|---|
-| Mon 14 | **Upper A** 06:30, 3 sets, 2–3 reps in reserve, the smallest step on the lifts that reached the top of their range; under 5 h of sleep, easy and short (2 sets). Weigh in. 16:30–17:00, 25 m pool: 200 easy, 4×50 drill, **6×100 at 2:43–2:48** on 20 s rest, **800 m continuous** at about 2:50–2:55 with touch-and-go turns, 100 easy |
-| Tue 15 | sleep in. ~19:00 on Zwift: **3×15 min tempo** at 128 W, never above 135, ERG on, 85–90 rpm, 5 min easy between, + 6×1 min spin-ups, 3 min easy; then straight into a 10 min run at HR ≤ 155, started at a jog |
-| Wed 16 | **Legs** 06:30, moderate loads, 2–3 reps in reserve: the goblet squat and RDL one step up from 2 Dec; lesson |
-| Thu 17 | sleep in. ~18:30 on the loop (a lap takes about 2:15–2:20 at this effort) or the gym treadmill at 1 %: 15 min easy, **6×2 min at 10K effort** (about 10–10.5 km/h, RPE 7–8), a 2 min easy jog between, 10 min easy. Heat rule; stop if the knee changes the stride |
-| Fri 18 | ~06:30 on Zwift: **Z2 60 min** at 109 W, ERG on, 85–90 rpm, HR ≤ 147, then spin under 80 W until HR is about 120; lesson |
-| Sat 19 | **long run 15 km** from ~06:30, outdoors or on the treadmill at 1 %, HR 150–155, a gel at 30, 60 and 90 min; **Upper B** in the afternoon; lights-out 21:30 |
-| Sun 20 | **long ride 2:45 on Zwift** from ~06:00, on the hoods: Z2 at 109 W, 85–90 rpm, HR ≤ 147, 60 g of carbs an hour; 3 min easy, then straight into a 10 min brick at about 08:50, started at a jog; lights-out 21:30 |
+| Day | Session | Purpose |
+|---|---|---|
+| Mon 21 | **Upper A ×2** at 08:00 (or after the swim): 2 sets at the weights below. Weigh in | Keep strength and physique at half volume while the body absorbs Base 1; 7 Dec's weights keep the swim fresh |
+| Mon 21 | 16:30–17:00, 25 m pool: 200 easy, 4×50 drill, **1,000 m continuous** at about 2:45–2:50 (27:30–28:20), touch-and-go, 100 easy | The milestone: continuous freestyle for the 1.9 km race swim, with no-wall turns as in the sea |
+| Tue 22 | ~19:00 on Zwift: **Z2 60'** at 109 W, ERG on, 85–90 rpm, HR ≤ 147, then spin under 80 W until HR is about 120. No brick | Easy aerobic volume that protects the bike gains (HR at 109 W: 146 → 139 in four weeks) without adding fatigue |
+| Wed 23 | **Legs ×2** at 08:00: 2 sets at the weights below | Hold the leg strength from Base 1 at half volume: durability for the run, push for the bike, no soreness for Saturday |
+| Wed 23 | Lesson | Technique with the coach: the stroke is the swim's biggest lever (CSS 2:37 toward 2:15) |
+| Thu 24 | ~18:30 (the morning if Christmas Eve takes the evening), on the loop or the treadmill at 1 %: **22' easy + 6×20 s strides** with 60 s easy, then 5' easy | Keep the running habit and leg speed with almost no training stress; strides are relaxed speed for form, not a workout |
+| Fri 25 | Sleep in, no ride; lesson (if it's off for Christmas, 45' easy freestyle in the 25 m pool) | Technique with the coach, on a light day that lets the week recover |
+| Sat 26 | **Long run 10 km** from ~08:00, HR 150–155, a fan on, drink at a walk every 2.5 km, a gel at about 40 min; note the belt speed at minute 30; sweat test | Aerobic endurance at a calm, controlled HR with the new 160 alert, and the first sweat-rate test to size your race drinking |
+| Sat 26 | **Upper B ×2** in the afternoon: 2 sets at the weights below | The physique session at half volume, so every muscle still gets two sessions a week (it was skipped in W7) |
+| Sun 27 | **Long ride 2:00 on Zwift** from ~08:00 at 105 W (65 %), HR ≤ 147, 60–90 g of carbs an hour; sweat test | Aerobic base at an easy effort, with fuel practice and the second sweat test; shorter than W7's 2:45 so the body recovers |
+| Sun 27 | 3 min easy, then the **brick**: 5 min at 8:30–9:00/km, then HR ≤ 155 | Run off the bike at a truly easy pace, the T2 skill: the 70.3 run's first km is where starting too fast costs the most |
 
-- **The 800 m:** touch-and-go turns from this week: one breath at the wall, no hanging on. Count
-  the 32 lengths and press lap at the wall. It is the step to the 1,000 m milestone on Mon 21.
-- **Tempo:** ERG on at 128 W. On 8 Dec blocks 1 and 3 ran 137–139 W, over the 135 W top of the
-  band, and block 3 ended at HR 162, against a cycling LTHR of 163.
-- **Thursday:** the first flat week. Jog the recoveries at 1 %. On 10 Dec, walking at 6 % kept HR
-  at 155–162 between the reps.
-- **Long run:** at the first touch of HR 155, take 0.3 km/h off the belt. On 12 Dec HR sat at
-  156–161 for 17 min, 7 of them in the last 15. Three gels: there were two on 12 Dec.
-- **Treadmill runs:** enter the belt's distance when you save. On 12 Dec the watch said 15.46 km
-  and the belt 14.0; on 10 Dec the watch read 10 % low.
-- **Trainer rides:** two fans on high from the start, a bottle an hour; Zwift records, so don't
-  start the Edge or a watch ride. In Zwift under Custom Workouts: "Ride - 3x15' tempo + spin-ups",
-  "Ride - Z2 60'" and "Ride - Long 2:45 Z2".
-- **The rest** is on the Garmin calendar: `Swim · 6×100 + 800 continuous`,
-  `Run · 6×2' @ 10K effort` and `Run · LR 15 km` are new.
-- **Weigh in** on Monday morning, in Garmin Connect: the last weigh-in was 4 Dec.
+**This week's gym weights**: the same as last time, since it's a recovery week, at 2 sets with
+2–3 reps in reserve. Every dumbbell weight is one dumbbell's ("each"); log it that way. They're on
+the watch too: each lift's step carries the weight, and its note gives last time's sets.
 
-**W7 review, 20 Dec:** the 800 m and the 1,000 m milestone on Mon 21; 7-day HRV and readiness
-against the guardrails; sleep against the lights-out times; the long-run HR cap; the new aero-bar
-date; then push W8, the recovery week.
+| Upper A ×2, Mon | This week | Last time |
+|---|---|---|
+| Dumbbell bench press | 12.5 kg each × 8–10 | 7 Dec: 12.5 each × 10, 10 |
+| Lat pulldown | 25 × 8–10 | 14 Dec: 25 × 10, 10 |
+| Seated dumbbell shoulder press | 10 kg each × 10 | 7 Dec: 10 each × 10, 10 |
+| Chest-supported dumbbell row | 20 kg each × 10 | 7 Dec: 20 each × 10, 10, 10 |
+| Dumbbell curl | 7.5 kg each × 12 | 7 Dec: 7.5 each × 12 |
+| Overhead cable triceps | 15 × 12 | 14 Dec: 15 × 12, 12 |
+| Pallof press | 15 × 10 each side | 14 Dec: 10, then 15 × 10 |
+| Hanging knee raise | bodyweight × 10 | 14 Dec: 10, 10, 10 |
+
+| Legs ×2, Wed | This week | Last time, 16 Dec |
+|---|---|---|
+| Goblet squat | one 17.5 kg dumbbell × 8 | 12.5 × 8, 15 × 8, 17.5 × 9 |
+| Romanian deadlift (2 dumbbells) | 15 kg each × 8 | 10, then 15 each × 9, 9 |
+| Bulgarian split squat (one dumbbell, opposite hand) | 7.5 kg × 8 per leg | 7.5 × 8, 9 |
+| Leg curl | 15 × 12 | 15 × 12, 12, 12 |
+| Standing calf raise | bodyweight × 12 | 12, 15, 15 |
+| Seated calf raise | 30 × 12–15 | 40 × 11, 30 × 12, 20 × 15 |
+| Copenhagen plank | 20 s each side | 2 sets |
+| Cable crunch | 25 × 12 | 15, 20, 25 × 15 |
+
+| Upper B ×2, Sat | This week | Last time, 12 Dec |
+|---|---|---|
+| Incline dumbbell press | 15 kg each × 10 | 10, 12.5, then 15 each × 12 |
+| Close-grip pulldown | 25 × 12 | 25 × 12, 12 |
+| Fly | 20 × 15 | 20 × 15, 15, 15 |
+| Seated cable row | 30 × 12 | 30 × 12, 12 |
+| Dumbbell lateral raise | 5 kg each × 12–15 | 5, 5, then 2.5 each × 15 |
+| Face pull | 10 × 15 | 10 × 15, 15, 15 |
+| Rope pushdown | 20 × 12 | 20 × 15, 20 × 10, 15 × 15 |
+| EZ-bar curl | 10 × 15 | 10 × 15, 15, 15 |
+| Ab wheel | bodyweight × 10 | 10, 10, 10 |
+
+- Before 21 Dec, two-dumbbell lifts were logged as the pair's total (Enri). That covers 7 Dec's
+  bench, press, row and curl, 12 Dec's incline and lateral raise, and the RDL. The "last time"
+  columns above are converted to one dumbbell.
+
+- **Lights-out by 23:30 every night**, lesson nights included. Sessions start at about 08:00,
+  Sunday's ride included, since it's on the trainer.
+- **The 1,000 m:** 40 lengths with touch-and-go turns. On 14 Dec the 800 went 22:12 (2:46/100),
+  evenly paced, at RPE 4.
+- **HR alerts:** on the watch, the HR-capped run steps now alert at 160, not 155, and the step
+  note carries the aim (150–155, or ≤ 155). On 19 Dec the 155 alert flipped between "too high" and
+  "in range" every few seconds. The caps themselves don't change.
+- **Long run:** aim 150–155, and take 0.3 km/h off the belt at 155. No pick-up at the end. On
+  19 Dec, worn down by the alert, Enri sped up to 8.0 km/h for the last 15 min, with HR 160–165.
+- **The brick:** the first 5 min have a pace alert at 8:00–9:30/km. On 15 and 20 Dec the first km
+  went 7:07 and 7:13/km, faster than the fresh long-run pace, and HR ran to 156–176. Walk 30 s if
+  HR passes 160.
+- **Sweat tests** on Saturday and Sunday: weigh nude before and after, and note every drink.
+  Sweat rate in L/h = (kg lost + litres drunk) / hours (see **Fuel**).
+- **Fuel:** a gel at about 40 min on the 10 km. On the ride, 60–90 g an hour: on 20 Dec, Revive
+  with 65 g of added sugar and 7 slices of bread came to about 95 g/h, with no stomach trouble.
+- **The gym at 2 sets:** `Strength · Upper A ×2`, `Strength · Legs ×2` and
+  `Strength · Upper B ×2` on the watch, with the weights above. Reusable in W12, W19 and W23.
+- **Weigh in** on Monday: the last weigh-in was 4 Dec.
+- **Treadmill runs:** enter the belt's distance when you save. On 19 Dec the watch said 17.76 km
+  and the belt 15.0.
+- **Garmin Connect:** edit 12 Dec's distance to 14.00 km before 25 Dec.
+
+**W8 review, 27 Dec**, before Base 2:
+- the 1,000 m, the sweat rates, the belt speed at minute 30 and the long-run HR
+- Base 2's mornings: how W8's 08:00 starts and 23:30 lights-out worked, read against sleep, HRV and
+  readiness
+- the 4th swim: W7 already met its conditions (6.5 h of sleep, HRV over the floor), but its
+  Thursday 07:00 slot needs rethinking with the mornings
+- the Saturday-night rule: Sunday's `sleep_h` averaged 4.55 h in the weeks with Upper B (3.77 and
+  5.32), under 5.5
+- the Monday continuous swim in W9–W10: 1,200 m rather than 1,000, now that the milestone is done
+- a refresh of **Where you stand**, last written on 29 Nov
+- the aero bars and Revive's label numbers
+- then push W9
 
 ---
 
@@ -576,6 +645,9 @@ Read everything over 7-day windows.
 **Carbohydrate:**
 - On the bike: 60 g an hour in Base 1, 75 g in Base 2, 90 g from Build. Use glucose and fructose
   products.
+  - 20 Dec: about 95 g an hour on the trainer, from 2 L of Revive with 65 g of added sugar and
+    7 slices of bread, with no stomach trouble. The gut already takes Build's rate. From Build,
+    move to the race-day forms, drink mix and gels: bread doesn't work on the aero bars.
 - Runs over 75 min: 30–60 g an hour.
 - Race morning: breakfast 2.5–3 h before the start, about 100 g of carbohydrate from food you
   know, and a gel 10 min before the start. That was the Galaxy Run routine, rehearsed on 8 Nov.

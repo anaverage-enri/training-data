@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/plan-week.schema.json",
+  "week_of": "2026-12-21",
+  "label": "W8",
+  "phase": "Recovery",
+  "focus": "Absorb Base 1 at about 60 % of W7's load: the 1,000 m milestone on Monday, every morning session from about 08:00 with lights-out by 23:30, and the first sweat-rate tests on the long run and the long ride.",
+  "hours": {
+    "low": 9.5,
+    "high": 10.5
+  },
+  "guardrails": {
+    "readiness_floor": 30,
+    "readiness_window": 5,
+    "readiness_hits": 3,
+    "hrv_days": 3,
+    "hrv_strain_days": 7,
+    "short_night_h": 5,
+    "acwr_max": 1.5,
+    "easy_run_share": 0.75,
+    "long_run_growth": 0.1
+  },
+  "sessions": [
+    {
+      "date": "2026-12-21",
+      "slot": "am",
+      "discipline": "strength",
+      "title": "Strength · Upper A ×2",
+      "minutes": 30,
+      "why": "Keep strength and physique at half volume while the body absorbs Base 1. The weights stay at 7 Dec's, so the lats and shoulders are fresh for the 1,000 m.",
+      "details": "08:00, or after the swim. 2 sets, 2–3 reps in reserve, at 7 Dec's weights (dumbbells are per dumbbell): **bench 12.5 kg each × 8–10 · pulldown 25 × 8–10 · shoulder press 10 kg each × 10 · row 20 kg each × 10 · curl 7.5 kg each × 12 · overhead triceps 15 × 12 · Pallof 15 × 10 each side · knee raise × 10**. Each is on the watch, with last time's sets in the step note. Log one dumbbell's weight. Weigh in before breakfast: the last weigh-in was 4 Dec."
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · 1,000 m continuous",
+      "minutes": 45,
+      "key": true,
+      "why": "The milestone: continuous freestyle for the 1.9 km race swim, with touch-and-go turns to practise swimming without walls, as in the sea. On 14 Dec the 800 went 2:46/100 with more left.",
+      "details": "25 m pool, 16:30–17:00. 200 easy, 4×50 drill on 15 s, 1 min rest, **1,000 m continuous** at about 2:45–2:50 per 100 m (27:30–28:20): 40 lengths, touch-and-go turns, press lap at the wall. 100 easy. The milestone replaces the 100s."
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "pm",
+      "discipline": "bike",
+      "title": "Ride · Z2 60'",
+      "minutes": 60,
+      "why": "Easy aerobic volume that protects the bike gains without adding fatigue: HR at 109 W fell from 146 to 139 in four weeks.",
+      "details": "Zwift, Custom Workouts: \"Ride - Z2 60'\", ~19:00. 109 W (68 %), ERG on, 85–90 rpm, HR ≤ 147. When it ends, keep spinning under 80 W until HR is about 120. Two fans, a bottle."
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "am",
+      "discipline": "strength",
+      "title": "Strength · Legs ×2",
+      "minutes": 40,
+      "why": "Hold the leg strength built in Base 1 at half volume: durability for the run and push for the bike, with no soreness for Saturday.",
+      "details": "08:00. 2 sets, 2–3 reps in reserve, at 16 Dec's weights: **goblet squat, one 17.5 kg dumbbell × 8 · RDL 15 kg each × 8 · split squat, one 7.5 kg dumbbell in the opposite hand, × 8 per leg · leg curl 15 × 12 · standing calf raise bodyweight × 12 · seated calf raise 30 × 12–15 · Copenhagen 20 s each side · cable crunch 25 × 12**. Each is on the watch. Under 5 h of sleep: easy and short."
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Lesson",
+      "minutes": 90,
+      "why": "Technique with the coach. The stroke is the swim's biggest lever: CSS 2:37 toward 2:15."
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "pm",
+      "discipline": "run",
+      "title": "Run · Easy 30' + 6 strides",
+      "minutes": 35,
+      "why": "Keep the running habit and leg speed with almost no training stress. The strides are short, relaxed speed for form, not a workout.",
+      "details": "~18:30 on the loop or the treadmill at 1 %, or the morning if Christmas Eve plans take the evening. 22 min easy (aim HR ≤ 155; the watch alerts only above 160), 6 × 20 s strides, quick and relaxed, with 60 s walk or jog, 5 min easy. Treadmill: enter the belt's distance when you save."
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Lesson",
+      "minutes": 90,
+      "why": "Technique with the coach, on a light day: there's no morning ride, so you can sleep in and the week recovers.",
+      "details": "If the lesson is off for Christmas, swim 45 min of easy freestyle in the 25 m pool."
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "am",
+      "discipline": "run",
+      "title": "Run · LR 10 km",
+      "minutes": 80,
+      "distance_km": 10,
+      "key": true,
+      "why": "Aerobic endurance at a calm, controlled HR, with the new 160 alert, and the first sweat-rate test, which sizes your race drinking.",
+      "details": "From ~08:00, treadmill at 1 % or outdoors, a fan on you. **Aim HR 150–155**: at 155, take 0.3 km/h off the belt; no pick-up at the end. The watch alerts only above 160: on 19 Dec the 155 alert buzzed every few seconds. Drink at a walk every 2.5 km, 1 gel at about 40 min. **Note the belt speed at minute 30.** **Sweat test:** weigh nude before and after, and note every drink. Treadmill: press lap at the belt's 10.0 km and enter the belt's distance when you save."
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "pm",
+      "discipline": "strength",
+      "title": "Strength · Upper B ×2",
+      "minutes": 30,
+      "why": "The physique session (chest, back, shoulders, arms) at half volume, so every muscle still gets two sessions a week. It was skipped in W7.",
+      "details": "Afternoon. 2 sets, 2–3 reps in reserve, at 12 Dec's weights (dumbbells are per dumbbell): **incline press 15 kg each × 10 · close-grip pulldown 25 × 12 · fly 20 × 15 · cable row 30 × 12 · lateral raise 5 kg each × 12–15 · face pull 10 × 15 · rope pushdown 20 × 12 · EZ curl 10 × 15 · ab wheel × 10**. Each is on the watch. Lights-out by 23:30."
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "am",
+      "discipline": "bike",
+      "title": "Ride · Long 2:00 Z2",
+      "minutes": 120,
+      "key": true,
+      "why": "Aerobic base on the bike at an easy 65 %, with fuel practice and the second sweat-rate test. It's shorter than W7's 2:45, so the body recovers.",
+      "details": "Zwift: \"Ride - Long 2:00 Z2\", from about 08:00. 105 W (65 %), ERG on, 85–90 rpm, HR ≤ 147: lower the intensity if it goes past. 60–90 g of carbs an hour, something every 20 min (20 Dec: about 95 g/h, no trouble). **Sweat test:** weigh nude before and after, and note every drink. 3 min easy, then straight into the brick."
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "am",
+      "discipline": "run",
+      "title": "Run · Brick 10' jog start",
+      "minutes": 10,
+      "why": "Run off the bike at a truly easy pace, the T2 skill: the first km of the 70.3 run is where starting too fast costs the most.",
+      "details": "At about 10:05. **The first 5 min at 8:30–9:00/km** (the watch alerts outside 8:00–9:30), even if it feels absurdly slow; then easy, aim HR ≤ 155. Walk 30 s if HR passes 160. Lights-out by 23:30."
+    }
+  ]
+}

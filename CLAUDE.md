@@ -91,20 +91,28 @@ value. It does not mean zero.
   lessons had drills with fins: their fastest laps (1:48–1:52/100 on 9 Dec, 1:10–1:25/100 on
   11 Dec) are fins or split lengths. The 11 Dec
   main set was 10×50 m under 40 strokes per 50 m, then 10×50 m with a pull buoy; the 9 Dec main
-  set isn't known. For any other session, ask me what the set was. The
+  set isn't known. The 16 Dec main set was 8×25 m single arm, 2×400 m with a pull buoy, 8×25 m
+  sculling and 2×400 m under 40 strokes per 50 m. Its drill-mode laps carry typed distances, so
+  the watch's laps don't map one-to-one onto the set. The 18 Dec lesson was all drills (body line
+  and catch). For any other session, ask me what the set was. The
   lengths and my manual laps are right, so take the stroke from what I say. Drill-mode lengths
   share one time across their lap, and drill-mode distances are typed in by hand on the watch, so
   they can be wrong: the 4 Dec fins drills went in as 800 m + 100 m, at 1:41/100 and HR 111.
   Watch for phantom lengths: a 10–60 s "length" with few strokes, or a drill lap far too fast to
   be real: the 600 m in 12 s that ends the 14 Nov swim (1.82 km in the table, about 1.2 km swum),
-  or the 50 m in 3 s from a bumped button on 30 Nov (1.6 km in the table, 1.55 km swum). A stroke
+  or the 50 m in 3 s from a bumped button on 30 Nov (1.6 km in the table, 1.55 km swum). The 14 Dec
+  swim has both: a first drill 50 m in 3 s, and a closing drill-mode 100 m in 67 s, a typed
+  distance (2.0 km in the table, about 1.9 km swum). A stroke
   switch mid-length can split one length in two, a phantom 50 m (2 Dec: 21 s + 29 s). A double lap
   press at a start can put the first part of a rep in the rest laps: the 2 Dec "400" began 31 s
   before its lap.
 - Treadmill runs: `distance_km` is the belt's, entered when I save. The FIT stream's speed and lap
-  distances are the watch's own estimate, off by up to 10 % either way: 13.43 km against the
-  belt's 13.01 on 5 Dec, about 1 % low on 3 Dec, 4.88 km against 5.45 on the 10 Dec hills. Scale
-  the per-minute speeds by belt ÷ watch distance. When I forget to enter it, the table holds the
+  distances are the watch's own estimate, off by up to 18 % either way: 13.43 km against the
+  belt's 13.01 on 5 Dec, about 1 % low on 3 Dec, 4.88 km against 5.45 on the 10 Dec hills, and
+  17.76 km against 15.0 on the 19 Dec long run. On 19 Dec the error also grew through the run: the
+  watch's speed rose from about 8.2 to 10.3 km/h while the belt stayed at 7.0–8.0. Scale the
+  per-minute speeds by belt ÷ watch distance, and only trust that for short runs. When I forget to
+  enter it, the table holds the
   watch's estimate until the distance is edited in Garmin Connect, within the sync's 14-day
   refresh: 15.46 km on 12 Dec, when the belt read 14.0.
 - `rpe` is my rating on Garmin's 10–100 scale (30 means 3/10). `feel` runs 0 very weak, 25 weak,
