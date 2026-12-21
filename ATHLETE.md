@@ -32,6 +32,8 @@
     2:39–2:47/100 m. 4th December: 8×100 m averaging about 2:46/100 m.
   - 7th December 2026, the first CSS test, in the 25 m pool and all freestyle: 400 m in 10:02
     (2:31/100 m, out at 2:24 for the first 100) and 200 m in 4:47 (2:24/100 m).
+  - 14th December 2026, 25 m pool: 800 m continuous in 22:12 (2:46/100 m), evenly paced, with
+    touch-and-go turns, at RPE 4. Before it, 6×100 m at 2:32–2:40 on 20 s rest.
   - The watch logs most of this freestyle as breaststroke, in both pools: the lengths and the
     manual laps are right, the stroke label is not. Lesson "breaststroke" before 25th November was
     read as the coach's warm-up, cool-down and drills; some of it may have been freestyle too.
@@ -169,7 +171,8 @@ copies go stale.
 - Cockpit: the stock Branta one-piece alloy aero bar and stem, 80 mm stem and 380 mm bar, with the
   hoses in a groove under the bar. It has no round section, so standard 31.8 mm clip-ons don't
   fit. Clip-ons and the bike fit are pending, with the bars targeted for 20th December (23rd
-  November 2026). They won't be on by then; the new date is open (13th December 2026).
+  November 2026). They won't be on by then; the new date is open (13th December 2026). Still no
+  date on 20th December: Enri is still looking for bars that fit this handlebar.
 - Tyres: GP5000S TR 700x32
 - Pedals: Shimano PD-R550
 - Power meter: built-in Branta Alloy Power Meter Crankset, on every ride since 27th September 2026
@@ -183,13 +186,21 @@ copies go stale.
 
 ### Run
 - Shoes: ASICS Novablast 5 (26.0 cm, wide version), first run 13th June 2026. 580 km in Garmin
-  Connect's gear log on 23rd November 2026.
+  Connect's gear log on 23rd November 2026, and about 655 km by 20th December 2026 (estimated).
+  Enri, 21st December 2026: still perfectly fine, being light and running mostly on the track and
+  the treadmill belt. Enri will report any problem; no mileage reminders until then.
 
 ### Fuel
 - Gel: Lecka energy gel, passion fruit: about 25 g of carbohydrate and 50 mg of sodium a gel,
   from a retailer's listing (check the pack).
 - Galaxy Run, 22nd November 2026: Lecka gels and the organiser's electrolyte drink only.
 - Trying other options from 23rd November 2026: other gels, maple syrup, sugar water.
+- Revive (7Up Revive), an isotonic drink in 500 ml bottles. Retail listings put it at about 5 g of
+  sugar and 46 mg of sodium per 100 ml (iMana: 10 g and 92 mg per 200 ml); check the label. Taken
+  with pinches of salt:
+  - 19th December 2026, long run: 1 L, with 2 gels.
+  - 20th December 2026, long ride: 2 L with 65 g of added sugar and 7 slices of bread, about 95 g
+    of carbohydrate an hour, with no stomach trouble.
 
 ### Race kit
 - Have: a race belt, two frame bottle cages, a top-tube bag.

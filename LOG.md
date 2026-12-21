@@ -4,6 +4,318 @@ Newest entries at the top. AGENTS (Claude) appends here at the end of each revie
 
 ---
 
+## 2026-12-21 — A purpose for every session; suggested gym weights; the shoes are fine
+
+**What Enri asked** (right after the W7 review)
+- "from now on, every session/workout add note or a purpose column to it, so that I can understand
+  the purpose, the why-s and what we are working on for that session"
+- "my current novablast 5 is perfectly fine, perhaps because I am light, and I mostly run on nice
+  surfaces (track, treadmill belt), I'll report back when there is issue"
+- "from now on, for my gym sessions, you can access to the past weight data, perhaps add suggested
+  weight, so that I can follow and progress because sometime I forget my past weight and just
+  randomly choose a weight"
+
+**Found**
+- **Every gym set maps to its exercise.** Each set in a FIT file points to its workout step
+  (`wkt_step_index` → `workout_step_mesgs`), which gives the exact exercise, weight and reps.
+- **Upper A's logged weights jump:**
+  - bench 15 (30 Nov) → 25 (7 Dec) → 20 (14 Dec)
+  - shoulder press 12.5 → 20 → 15
+  - row 10 → 40 → 20
+  - curl 7.5 → 15 → 7.5
+  - **Enri's answer:** 7 Dec's numbers were the pair: "bench 25 was total weight of 2 dumbbells
+    (12,5kg each) / same for press, row and curl". So 7 Dec was 12.5, 10, 20 and 7.5 kg each.
+  - 30 Nov's 7.5 and 12.5 can only be one dumbbell. 14 Dec's bench 20 and press 15 fit the pair
+    (10 and 7.5 each). Upper B's incline (30) and lateral raise (10) read as pairs too, given a
+    12.5 kg flat bench.
+- **Garmin's step weight must be in kilograms:** `weightValue` in kg, with the kilogram unit.
+  `garminconnect.workout` sends grams (× 1000), and the value then vanishes from the watch's FIT
+  copy (`exercise_weight` is empty). In kg it arrives: 20.0 kg, verified.
+- **The watch keeps only about the first 155 characters** of a workout's description, so the
+  purpose sentence goes first and stays under 150.
+
+**Agreed**
+- **A purpose for every session, from W8 on:**
+  - `PLAN.md` This week: one row per session, with a Purpose column.
+  - The week file's `why`: what the session works on, and why on that day.
+  - Every Garmin workout's description and every `.zwo` description starts with "Purpose: …".
+- **Suggested gym weights, from W8 on:**
+  - Each push reads the last logged sets for every lift and sets this week's weight. It stays the
+    same until every set reaches the top of its range, then rises by the smallest step. Recovery
+    weeks hold the weights at 2 sets.
+  - The weight goes on the watch (each lift's target weight, with last time's sets in the step
+    note), in `PLAN.md` This week and in the week file.
+  - Log it the same way every time: one dumbbell's weight, a barbell's total, a machine's pin.
+    The rule is in `PLAN.md` (Gym, How hard). Every dumbbell weight reads "kg each" on the
+    watch and in `PLAN.md`. Unclear old numbers are read as pairs, so a wrong guess comes out
+    light, never doubled.
+- **Shoes:** the Novablast 5 is fine (light, mostly track and treadmill). No mileage reminders;
+  Enri reports problems. `ATHLETE.md` is updated, and the W7 review's shoe action is dropped.
+
+**Done**
+- **Garmin:** the 7 W8 workouts now open with a purpose line. The three ×2 gym workouts carry this
+  week's weight on every lift, read back from the watch's FIT copy: all present.
+  - After Enri's answer, Upper A uses 7 Dec's weights each: bench 12.5, press 10, row 20,
+    curl 7.5.
+  - Upper B's incline is 15 kg each and the lateral raise 5 kg each. The RDL is 15 kg each.
+  - Verified again on the FIT copy.
+- **Zwift:** `Ride_Long_2h00_Z2.zwo` opens with its purpose. `Ride_Z2_60_Base1.zwo` (Tuesday) is
+  unchanged; its purpose is in `PLAN.md` and the week file.
+- **Docs:** `PLAN.md` This week (the Purpose column and three weights tables), the week file
+  (`why` and weights) and `ATHLETE.md` (the shoes).
+
+**Next**
+- **Answered the same night:** "incline press and lateral raise were in pair's total too /
+  romandian deadlift was with 2 dumbbells and using total weight as well". So before 21 Dec every
+  two-dumbbell lift was logged as the pair. 12 Dec's incline was 10, 12.5 and 15 kg each; the
+  lateral raise 5, 5 and 2.5 each; 16 Dec's RDL 10, then 15 each.
+- **The Bulgarian split squat:** "I hold 1 dumbbel on the opposite hand of the working leg", so
+  16 Dec's 7.5 is one dumbbell. It is now written that way on the watch, in `PLAN.md` (the Legs
+  table) and in the week file.
+- **From W9:** the weights progress from W8's logs, which follow the "each" convention.
+
+---
+
+## 2026-12-20 — W7 review; 800 m at 2:46; W8 recovery at 08:00
+
+**What Enri said**
+- W7 is done.
+  - **Mon:** Upper A as planned, but after the swim. After the 800 m "I felt like I could go for
+    more"; the 25 m pool helped.
+  - **Tue:** the tempo as planned. Brick: "legs felt good, I got carried away, ran faster and with
+    higher heart rate".
+  - **Wed:** turned the alarm off and slept in, so Legs was later. The lesson's main set: 8×25 m
+    single arm, 2×400 m with a pull buoy, 8×25 m sculling, then 2×400 m trying for under 40
+    strokes per 50 m.
+  - **Thu:** 6×2' as planned.
+    - Warm-up at 7.5–7.8 km/h. Reps at 10.5, 10.5, 10.6, 10.7, 10.8 and 11.0 km/h, jogs at
+      6.5–6.8 km/h. Cool-down: about 1 min of walking, then 7.0–7.4 km/h.
+    - "finished all 6 reps feeling strong and could go for more. RPE was under 8 … speak in short
+      sentences, breathing fine through nose only. Perhaps we could up the pace."
+  - **Fri:** slept in, so the ride was later. The lesson was all drills: body line and catch.
+  - **Sat:** slept in, so the long run was late.
+    - The first lap press was a mistake; the second marks the real 15.0 km.
+    - A sip every 2.5 km, gels at 5 and 10 km.
+    - During: 1,000 ml of Revive with 2 pinches of salt, and 500 ml of water. Afterwards,
+      another 1,000 ml of Revive.
+    - Upper B was skipped for errands.
+  - **Sun:** errands, so both sessions went to the evening.
+    - Long ride: a sip and a slice of bread every 20 min. In all, 2,000 ml of Revive with a few
+      pinches of salt and about 65 g of added sugar, 500 ml of water and 7 slices of bread.
+    - Brick: "I jogged ridiculously slow but the heart rate was still high".
+- **At the review:**
+  - Mornings for W8: "~08:00, I'll try to address the sleeping schedule this week". Offered
+    09:00 (the recommendation), 08:00, or 06:30 as written.
+  - The ride's sugar was added: "no stomach issue".
+  - The long run: "I sped up to 8,0 km/h / The heart rate alerts (heart rate too high, heart rate
+    in range) keep buzzing on my wrist and into my ears every second. It was so annoying, and I
+    already slowed down significantly towards the end (~ 7,0 - 7,5 km/h). I was pretty frustrated
+    and sped up and ignore the alert".
+  - Aero bars: "Nothing yet, still find one that can be used with my handlebar".
+
+**Found**
+- **The week:**
+  - 12 of 13 sessions; Upper B was skipped.
+  - 14.9 h on the watch against the week file's 14.8.
+  - Load 1,112 (W6 1,051, W5 1,056).
+  - Run 24.8 km on the belts' numbers (W6 20.8). Bike 5.2 h (149 virtual km), swim 4.1 h,
+    run 3.2 h, gym 2.4 h.
+- **The mornings:**
+  - For the third week, every session set before 08:00 was moved or skipped: Upper A at 18:31
+    after the swim, Legs at 10:16, Friday's ride at 08:38 and the long run at 10:29. The long ride
+    (18:22) and Upper B went to errands.
+  - Asleep at 02:49, 00:20, 00:42, 00:35, 00:18, 00:39 and 02:22 for the nights ending Mon–Sun.
+    The median was 00:39 (W6 and W5: 01:14).
+  - Woke at 07:00–08:37, except Saturday (05:58).
+  - 7-day sleep 6.56 h (W6 5.60, W5 5.75, W4 5.89), with naps of about 56 min a day. The nights
+    before a sleep-in gave 8.23, 7.57 and 7.51 h.
+- **Recovery:**
+  - HRV: nightly 44.6 (W6 44.9, W5 43.0). 7-day 44–45 against a floor of 43, BALANCED all week.
+  - RHR: nightly 52.9 (W6 53.4, W5 54.9).
+  - Readiness 23, 62, 63, 59, 69, 56 and 45, averaging 54 (W6 39, W5 36, W4 26).
+  - ACWR 0.9–1.0 (acute 1,156, chronic 1,059 on 20 Dec).
+  - Training status UNPRODUCTIVE all week, from cycling VO2max 44 → 43. HR at power says the
+    opposite: noise.
+  - Garmin set running LTHR to 187 on 15 Dec, after the brick. The run zones use heart-rate
+    reserve, so they didn't move: Z2 141–155, Z3 156–170.
+- **Bike:**
+  - **Tue 15, 3×15' tempo** (Zwift, 19:02):
+    - 128, 129 and 128 W, never over 135. HR 146, 154 and 154 (max 155, 162 and 163); cadence 86,
+      89 and 89.
+    - On 1 Dec's 3×10 the same 128 W ran at HR 157–167: about 10 bpm lower, in blocks half as
+      long again.
+  - **HR at 104–114 W after minute 15:**
+    - 1-h Z2 rides: 146 (27 Nov), 146 (4 Dec), 141 (11 Dec), 139 (18 Dec).
+    - Long rides: 144 (6 Dec), 142 (13 Dec), 143 (20 Dec, 2:45).
+  - **Fri 18, Z2 60'** (08:38): 45 min at 109 W, HR 137, cadence 88.
+  - **Sun 20, long 2:45** (Zwift, 18:22):
+    - 152 min at 107 W, HR 142, max 156.
+    - Decoupling 3.0 % from minutes 15–75 to 75–135 (13 Dec: 5.1 % on the same windows).
+    - 20.5 min over HR 147, most of it in the last 20 min of the block (HR 146.5 there).
+    - Cadence faded 86 → 82.
+- **Swim:**
+  - **Mon 14, 25 m pool** (16:49):
+    - 200 in 5:22. The first drill 50 is a phantom (3 s).
+    - 6×100 on 20 s: 2:32, 2:33, 2:40, 2:40, 2:40 and 2:37 against 2:43–2:48. Three were at or
+      under CSS 2:37.
+    - **800 m continuous in 22:12, 2:46/100**, with touch-and-go turns, 32 lengths. The 100 m
+      splits were 2:55, 2:46, 2:46, 2:46, 2:48, 2:42, 2:40 and 2:50; the second 400 was 13 s
+      faster. HR 149 (max 166), RPE 4, feel "strong". On 30 Nov: 500 m at 2:55/100.
+    - Then a 100 at 2:48, and a drill-mode "100" in 67 s, a typed distance. 2.0 km in the table,
+      about 1.9 km swum.
+  - **Wed 16, lesson:** the main set as Enri said.
+    - The drill-mode laps carry typed distances, so the laps don't map one-to-one onto the set.
+    - The swum laps include a 400 at 2:39/100, 4×100 at 2:14–2:32 with 39–44 watch strokes each,
+      and 200 + 250 + 150 at 2:24–2:56/100.
+  - **Fri 18, lesson:** all drills, 1.65 km in the table.
+- **Run:**
+  - **Tue 15, brick** (20:30, 35.0 °C feels-like): 1 km at 7:07/km at HR 155, then 397 m at 7:15
+    (HR 162), then 235 m at 5:53/km to HR 176.
+  - **Thu 17, 6×2'** (treadmill):
+    - Reps at 10.5 → 11.0 km/h on the belt. HR over the last 30 s of each rep was 172, 173, 176,
+      177, 177 and 177 (max 179). The jogs brought it back to 154–160.
+    - Warm-up HR 151; cadence 181–185 in the reps.
+    - 6.50 km is the belt's, entered at save (the watch had 6.66).
+    - Garmin's 10K prediction is 55:12, which is 10.9 km/h: the reps were 10K pace.
+  - **Sat 19, long run** (treadmill, 10:29): **15.0 km on the belt** in 1:59:17, HR 154 (max 168).
+    - HR held 151–154 in every 15-min block to minute 105. Late in the run that took the belt
+      down to about 7.0–7.5 km/h.
+    - Then Enri went to 8.0 km/h, and HR rose 156 → 165 over the last 15 min.
+    - **43 min over 155** (W6: 17): 29 at 156–158 and 14 at 159+. 12 min were at 160+, most of
+      them in the last 15 min.
+    - **The HR alerts:** the step's 100–155 target edge sat right where HR hovered, so the watch
+      flipped between "too high" and "in range" every few seconds.
+    - Five drink stops, about every 20 min. The first lap press (85.8 min) was the mistake.
+    - The watch said 17.76 km against the belt's 15.0, 18 % high, and its speed rose 8.2 →
+      10.3 km/h through the run.
+    - **Aerobic read:** not recorded; the belt speed over the first 30 min isn't known.
+  - **Sun 20, brick** (21:11, 35.0 °C feels-like): 1 km at 7:13/km (HR 156), then 348 m at 8:00
+    (HR 158), then 356 m at 6:53 (HR 163, max 168).
+  - **Both bricks** started 1:15–1:45/km faster than the written 8:30–9:00 jog start, and faster
+    than the fresh treadmill long-run pace (about 8:00/km at HR 152). "Ridiculously slow" off the
+    bike is not slow.
+  - **Zones:** 54 % of run time in Z0–2 (W4–W6: 67, 74 and 78 %). Over 155: Thursday 25 min (by
+    design), the long run 43, the bricks 9.5 and 10.2.
+- **Gym:**
+  - **Upper A** (Mon 18:31, after the 800):
+    - bench 20 × 10–11 (7 Dec: 25), pulldown 25 × 10, shoulder press 15 × 11–12 (7 Dec: 20), row
+      20 × 10 (7 Dec: 40), curl 7.5 × 12 (7 Dec: 15), triceps 15 × 12, Pallof 15, knee raise 3 × 10
+    - a step down on four lifts, so Upper A hasn't progressed in 2 weeks
+  - **Legs** (Wed 10:16), complete:
+    - goblet squat 12.5 → 15 → 17.5 × 8–9, RDL 20 → 30 × 9, split squat 7.5 × 8–9 (2 sets)
+    - leg curl 15 × 12, calf raises 3 + 3 sets, Copenhagen 2 sets, cable crunch 15 → 25 × 15
+  - **Upper B:** skipped.
+- **Fuel.** Revive is about 5 g of sugar and 46 mg of sodium per 100 ml in retail listings (iMana:
+  10 g and 92 mg per 200 ml). Read the label.
+  - **Long run:**
+    - 2 gels (about 50 g) + 1 L Revive (about 50 g) is about 100 g in 2 h, **about 50 g/h** (W5 15,
+      W6 27). On plan for the first time.
+    - Sodium about 400 mg/h with the 2 pinches. Fluid 1.5 L, about 750 ml/h.
+  - **Long ride:**
+    - 2 L Revive (about 100 g) + 65 g of added sugar + 7 slices of bread (about 85–105 g) is about
+      250–270 g in 2:45, **about 95 g/h**, with no stomach trouble. The ride cost about 1,000 kcal.
+    - Sodium about 450–550 mg/h. Fluid 2.5 L, about 900 ml/h.
+  - **Sweat rate:** still unknown.
+- **Admin:**
+  - No weigh-in since 4 Dec (61.2 kg).
+  - 12 Dec still holds the watch's 15.46 km.
+  - Shoes at about 655 km.
+
+**Guardrails**
+- **Fire:**
+  - Zones: 54 % against 75 %.
+  - Long-run HR cap: 43 min over 155.
+  - Saturday nights in the weeks with Upper B: 3.77 h (W5) and 5.32 h (W6), averaging 4.55 against
+    5.5. Decide at the W8 review; W8's gym is at 2 sets anyway.
+- **Clear:**
+  - HRV, over the floor all week.
+  - Readiness: 1 of 7 mornings under 30, and 0 of the last 5.
+  - Strain, and short nights (none under 5 h).
+  - ACWR 1.0.
+  - Long-run length: 15 km against Galaxy's 21 km inside 30 days.
+  - Pain: none reported.
+- W8 is the planned recovery week.
+
+**Agreed**
+- **W8**, the recovery week, as in `PLAN.md` This week: about 10.5 h at about 62 % of W7's load.
+  The lessons and the gym at 2 sets are 4.8 h of it, so the season row went from 9 h to 10.5.
+- **Mornings for W8:** about 08:00, with lights-out by 23:30 (Enri's choice). The W8 review sets
+  Base 2's times. The short-night rule stays in force.
+- **Watch alerts:** HR-capped run steps now alert at 100–160, with the aim in the step note. The
+  plan's caps don't change.
+- **Bricks** start with 5 min paced at 8:30–9:00/km, with a watch alert at 8:00–9:30.
+- **Thursday:** no faster reps. They were already at 10K pace, and the 70.3 run is limited by
+  durability in heat, not speed. Base 2 progresses by duration (W9: 3×8' at HR 173–180).
+- **Sweat tests** on Saturday's long run and Sunday's ride.
+- **Sunday on Zwift:** there's no aero-bar date.
+- **Docs:**
+  - `PLAN.md`: the W7 and W8 rows, This week, the Swim milestones note, and Fuel.
+  - `ATHLETE.md`: the 800, Revive, the shoes and the bars.
+  - `CLAUDE.md`: the 16 and 18 Dec lessons, the 14 Dec phantoms, and the 19 Dec treadmill gap.
+  - `plan/2026-12-21.json` passes `training_data.plan`: 11 sessions, 3 key, 10.5 h.
+
+**Pushed** (21 Dec, about 01:20)
+
+| Date | Garmin calendar | Zwift, Custom Workouts |
+|---|---|---|
+| Mon 21 | Strength · Upper A ×2, Swim · 1,000 m continuous (both new) | |
+| Tue 22 | | Ride - Z2 60' (`Ride_Z2_60_Base1.zwo`, kept) |
+| Wed 23 | Strength · Legs ×2 (new) | |
+| Thu 24 | Run · Easy 30' + 6 strides (new) | |
+| Sat 26 | Run · LR 10 km, Strength · Upper B ×2 (both new) | |
+| Sun 27 | Run · Brick 10' jog start (new) | Ride - Long 2:00 Z2 (`Ride_Long_2h00_Z2.zwo`, new) |
+
+- **`Swim · 1,000 m continuous`:** from the W7 swim. 200 easy, 4×50 drill on 15 s, 60 s rest, the
+  1,000 on the lap button, 100 easy.
+- **`Strength · … ×2`:** the three gym workouts with every group capped at 2 sets. Reusable in W12,
+  W19 and W23.
+- **`Run · Easy 30' + 6 strides`:** 22' at HR 100–160, then 6 × (20 s stride + 60 s easy) with
+  `skipLastRestStep`, then 5' at 100–160.
+- **`Run · LR 10 km`:** one step at HR 100–160, on the lap button.
+- **`Run · Brick 10' jog start`:** 5' at pace 8:00–9:30/km, then 5' at HR 100–160.
+- **`Ride_Long_2h00_Z2.zwo`:** 120 min: a 10' warm-up, 107' at 0.65 and 3' easy into the brick.
+- **Read back:**
+  - Garmin: 7 items for 21–27 Dec, once each, with no third-party items.
+  - The LR and brick targets are as built.
+  - The `.zwo` parses.
+
+**Aero bars** (researched 21 Dec, nothing bought)
+- **The RS5's cockpit** is a semi-integrated alloy one ("Branta Alloy Integrated"). The hoses run in
+  a groove under the bar, not through it, and road.cc notes the bar comes off without
+  disconnecting the hydraulic lines. Steerer and headset details aren't published.
+- **No XDS or Branta clip-on bracket turned up.** Brand brackets exist for other bikes only
+  (Syncros Creston, Cervélo HB16, Giant Contact SL, ENVE).
+- **Stem-mounted kits:** the ControlTech Sirocco Mini comes with a round-stem clamp and a
+  square-stem clamp; the square one fits ControlTech stems only. It fits only if the Branta stem
+  section happens to be round.
+- **Recommendation:** have the shop swap to a standard stem and a round 31.8 mm bar, which any
+  clip-on fits. The fitter then chooses the stem length, and the hoses move over without a bleed
+  if they're long enough. The shop must confirm two things first: that the steerer is a standard
+  round 1-1/8", and how the hoses enter the frame under the stem. Pair it with the bike fit.
+- **Sources:**
+  - [road.cc review](https://road.cc/review_v2/x-lab-rs5-review-entry-level-road-bike-features-105-and-a-power-meter-on-an-exceptionally-finished-frame)
+  - [XDS RS5](https://xds.co/products/rs5)
+  - [Jenson USA spec](https://www.jensonusa.com/xds-x-lab-rs5-bike)
+  - [Merlin: Sirocco Mini](https://www.merlincycles.com/controltech-sirocco-mini-clip-on-aero-bars-295144.html)
+  - [TrainerRoad thread](https://www.trainerroad.com/forum/t/clip-on-tt-bar-options-for-integrated-stem-bars-aeolus-rsl-vr-c/56830.md)
+
+**Next**
+- **Mon 21:**
+  - weigh in
+  - Upper A ×2 at 08:00
+  - the 1,000 m at 16:30: 2:45–2:50, touch-and-go, 40 lengths
+- **By 25 Dec:** edit 12 Dec's distance to 14.00 km in Garmin Connect. The sync refreshes 14 days.
+- **All week:** lights-out by 23:30.
+- **Sat and Sun:**
+  - the sweat tests
+  - the belt speed at minute 30
+  - Revive's label: sugar and sodium per 100 ml
+- **Shoes:** no change. Enri says the Novablast 5 is fine (21 Dec entry).
+- **The bars:** ask a shop about the stem and round-bar swap above.
+- **W8 review, 27 Dec:** the agenda in `PLAN.md` This week. Then push W9.
+
+---
+
 ## 2026-12-15 — ERG reads a watt or two off; Thursday may use the loop
 
 **What Enri asked**
