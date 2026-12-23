@@ -12,7 +12,8 @@
 ├── pyproject.toml           # project metadata and dependencies
 ├── uv.lock                  # pinned dependency resolution
 ├── CLAUDE.md                # coaching context and data map, read by Claude Code
-├── ATHLETE.md               # goals, races, schedule, injuries, equipment
+├── ATHLETE.md               # goals, races, constraints, injuries, equipment
+├── PLAN.md                  # the training plan to race day, and this week's sessions
 ├── LOG.md                   # coaching log, newest entries first
 ├── .github/
 │   └── workflows/
@@ -101,17 +102,20 @@ it, so an interrupted run finishes itself the next time.
 | File | Read by | Holds |
 | --- | --- | --- |
 | `CLAUDE.md` | Claude Code | the coaching brief: where the data lives and how to read it |
-| `ATHLETE.md` | humans and Claude | race block, schedule, injury history, equipment |
+| `ATHLETE.md` | humans and Claude | goals, race history, weekly constraints, injury history, equipment |
+| `PLAN.md` | humans and Claude | the plan to race day: targets, season, week template, sessions, tests, guardrails, this week |
 | `LOG.md` | humans and Claude | session-by-session review notes, newest first |
 | `raw/profile.json` | Claude | HR and power zones, lactate threshold, FTP and personal records, as Garmin has them |
 
-Thresholds and zones are not written down by hand anywhere: Garmin is the
-source of truth, and `raw/profile.json` is refreshed on every sync.
+Garmin's zones and thresholds are not copied by hand: Garmin is the source of
+truth, and `raw/profile.json` is refreshed on every sync. The tested FTP and CSS
+are in `PLAN.md` (Tests); CSS isn't in `raw/profile.json` at all.
 
 ## Published
 
 GitHub Pages serves this repo as it is on `main`, at
 `https://anaverage-enri.github.io/training-data/` (Settings → Pages → Deploy from a branch →
 `main`, `/ (root)`). `.nojekyll` turns Jekyll off, so every file is served as it is. The app,
-[training-hub](https://github.com/anaverage-enri/training-hub), reads the tables, the FIT files,
-the week files and the Markdown from there, so a sync reaches it within minutes.
+[training-hub](https://github.com/anaverage-enri/training-hub), will read the tables, the FIT
+files, the week files and the Markdown from there, so a sync reaches it within minutes. It is
+still to be built: Part B of `docs/implementation-plan-v5.md`.

@@ -9,46 +9,6 @@ changes when the data says it should, and every change goes in `LOG.md`.
 
 ---
 
-## Where you stand (29 Nov 2026)
-
-Written at the W4 review, after the FTP test.
-
-**Recovery.** Under the floor, from sleep rather than load.
-- 7-day HRV has been 42–44 since 21 Nov, under that day's floor (`hrv_baseline_low`, 45 today)
-  every day: 9 days. The baseline itself drifted from 46–62 to 45–58.
-- Readiness was 22–46 over the last five mornings.
-- Sleep averaged 5.9 h in W4, with two nights under 5 h. The load was low: ACWR 0.8–0.9, status
-  PRODUCTIVE. Enri is adjusting sleep from 30 Nov.
-
-**Bike** (since 27 Sep).
-- FTP 160 W (2.58 W/kg), tested on 29 Nov with Zwift's FTP Test [Standard]: 167.9 W for 20 min,
-  162 W in the first half and 174 W in the second, 198 W in the last minute.
-- Race power, 72–76 %, is 115–122 W.
-- Cadence 77–79 rpm on the trainer, 61–76 outdoors.
-- 1.4–2.6 h a week since 9 Nov. The aero bars are targeted for 20 Dec.
-
-**Swim.**
-- The lessons have been all freestyle since 25 Nov. In the 50 m pool: 300 m continuous at
-  2:46/100 m, 200s at 2:45–2:57, 100s at 2:30–3:02.
-- 425 m continuous on 7 Nov, in the 25 m pool.
-- The watch counts the lengths but labels most of the freestyle as breaststroke. The manual laps
-  time the reps.
-- CSS is untested: the first test is on Mon 7 Dec.
-
-**Run** (since June).
-- Fresh half 2:08:06 on 22 Nov, HR-capped, with a negative split.
-- 25–37 km a week from August to the race; 7.7 km in W4.
-- Easy runs drift into Z3: 27 % of run time was in Z0–2 in W2, 67 % in W4.
-- No long run in race-like morning weather since 11 Oct.
-- The left knee has been pain-free on stairs since 24 Nov.
-
-**Gym.** Upper A once since 9 Nov, and the Legs intro on 26 Nov. Three sessions a week from
-30 Nov.
-
-**Weight.** No weigh-in since 18 Oct.
-
----
-
 ## Targets
 
 ### Ironman 70.3 Da Nang, Sunday 9 May
@@ -88,7 +48,7 @@ data. CSS 2:37/100 from the 7 Dec test sets the swim paces.
   bars fitted at today's numbers, the projection is about 6:48–6:55, under the sub-7 line.
 - **Bike:** the bars are worth about 11 min at 122 W on the model below. FTP is worth about 4–5
   min per 10 W, so 160 → 175 W is about 7 min.
-- **Swim:** CSS 2:37/100 on 7 Dec (400 m in 10:02, 200 m in 4:47). Sub-6:30 needs 2:15 by
+- **Swim:** CSS 2:37/100 on 7 Dec (see **Tests**). Sub-6:30 needs 2:15 by
   mid-March, about 22 s/100 to find. Today's CSS projects roughly 53–56 min in the sea, with the
   beach.
 - **Run:** the Galaxy Run's 2:08 sits close to the 2:05 marker. What's untested is the run after
@@ -96,9 +56,9 @@ data. CSS 2:37/100 from the 7 Dec test sets the swim paces.
   7:00 at HR 150–155.
 
 **Focus, in order:**
-1. **Bike, the most controllable minutes:** aero bars on (the 20 Dec target slipped; new date
-   open, 13 Dec), then one fit; FTP from 160 W toward 175 by the 9 Mar test; three rides every
-   week, two of them on the trainer; cadence 85–90; fuelling to 90 g/h.
+1. **Bike, the most controllable minutes:** aero bars on (no date yet), then one fit; FTP from
+   160 W toward 175 by the 9 Mar test; three rides every week, two of them on the trainer;
+   cadence 85–90; fuelling to 90 g/h.
 2. **Swim, the biggest gap:** the lessons are all freestyle now. CSS 2:37 on 7 Dec sets the
    paces, the milestones moved forward, and a 4th swim comes in from Base 2 if sleep and HRV allow.
 3. **Run, protect the speed:** easy at HR ≤ 155, long runs at HR 150–155, bricks and heat. No new
@@ -144,18 +104,17 @@ for the headwind, the bridges and the U-turns.
 ## The season
 
 - **Hours** include the two lessons (about 3 h a week) and the gym (about 2.5 h a week in Base).
-- **Long ride:** Sunday from 04:30, with a brick run straight after.
-- **Long run:** Saturday from about 06:30. It means N km or 2:15, whichever comes first; in heat
-  the clock ends the run, not the distance. It stays at HR ≤ 155 except for planned segments.
+- **Long run:** N km or 2:15, whichever comes first; in heat the clock ends the run, not the
+  distance. It stays at HR ≤ 155 except for planned segments.
 - **Race power** is 72–76 % of FTP. **70.3 effort** is HR 160–168.
 
 | Wk | Monday | Phase | h | Long ride + brick | Long run | Notes |
 |---|---|---|---|---|---|---|
 | 0–3 | 26 Oct | Galaxy block | — | — | Sun 22 Nov: **Galaxy Run**, 2:08:06 | done; in `LOG.md` |
-| 4 | 23 Nov | Recover + test | 9 (7.5 done) | Sun 29: FTP test, 160 W | — | done; the skipped swim benchmark became the 7 Dec CSS test |
-| 5 | 30 Nov | Base 1 | 13.5 (15.2 done) | 2:15 + 10 | 13 km | done; the long run went on the treadmill, Sunday's brick was missed (personal issue) |
-| 6 | 7 Dec | Base 1 | 14 (15.4 done) | 2:30 + 10 | 14 km | done; CSS 2:37/100 on Mon 7; Legs dropped after a 3 h night, and the long ride went to the evening without the brick |
-| 7 | 14 Dec | Base 1 | 14.5 (14.9 done) | 2:45 + 10 | 15 km | done; 800 m continuous at 2:46/100 on Mon 14; every morning session ran late or was skipped; the long run went 43 min over HR 155 |
+| 4 | 23 Nov | Recover + test | 9 (7.5 done) | Sun 29: FTP test, 160 W | — | done |
+| 5 | 30 Nov | Base 1 | 13.5 (15.2 done) | 2:15 + 10 | 13 km | done |
+| 6 | 7 Dec | Base 1 | 14 (15.4 done) | 2:30 + 10 | 14 km | done; CSS 2:37/100 |
+| 7 | 14 Dec | Base 1 | 14.5 (14.9 done) | 2:45 + 10 | 15 km | done; 800 m at 2:46/100 |
 | 8 | 21 Dec | Recovery | 10.5 | 2:00 easy + 10 | 10 km | Mon 21: 1,000 m continuous; sessions at about 08:00, lights-out 23:30 (20 Dec) |
 | 9 | 28 Dec | Base 2 | 14.5 | 2:45 + 15, 2×10 min at 76–80 % | 15 km | Fri 1 Jan: 2:00 ride; Thu swim if cleared |
 | 10 | 4 Jan | Base 2 | 15 | 3:00 + 15, 2×15 min at 76–80 % | 16 km | |
@@ -181,12 +140,8 @@ for the headwind, the bridges and the U-turns.
   tests go in the recovery weeks.
 - **Taper:** about 40 % less volume in W26 and 65 % less in W27, keeping intensity and frequency
   (Bosquet 2007).
-- **Long-run limit:** no long run is more than 10 % longer than the longest run of the previous
-  30 days (Frandsen 2025).
-- **Tết:** the Ministry of Home Affairs announced 4–10 Feb for public servants, and companies
-  choose one of three options. You aren't travelling and are free to train through the holiday
-  (23 Nov), so W14–W15 no longer need family days or a ride-to-run swap. They get rebuilt with
-  the Build weeks, at the W12 review at the latest; until then the rows above stand.
+- **Tết** (4–10 Feb): no travel and free to train, so W14–W15 get rebuilt with the Build weeks,
+  at the W12 review at the latest. Until then the rows above stand.
 - **Too much in a week?** Peak weeks reach 15–15.5 h. Drop in this order:
   1. the optional Thursday swim, or the Thursday spin in Build
   2. Upper B, cut to 2 sets or skipped
@@ -197,8 +152,7 @@ for the headwind, the bridges and the U-turns.
 
 ## The week
 
-The week from 30 Nov, rebuilt at the W4 review. Monday's two sessions swap from 7 Dec, because
-the pool is cleaned on Monday mornings (30 Nov).
+The week since 7 Dec, built around the fixed lessons and the constraints in `ATHLETE.md`.
 
 | Day | Morning | Evening | Lights-out |
 |---|---|---|---|
@@ -211,19 +165,16 @@ the pool is cleaned on Monday mornings (30 Nov).
 | Sun | **long ride** from 04:30 + brick run | 20–30 min nap, before 15:00 | 21:30 |
 
 - One early start a week: Sunday's 04:30 ride. Every other morning starts at about 06:00 or
-  later, and there is never an early start the morning after a lesson night. From 7 Dec, Monday
-  starts with the gym at 06:30, like Wednesday.
-- Sleep is what held recovery back in W4 (5.9 h a night, with HRV under the floor), so the
-  Tuesday and Friday rides are on the trainer. The cost is one outdoor ride a week: road practice
-  on the aero bars happens on Sundays, plus an optional outdoor Friday from W8.
+  later, and there is never an early start the morning after a lesson night.
+- The Tuesday and Friday rides are on the trainer, to protect sleep; road practice on the aero
+  bars is on Sundays, plus an optional outdoor Friday from W8.
 - The lights-out times are part of the plan. The early start only works with them.
 - There is no Wednesday run because the lesson takes the evening.
 - The Saturday run starts at 06:30 rather than mid-morning to keep the time in the heat down.
-- The own swim is Monday at 16:30–17:00 from 7 Dec, at the 25 m pool 15 min from home. Enri ends
-  work early for it. The pool is cleaned on Monday mornings (30 Nov), so the 06:00 slot is gone.
-  With the two lessons the swims fall Mon/Wed/Fri, all late in the day: about 48 h apart, and
-  3 days over the weekend, rather than three in about 3 days and then none for 4. The dated swims
-  (milestones and CSS tests) go in this slot.
+- The own swim is Monday at 16:30–17:00, because the pool is cleaned on Monday mornings. With the
+  two lessons the swims fall Mon/Wed/Fri, all late in the day: about 48 h apart, and 3 days over
+  the weekend, rather than three in about 3 days and then none for 4. The dated swims (milestones
+  and CSS tests) go in this slot.
 - **The 4th swim**, from W9: Thursday at 07:00, 30–40 min of easy technique (drills from the
   lessons and easy freestyle). It starts only if the W8 review finds 7-day sleep of at least 6.5 h
   and 7-day HRV over the floor.
@@ -239,13 +190,13 @@ the pool is cleaned on Monday mornings (30 Nov).
   - The lesson that evening works the arms.
   - Thursday's run is about 35 h later, and Saturday's long run 3 days later.
   - No leg session falls on the evening before a key session.
-- **Upper A on Monday morning, 06:30, from 7 Dec** (it was Monday evening until 30 Nov). The legs
-  rest after the long ride, Tuesday's ride is untouched, and the Wednesday lesson is about
-  2.5 days later. The own swim comes about 9 h after it, so the swim isn't fully fresh. On a
-  dated-swim Monday, Upper A runs with lighter weights (see **Swim milestones**).
+- **Upper A on Monday morning, 06:30.** The legs rest after the long ride, Tuesday's ride is
+  untouched, and the Wednesday lesson is about 2.5 days later. The own swim comes about 9 h after
+  it, so the swim isn't fully fresh. On a dated-swim Monday, Upper A runs with lighter weights
+  (see **Swim milestones**).
 - **Upper B on Saturday afternoon.**
-  - The next lesson is 4 days later. From 7 Dec, Upper A is about 40 h later and the Monday swim
-    about 50 h later.
+  - The next lesson is 4 days later, Upper A about 40 h later and the Monday swim about 50 h
+    later.
   - Sunday's ride is untouched.
   - Skip it when the Saturday holds a sea trip, a simulation or family time.
 - **Saturday night is the risk.** Before the plan, it averaged 4.2 h ahead of the Sunday long
@@ -256,22 +207,18 @@ the pool is cleaned on Monday mornings (30 Nov).
 - **No gym on Thursday.** The run is the hard session, and lights-out is 22:30 before the
   Friday ride.
 
-**The trainer** (ThinkRider X2 Max, since 22 Nov):
+**The trainer** (ThinkRider X2 Max; how rides are recorded is in `ATHLETE.md`, Equipment):
 - Tuesday's bike quality is at about 19:00 on Zwift, with a 10–15 min run straight after.
 - Friday's easy ride is at about 06:30 on Zwift, before the evening lesson.
 - From Build, an optional 30–45 min easy spin goes on Thursday.
 - FTP tests are indoors, as Zwift's FTP Test [Standard] (see **Tests**).
-- **Workouts reach Zwift as `.zwo` files** in its custom-workouts folder on the Mac, written at
-  each push. Power in them is a share of FTP, so they rescale when Zwift's FTP changes. Outdoor
-  rides go to the Edge through the Garmin calendar.
+- Workouts reach Zwift as `.zwo` files, in shares of FTP, so they rescale when Zwift's FTP
+  changes. Outdoor rides go to the Edge through the Garmin calendar.
 - Ride structured workouts with ERG on, or with ERG off on a flat route such as Tempus Fugit. On a
   hilly route the 27 Nov Z2 block swung 92–163 W from minute to minute.
 - **Cool down before you stop:** at least 10 min of easy spinning, until HR is about 120. Sit
   before you stand, and drink. Before a brick run, 3 min easy is enough: running keeps the blood
   moving. On 29 Nov a 5-min cool-down ended with HR at 144, and Enri was dizzy getting off.
-- Record power from the crank meter, not the trainer's own reading, so indoor and outdoor numbers
-  stay on one scale. Zwift records indoor rides, with the crank as its power source, and the Edge
-  records outdoor ones. Never both on one ride: Garmin would count the load twice.
 - Fans from the start. On the 8 Nov treadmill run, still indoor air cost about 5 bpm.
 
 **If the lessons stop:** two structured 60-min swims on Wednesday and Friday evenings take their
@@ -294,12 +241,6 @@ place.
 **Run caps:** easy runs at HR ≤ 155, long runs at HR 150–155. 155 is the top of Garmin's Z2
 today; Garmin's run zones move with resting HR, and on 29 Nov they were Z2 142–155, Z3 156–170,
 Z4 171–184.
-
-**Why hills in Base 1, for a flat race:** the Thursday run in W5–W6 is strength work in running
-form, not race practice. Uphill, the landing impact peak drops away and push-off force rises (at
-+9°: no impact peak, +75 % push-off; Gottschall & Kram 2005), which is kind to the outer left knee.
-Uphill intervals also improved 5 km time trials by about 2 % in trained runners (Barnes 2013).
-From W7 every Thursday is flat and moves toward race effort.
 
 | Phase | Tue bike quality | Fri ride | Thu run quality (by HR in heat) | Mon own swim | Gym |
 |---|---|---|---|---|---|
@@ -437,16 +378,12 @@ How the week is split:
 | Mon 1 Mar | 2,000 m without push-offs, sighting every 6–8 strokes |
 | Sat 3 Apr | 1.9 km in the sea |
 
-- Moved forward at the W4 review: the lessons already hold 300 m continuous and 4×200 m, and
-  425 m was done on 7 Nov. Moved forward again on 30 Nov: 500 m continuous went 2:55/100 at
-  RPE 3, with more left. The 7 Dec CSS test confirms them: 400 m in 10:02 at 2:31/100. On 14 Dec
-  the 800 went 22:12 (2:46/100), evenly paced, with touch-and-go turns at RPE 4.
 - **Turns:** from W7, continuous swims and milestones are touch-and-go: one breath on the turn,
   no hanging on the wall, because the sea has no walls. From 1 Mar, no push-offs either.
 - On a milestone Monday, the milestone replaces the 100s.
-- **Dated swims go in the Monday own swim**: the milestones above and the CSS tests on 7 Dec,
-  18 Jan and 8 Mar. Upper B is no longer skipped for them. Upper A runs as written that morning,
-  with lighter weights (Enri's call, 30 Nov). A guide: about one step down on each lift.
+- **Dated swims go in the Monday own swim**: the milestones above and the CSS tests on 18 Jan and
+  8 Mar. Upper A runs as written that morning, with lighter weights: about one step down on each
+  lift.
 - The 3 Apr sea swim and the 17 Apr simulation swim keep their Saturdays. Upper B is skipped those
   weeks, so Saturday never holds more than two sessions, and that week's Monday swim is 30 min
   easy.
@@ -558,7 +495,7 @@ the watch too: each lift's step carries the weight, and its note gives last time
 - the Saturday-night rule: Sunday's `sleep_h` averaged 4.55 h in the weeks with Upper B (3.77 and
   5.32), under 5.5
 - the Monday continuous swim in W9–W10: 1,200 m rather than 1,000, now that the milestone is done
-- a refresh of **Where you stand**, last written on 29 Nov
+- a refresh of **Where the minutes are** (Targets), last written on 29 Nov
 - the aero bars and Revive's label numbers
 - then push W9
 
@@ -581,9 +518,8 @@ set up as in **The trainer** under The week. The same test every time, so the th
   to a 3-hour race ride, and the ramp's 75 % of the best minute assumes a typical rider.
 - If a test has to happen outdoors and 20 uninterrupted minutes aren't possible, do 2×8 min with
   10 min easy between. FTP is then 90 % of the average of the two.
-- **After the 20 min, spin easy for at least 10 min**, until HR is about 120, before you stop. Sit
-  before you stand, drink, and keep the fans on. See a doctor for chest pain, palpitations,
-  fainting, or dizziness that lasts or comes back at lower efforts.
+- **After the 20 min, cool down** as in **The trainer**, with the fans on. See a doctor for chest
+  pain, palpitations, fainting, or dizziness that lasts or comes back at lower efforts.
 - **After every test, set FTP on the Edge 540, the watch, Garmin Connect and Zwift.** Until then
   the IF and TSS in the table are wrong.
 
@@ -601,12 +537,10 @@ Start a little under, check at fixed points, and add only what the effort proves
 - A slightly low FTP is cheap: the next test corrects it. A fade costs the whole test.
 
 **CSS test** on Mon 7 Dec, Mon 18 Jan and Mon 8 Mar, in the Monday own swim (25 m pool,
-16:30–17:00). The 7 Dec test replaces the 28 Nov swim benchmark, which was skipped. Its
-precondition, 400 m continuous, was met on 7 Nov (425 m).
+16:30–17:00).
 - 400 m time trial, 10 min easy, then a 200 m time trial.
 - CSS per 100 m = (T400 − T200) / 2.
-- Press lap at the wall to end each trial. The watch counts the lengths but may label the freestyle
-  as breaststroke.
+- Press lap at the wall to end each trial.
 - **7 Dec: 400 m in 10:02.2, 200 m in 4:47.2, CSS 2:37/100 m**, all freestyle. The 400's 100 m
   splits were 2:24, 2:34, 2:36 and 2:28: it went out too fast. On 18 Jan, start the 400 at about
   2:30 and hold it.
@@ -632,7 +566,7 @@ Read everything over 7-day windows.
 - **Short night:** under 5 h before an early start, do that session easy and shorter. Never pair
   two short nights with two quality sessions.
 - **ACWR:** above 1.5, keep next week's hours flat.
-- **Long runs:** none more than 10 % longer than the longest of the last 30 days.
+- **Long runs:** none more than 10 % longer than the longest of the last 30 days (Frandsen 2025).
 - **Pain:** if it changes your stride or gets worse as you run, stop. Take 2 days without
   running, and see a physio if it lasts more than 3 days.
 - **Zones:** at least 75 % of each week's run time in Z0–2. Long runs at HR ≤ 155 outside their
@@ -691,32 +625,27 @@ than usual. They did not go with dehydration or blood sodium (Schwellnus 2011).
 
 ## Equipment and admin
 
-- **Aero bars, then one bike fit.** The RS5's stock cockpit is a one-piece alloy aero bar and stem
-  with no round section, so standard 31.8 mm clip-ons don't clamp to it.
-  - **Target: on by Sun 20 Dec.** Not met: the bars won't be on by then, and the new date is open
-    (13 Dec). Race power comes from tested FTP, and power on the bars is
-    usually lower at first. About four weeks on the bars before the 19 Jan test let that test, and
-    Build's race-power work from 25 Jan, be ridden on the bars.
-  - **Worth asking the shop:** a separate round bar and stem. Standard clip-ons fit it, and the
-    fitter can choose the stem length. Ask whether the hoses and the headset spacers take a
-    standard stem.
+- **Aero bars, then one bike fit.** No standard clip-on fits the RS5's stock cockpit
+  (`ATHLETE.md`, Bike), and there's no date yet (20 Dec). Power on the bars is usually lower at
+  first: about four weeks on them before an FTP test lets the test, and Build's race-power work,
+  be ridden on the bars.
+  - **Ask the shop** about a standard stem and a round 31.8 mm bar, which any clip-on fits; the
+    fitter can then choose the stem length. Check first that the steerer and the hoses take a
+    standard stem (`LOG.md`, 20 Dec, has the research).
   - Don't hang clip-ons off computer-mount bolts. They aren't made to carry your weight on the
     pads.
   - **One fit once the bars are on.** Tell the fitter about the outer left knee, the unverified
     42/58 balance reading, and the XS geometry: stack 530, reach 371, 80 mm stem, 380 mm bar,
     165 mm cranks.
-  - Until then, ride on the hoods. Start on the bars on the trainer or on quiet roads, and add aero
-    time on the Friday ride (on Zwift, or outdoors from W8) and the Sunday ride. Note the date in
-    `ATHLETE.md`: speed at the same power will step up.
-- **FTP:** 160 W from the 29 Nov test. Zwift set it itself; set it on Garmin Connect, the Edge and
-  the watch. Until then, Edge rides compute IF and TSS at Garmin's old 155 W. Garmin's cycling
-  max HR is 188, and the test reached 192.
-- **Own swims:** use the watch's drill mode for drills and kick. The watch labels most of Enri's
-  freestyle as breaststroke, but it counts the lengths, so their times are freestyle times.
+  - Until then, ride on the hoods. Start on the bars on the trainer or on quiet roads, add aero
+    time on the Friday and Sunday rides, and note the date in `ATHLETE.md`: speed at the same
+    power will step up.
+- **FTP 160 W** is set in Garmin Connect. Check the Edge shows it before the first outdoor ride:
+  the last Edge ride, 17 Nov, computed IF at about 155 W. Garmin's cycling max HR is 188, and the
+  29 Nov test reached 192.
+- **Own swims:** use the watch's drill mode for drills and kick.
 - **To confirm** from the 70.3 athlete guide: the swim start format and time, the cutoffs, the
   aid-station products (train with them), the transition layout.
-- **Race kit:** in hand, a race belt, two frame cages and a top-tube bag. Still to get: a tri suit,
-  elastic laces, and a saddle mount with two more cages, for four bottles in all.
 
 ### Race week
 
