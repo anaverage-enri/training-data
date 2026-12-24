@@ -85,39 +85,38 @@ value. It does not mean zero.
   recorded by the Edge or the watch. Zwift uploads leave them blank, so take `norm_power` ÷ the
   FTP in `raw/profile.json`.
 - `cadence` is steps per minute on foot, rpm on the bike, strokes per minute in the pool.
-- Swim strokes are unreliable: the watch labels most of my freestyle as breaststroke, in both
-  pools. The 25 and 27 Nov and the 2 and 4 Dec 2026 lessons were all freestyle, apart from the
-  breaststroke halves of the 2 Dec 4×25s, and so was the 7 Dec CSS test. The 9 and 11 Dec
-  lessons had drills with fins: their fastest laps (1:48–1:52/100 on 9 Dec, 1:10–1:25/100 on
-  11 Dec) are fins or split lengths. The 11 Dec
-  main set was 10×50 m under 40 strokes per 50 m, then 10×50 m with a pull buoy; the 9 Dec main
-  set isn't known. The 16 Dec main set was 8×25 m single arm, 2×400 m with a pull buoy, 8×25 m
-  sculling and 2×400 m under 40 strokes per 50 m. Its drill-mode laps carry typed distances, so
-  the watch's laps don't map one-to-one onto the set. The 18 Dec lesson was all drills (body line
-  and catch). For any other session, ask me what the set was. The
-  lengths and my manual laps are right, so take the stroke from what I say. Drill-mode lengths
-  share one time across their lap, and drill-mode distances are typed in by hand on the watch, so
-  they can be wrong: the 4 Dec fins drills went in as 800 m + 100 m, at 1:41/100 and HR 111.
-  Watch for phantom lengths: a 10–60 s "length" with few strokes, or a drill lap far too fast to
-  be real: the 600 m in 12 s that ends the 14 Nov swim (1.82 km in the table, about 1.2 km swum),
-  or the 50 m in 3 s from a bumped button on 30 Nov (1.6 km in the table, 1.55 km swum). The 14 Dec
-  swim has both: a first drill 50 m in 3 s, and a closing drill-mode 100 m in 67 s, a typed
-  distance (2.0 km in the table, about 1.9 km swum). A stroke
-  switch mid-length can split one length in two, a phantom 50 m (2 Dec: 21 s + 29 s). A double lap
-  press at a start can put the first part of a rep in the rest laps: the 2 Dec "400" began 31 s
-  before its lap.
-- Treadmill runs: `distance_km` is the belt's, entered when I save. The FIT stream's speed and lap
-  distances are the watch's own estimate, off by up to 18 % either way: 13.43 km against the
-  belt's 13.01 on 5 Dec, about 1 % low on 3 Dec, 4.88 km against 5.45 on the 10 Dec hills, and
-  17.76 km against 15.0 on the 19 Dec long run. On 19 Dec the error also grew through the run: the
-  watch's speed rose from about 8.2 to 10.3 km/h while the belt stayed at 7.0–8.0. Scale the
-  per-minute speeds by belt ÷ watch distance, and only trust that for short runs. When I forget to
-  enter it, the table holds the
-  watch's estimate until the distance is edited in Garmin Connect, within the sync's 14-day
-  refresh: 15.46 km on 12 Dec, when the belt read 14.0.
 - `rpe` is my rating on Garmin's 10–100 scale (30 means 3/10). `feel` runs 0 very weak, 25 weak,
   50 normal, 75 strong, 100 very strong.
 - `weather_*` is the weather-station reading at the start. It is blank for indoor sessions.
+- Swim strokes are unreliable: the watch labels most of my freestyle as breaststroke, in both
+  pools. The lengths and my manual laps are right, so take the stroke from what I say. Since
+  25 Nov 2026 the lessons are freestyle unless `LOG.md` says otherwise. Before asking me what a
+  set was, check that week's review in `LOG.md`.
+- Drill-mode lengths share one time across their lap, and drill-mode distances are typed in by
+  hand, so they can be wrong and the laps don't map one-to-one onto the set. Watch for phantom
+  lengths: a 10–60 s "length" with few strokes, or a drill lap far too fast to be real. A stroke
+  switch mid-length can split one length in two, and a double lap press at a start can put the
+  first part of a rep in the rest laps.
+- Treadmill runs: `distance_km` is the belt's, entered when I save. The FIT stream's speed and lap
+  distances are the watch's own estimate, off by up to 18 % either way, and the error can grow
+  through a run. Scale the per-minute speeds by belt ÷ watch distance, and only trust that for
+  short runs. When I forget to enter the belt's distance, the table holds the watch's estimate
+  until it is edited in Garmin Connect, within the sync's 14-day refresh.
+
+**Known bad rows**: sessions whose table row or FIT file says something that didn't happen.
+
+| Date | Session | What's wrong |
+|---|---|---|
+| 14 Nov | swim | a closing 600 m drill lap in 12 s: 1.82 km in the table, about 1.2 km swum |
+| 30 Nov | swim | a 50 m in 3 s from a bumped button: 1.6 km in the table, 1.55 km swum |
+| 2 Dec | lesson | the "400" began 31 s before its lap; one 50 m split into 21 s + 29 s; the 4×25s were half breaststroke |
+| 3, 5, 10 Dec | treadmill | stream distance about 1 % low; 13.43 km against the belt's 13.01; 4.88 against 5.45 (hills) |
+| 4 Dec | lesson | fins drills typed in as 800 m + 100 m (1:41/100, HR 111) |
+| 9 Dec | lesson | fins drills: the 1:48–1:52/100 laps are fins or split lengths; the main set isn't known |
+| 11 Dec | lesson | fins drills: the 1:10–1:25/100 laps are fins or split lengths |
+| 12 Dec | treadmill | the watch's 15.46 km until it is edited in Connect; the belt read 14.0 |
+| 14 Dec | swim | a drill 50 m in 3 s and a typed closing 100 m in 67 s: 2.0 km in the table, about 1.9 km swum |
+| 19 Dec | treadmill | stream 17.76 km against the belt's 15.0; its speed rose 8.2 → 10.3 km/h while the belt stayed at 7.0–8.0 |
 
 **Days (`daily`)**
 
@@ -151,6 +150,9 @@ the field's position in `field_description_mesgs`, not by its number.
 - Note when equipment changed. It creates step changes that look like fitness changes.
 - At the end of a review, append what we found and agreed to `LOG.md` under a dated heading, and
   write or update the week file (**Week files**). The next sync commits both.
+- Write each standing fact once, in its home: `ATHLETE.md` for me, `PLAN.md` for the plan,
+  `LOG.md` for what happened. Elsewhere, point to it. A new data trap gets one row in
+  **Known bad rows**.
 
 ## Week files
 
