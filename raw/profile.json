@@ -367,14 +367,14 @@
       "activityType": null,
       "id": 2938770805,
       "poolLengthUnit": null,
-      "prStartTimeGmt": 1798218000000,
-      "prStartTimeGmtFormatted": "2026-12-25T17:00:00.0",
-      "prStartTimeLocal": 1798243200000,
-      "prStartTimeLocalFormatted": "2026-12-26T00:00:00.0",
+      "prStartTimeGmt": 1798304400000,
+      "prStartTimeGmtFormatted": "2026-12-26T17:00:00.0",
+      "prStartTimeLocal": 1798329600000,
+      "prStartTimeLocalFormatted": "2026-12-27T00:00:00.0",
       "prTypeLabelKey": null,
       "status": "ACCEPTED",
       "typeId": 16,
-      "value": 33.0
+      "value": 34.0
     },
     {
       "actStartDateTimeInGMTFormatted": "2026-11-27T10:37:54.0",

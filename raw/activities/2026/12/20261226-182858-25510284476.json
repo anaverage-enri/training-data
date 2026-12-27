@@ -231,7 +231,7 @@
     "maxTemperature": 32.0,
     "minActivityLapDuration": 3442.406982421875,
     "minTemperature": 30.0,
-    "moderateIntensityMinutes": 7,
+    "moderateIntensityMinutes": 16,
     "movingDuration": 1360.9649658203125,
     "ownerDisplayName": "26dc30cf-54cc-420c-a2f3-7025ae58f36b",
     "ownerFullName": "Enri",
