@@ -4,6 +4,236 @@ Newest entries at the top. AGENTS (Claude) appends here at the end of each revie
 
 ---
 
+## 2026-12-28 — New hand paddles; pacing the 1,200 m without the watch
+
+**What Enri asked** (Monday morning, before the W9 swim)
+- New Speedo Tech paddles arrived: should they go into tonight's swim?
+- How to pace the swim, since the watch can't be read while swimming.
+- A trick for counting 48 lengths: "I usually think about techniques, breathing, counting stroke,...
+  and usually forget about the current lap number".
+- Asked back: yes, the watch buzzes at the end of the 100 m steps.
+
+**Found**
+- **This morning:** HRV 43, resting HR 51, 6.64 h of sleep, readiness 36. The swim stands as written.
+- **Pacing by feel already works.** On 21 Dec the ten 100s of the 1,000 m ran 2:38–2:48, at 11–12
+  strokes of the watch arm a length, while HR climbed from 143 to 159 at the same pace.
+- **The watch:** the Forerunner 265 has a "Pacing" alert with a target swim pace. At 2:45 in the 25 m
+  pool it should signal every 41 s. Swim 2 owners report that it stays silent during a planned
+  workout; not tried on the 265.
+- **The watch's count matched the plan** in all five continuous blocks in the 25 m pool since 30 Nov
+  (300 to 1,000 m), with no missed or doubled length.
+- **The watch leaves a set-distance step by itself.** On 14 Nov it went from a set 200 m straight into the
+  easy 100 m. In 4 of the last 5 planned swims the first drill 50 then lasted 2–6 s, right after the
+  set 200 m warm-up: most likely lap, pressed when the watch had already moved on. That would explain the
+  phantom 50s of 30 Nov, 14 Dec and 21 Dec.
+- **The paddles:** 18 × 13, 20 × 15 or 22 × 17 cm (S, M, L), with flow holes and silicone straps.
+  Enri's size isn't known yet.
+
+**Advised**
+- **Paddles: not tonight.** The 100s set the feel for the 1,200 m, and Upper A goes up in weight the
+  same day. First use at Wednesday's lesson, if the coach is happy with the hand entry: 4×50 m easy.
+  Never in the CSS, milestone or paced sets, and a note on the activity when they're used: they make
+  the lengths faster.
+- **Pacing:** check the watch at the wall after each 100 (2:42), then repeat that effort in the 1,200 m.
+  The first 400 m should feel too easy. On a wall clock, 8 lengths take 5:30 and 16 take 11:00.
+- **Counting:** each length of a 100 gets one job: hand entry, breathing, kick and body line, stroke
+  count. Then only the 100s need counting, as the hours on a clock: 12 o'clock is 1,200 m. The hour
+  always changes at the start wall. If the count is lost, take the lower number.
+- **Lap button:** not at the end of the 200 m warm-up or the 1,200 m, since the press would skip the next step.
+
+**Changed on Garmin** (Enri's yes): tonight's 1,200 m step ends at a set 1,200 m, no longer on the lap
+button, so the watch should buzz there as it does for the 100s.
+
+**Next:** ask whether the buzz was felt while swimming. If it was, W10's 1,200 m can be 3×400 m without
+rest, for a buzz at 400 and 800 too.
+
+**Sources**
+- [Swimwear Galore: Speedo Tech Paddle](https://swimweargalore.com/en-us/products/tech-paddle-sp7331216243-arctic),
+  the same model number; Speedo's own page wouldn't load
+- [Slowtwitch: paddles, only when used properly](https://slowtwitch.com/swimming/paddles-make-stronger-swimmers-but-only-when-used-properly/)
+- [Garmin: Forerunner 265 activity alerts](https://www8.garmin.com/manuals-apac/webhelp/forerunner265series/EN-SG/GUID-6822FD28-6A4F-4964-BEEA-FE2564518BD8-8463.html)
+- [Garmin: Swim 2 pace alert](https://www8.garmin.com/manuals/webhelp/garminswim2/EN-US/GUID-728C60F9-7346-44AE-A4E8-3AEC13A217E7.html)
+- [Garmin forum: no pacing alert in a swim workout](https://forums.garmin.com/sports-fitness/running-multisport/f/garmin-swim-2/213836/pacing-alert-not-working-when-using-swim-workout)
+
+---
+
+## 2026-12-27 — W8 review; ill on 23 Dec; 1,000 m at 2:42; W9 as written
+
+**What Enri said**
+- **Mon:** slept in, so Upper A went after the swim. 2 sets of everything. The swim as planned.
+- **Tue:** the easy ride, no brick, as planned.
+- **Wed:** Monday and Tuesday were "perfectly fine", then a sudden sore throat and some coughing in the
+  night. In bed at about 23:45, asleep at about 00:35, and woken repeatedly.
+  - Skipped Legs and slept until 08:45.
+  - Still went to the lesson: 200 m warm-up, 400 m of drills with fins, 4×300 m and 3×200 m freestyle
+    with fins, 200 m with fins to cool down. The last 550 m in the log is typed in for lengths the
+    watch missed.
+- **Thu:** 30 min easy in place of intervals.
+- **Fri:** no ride. The lesson was mostly drills and technique: 300 warm-up, 4×100 kick, 4×25 side
+  kick, 4×50 body line with fins, 4×50 sculling with fins, 8×50 pull buoy, 8×50 freestyle (3 easy, 1
+  all-out, twice), 300 cool-down, and some drills not recalled.
+- **Sat:** nightmares woke Enri 2–3 times, but it was still good sleep by this week's standard.
+  - Long run: 7.3 km/h, then 7.5, then fixed at 7.8; km 9 at 8.0 and the last km back at 7.8. 6 km/h
+    for 1–1:30 every 2.5 km to drink.
+  - Two 710 ml bottles of Revive, one with 60 g of sugar: all of the sweet one, 80 % of the other.
+  - Upper B as planned.
+- **Sun:** awake at 06:00, slept in until 09:00, and rode in the evening. "If I had to choose again, I
+  would do it in the morning since weather in the morning is much cooler."
+  - The ride: 1,000 ml of Revive with a few pinches of salt and 70 g of sugar, a 90 g bag of gummies
+    (80 g of carbohydrate per 100 g), about 800 ml of water. The brick right after.
+- **At the review:** the symptoms are gone. No weights were taken for the sweat test.
+
+**Found**
+- **The week:**
+  - 10 of 11 sessions; Legs was skipped, ill. 11.2 h on the watch against 10.5.
+  - Load 805, 72 % of W7's 1,112 against an aim of about 62 %. Bike 218 (W7 420), run 176 (380), gym
+    11, and **swim 399 (290), the block's highest**.
+  - Run 15.5 km, bike 3.0 h, swim 4.3 h, gym 1.9 h.
+- **The illness:**
+
+  | Night ending | 30-night normal | Tue 22 | Wed 23 | Thu 24 | Fri 25 | Sat 26 | Sun 27 |
+  |---|---|---|---|---|---|---|---|
+  | HRV, ms | 44 | 45 | **31** | 35 | 38 | 36 | 41 |
+  | Resting HR | 54 | 53 | **67** | 57 | 53 | 54 | 52 |
+  | Sleeping HR | about 60 | 58 | **77** | 65 | 62 | 67 | 61 |
+  | Sleep, h | 5.9 | 6.8 | **2.85** | 7.8 | 7.1 | 7.8 | 6.2 |
+  | Readiness | 39 | 61 | **10** | 30 | 40 | 49 | 45 |
+
+  - Resting HR 67 is the highest since the record starts in May. HRV 31 is the lowest since 19 June.
+  - **Wednesday's lesson, on that day, was the highest-load swim of all 42 on record:** 171, HR 146
+    (max 185), 7.6 min over 165.
+  - Friday's ran 2 h 16 min, with all-out 50s to HR 184. That night HRV slipped 38 → 36 and sleeping
+    HR rose 62 → 67.
+  - Before it: 15 of the 30 nights to 22 Dec were under 6 h (average 5.9 h). In Prather's study of 164
+    adults, sleeping under 6 h went with 4.2 times the chance of a cold against over 7 h. It fits;
+    it doesn't prove this one.
+- **Recovery:**
+  - 7-day HRV 42, 41, 40, 39 and 38 from Wednesday, against a floor of 43. With nights at 44 from here,
+    the average passes 43 again on 2 Jan.
+  - Readiness averaged 38 (W7 54). ACWR 0.8 (acute 886, chronic 1,008). STRAINED since 23 Dec.
+  - Run VO2max 42.9 → 42.1 after Thursday's easy run at 36.7 °C feels-like: heat and illness, not
+    fitness. The run zones moved with resting HR: Z2 is now 142–156.
+- **Sleep:** 6.20 h a night (W7 6.56), with naps of about 63 min a day.
+  - Asleep at 04:03, 01:58, 01:10, 00:33, 01:19, 00:21 and 23:39. Median 01:10 against a 23:30 target;
+    only Saturday made it before midnight.
+  - Sunday's 6.16 h leaves out the lie-in: Garmin logged two hours of rest from 07:33.
+  - **Sunday nights are the problem:** since 22 Nov the median is 02:48, against 00:48 on the other
+    nights. After the evening rides of 6, 13 and 20 Dec it was 03:42, 02:49 and 04:03; after 29 Nov's
+    morning FTP test, 00:13. The reviews ran past midnight on those same nights.
+- **The mornings:** none of the four 08:00 sessions started at 08:00. Upper A 17:54, Legs skipped, the
+  long run 09:54, the ride 17:49.
+- **Swim:**
+  - **Mon 21, 1,000 m continuous in 27:02, 2:42/100**, touch-and-go, 40 lengths. HR 152 (max 168), RPE
+    4. Targets were 27:30–28:20.
+    - 100 m splits: 2:39, 2:41, 2:43, 2:44, 2:42, 2:43, 2:48, 2:46, 2:39 and 2:38. Halves 13:29 and
+      13:33; the last 200 m was the fastest.
+    - The series: 500 m at 2:55 (30 Nov), 800 m at 2:46 (14 Dec), 1,000 m at 2:42.
+  - **Wed 23, with fins:** the 300s in 5:35, 5:57, 6:01 and 5:52 (1:52–2:00/100), the 200s in 4:02,
+    3:57 and 3:58. 2.6 km.
+  - **Fri 25:** 2.7 km in the table. The pull-buoy 50s ran 73–83 s.
+- **Bike:**
+  - **Tue 22, Z2 60'** (19:09): 45 min at 109 W, HR 141.6 after minute 15 (18 Dec: 139.4; 11 Dec:
+    141.5).
+  - **Sun 27, long 2:00** (Zwift, 17:49): 107 min at 103.6 W, HR 139, cadence 86, 1.6 min over 147.
+    - Drift from minutes 15–60 to 60–106: **0.0 %**. On the same window: 4.1 % (6 Dec), 3.5 % (13 Dec)
+      and 3.5 % (20 Dec), at 4–5 W more.
+- **Run:**
+  - **Thu 24, easy** (17:57, 36.7 °C feels-like): 3.88 km at 8:05/km, HR 153 (max 160), RPE 2. No
+    strides.
+  - **Sat 26, long run** (treadmill, 09:54): 10.0 km on the belt in 1:17:40, HR 150 (max 160).
+    - **Aerobic read:** 7.8 km/h at HR 149–150 over the first hour. 5 Dec: 7.3 at 152; 12 Dec: 7.4 at
+      151. The best of the treadmill series.
+    - HR 155 over the last 15 min, from the 8.0 km/h kilometre on. **6 min over 155** (W7: 43), none
+      over 160: the wider alert stayed quiet.
+    - The watch counted 8.99 km, 10 % low.
+  - **Sun 27, brick** (19:52, 31.1 °C feels-like): 1.63 km in 12:49. The first 5 min at about 8:00/km
+    and HR 148 (20 Dec: about 7:10 at HR 155), then HR 155–158. 12 s over 160.
+  - **Zones:** 89 % of run time in Z0–2, the best of the block (W4–W7: 67, 74, 78 and 54 %).
+- **Gym:** the ×2 sessions took 56 and 57 min against 30 planned.
+  - **Upper A ×2:** bench 12.5 each × 10, 10; pulldown 25 × 10, 10; shoulder press 10 each × 10, 10;
+    **row 15 each × 10, 10** (20 was suggested); curl 7.5 each × 12, 13; triceps 15 × 12, 12; Pallof
+    15 × 10, 10; knee raise 12, 12.
+  - **Upper B ×2:** incline 15 each × 12, 12; pulldown 25 × 12, 12; fly 20 × 15, 15; cable row 30 × 12,
+    12; lateral raise 5 each × 15, 15; face pull 10 × 15, 15; pushdown 20 × 15, 16; curl 10 × 15, 15; ab
+    wheel 15, 15. Every lift at the top of its range.
+- **Fuel, on the label's numbers** (Revive: 10 g of carbohydrate and 103.7 mg of sodium per 200 ml):
+  - **Long run:** 1,278 ml and 124 g in 78 min: **96 g/h**, 0.99 L/h, about 510 mg of sodium an hour.
+    The sweet bottle was about 13 % carbohydrate.
+  - **Long ride:** 192 g (Revive 50, sugar 70, gummies 72) and 1.8 L in 2:00: **96 g/h**, 0.9 L/h. The
+    ride cost about 700 kcal, and the food held about 770.
+  - The stomach: "it was fine if I remember correctly" (Enri, 28 Dec, asked about both).
+  - **Sweat rate:** still unknown.
+- **Admin:** no weigh-in since 4 Dec. 12 Dec's distance now reads 14.0 km: closed.
+
+**Guardrails**
+- **Fires:** 7-day HRV under the floor for 5 days, so the next quality session goes easy and the gym
+  drops to 2 sets. By arithmetic alone, the 7-day strain rule would follow on 29 Dec.
+- **Saturday nights** in the weeks with Upper B average 5.1 h (3.77, 5.32 and 6.16) against 5.5, so
+  Upper B stays at 2 sets. W5's 3.77 was the personal issue.
+- **The 4th swim isn't cleared:** 6.2 h of sleep against 6.5, and HRV under the floor.
+- **Clear:** readiness (1 of the last 5 mornings under 30), short nights (Legs was skipped after 2.85
+  h), ACWR 0.8, long-run length, zones, pain (none reported).
+
+**Agreed**
+- **W9 as written**, about 14.8 h. Offered a step back in (the recommendation: Tuesday easy, the gym at
+  2 sets, 13 km, 2:30, Thursday on a green light), as written, or a second recovery week. The HRV
+  guardrail is set aside for W9 only and comes back at the 3 Jan review. The short-night rule stays.
+  - **The one trigger:** the sore throat or cough coming back, or a morning resting HR of 64 or more.
+    That day goes easy or off.
+- **The plan's own start times**, 06:30 and Sunday outdoors at 04:30. Offered Sunday at 08:00 with the
+  rest at 09:30 (the recommendation), or 08:00 again.
+  - **A pass mark:** if three of W9's five morning sessions start within 30 min of plan, 06:30 stays.
+    If not, the times move to when Enri really starts.
+- **An illness rule** in `PLAN.md` (Guardrails), which had none.
+- **Monday's continuous swim is 1,200 m** in W9 and W10, not 1,000.
+- **The next review is on Sunday afternoon,** not at night.
+- **Docs:** `PLAN.md` (the W8 and W9 rows, Where the minutes are, This week, the 4th swim, the
+  Saturday-night reading, the illness rule, the bottle recipe), `ATHLETE.md` (Revive's label, the
+  1,000 m, the illness), `CLAUDE.md` (four bad rows), and `plan/2026-12-28.json`, which passes
+  `training_data.plan`: 13 sessions, 5 key, 14.8 h.
+
+**Pushed** (27 Dec, about 23:40)
+
+| Date | Garmin calendar | Zwift, Custom Workouts |
+|---|---|---|
+| Mon 28 | Strength · Upper A (new weights), Swim · 8×100 + 1,200 continuous (new) | |
+| Tue 29 | Run · Brick 15' jog start (new) | Ride - 3x12' sweet spot (new) |
+| Wed 30 | Strength · Legs (hops, skips, a third split-squat set) | |
+| Thu 31 | Run · 3×8' @ HR 173–180 (new) | |
+| Fri 1 | | Ride - Z2 2:00 (new); Ride - Z2 60' if the lesson is on |
+| Sat 2 | Run · LR 15 km (alert now 160), Strength · Upper B ×2 (new weights) | |
+| Sun 3 | Ride · Long 2:45, 2×10' tempo (new, for the Edge), Run · Brick 15' jog start | Ride - Long 2:45, 2x10' tempo (new, the indoor version) |
+
+- **`Run · 3×8' @ HR 173–180`:** the reps' target is HR 100–181, so the watch only alerts above 181.
+- **`Ride · Long 2:45, 2×10' tempo`:** the tempo steps target 115–135 W on 30-second power, with the aim
+  (122–128 W) in the note. The Z2 steps alert at 152.
+- **`Strength · Legs`:** pogo hops are Garmin's "Plyo" and A-skips its "Walking High Knees"; the notes say
+  which is which.
+- **Read back:** 9 Garmin items for 28 Dec – 3 Jan, once each, no third-party items. Every gym weight
+  arrives in kg in the FIT copy. The three `.zwo` files parse, at 90, 120 and 165 min.
+
+**Next**
+- **Mon 28:** Upper A at 06:30, or after the swim if the night is under 5 h. Weigh in. The swim at 16:30.
+- **Sat 2:** the sweat test, with weights this time.
+- **By Sun 3:** check the Edge shows FTP 160 W.
+- **The aero bars:** nothing new was said. Ring a shop about the stem and round-bar swap (20 Dec entry):
+  they're worth about 11 min, and Build starts on 25 Jan.
+- **The stomach at 96 g/h:** answered on 28 Dec, fine, from memory. The bike's 90 g/h needs no
+  build-up before 25 Jan. Untested: race effort, the heat, and more than a 15 min jog off the bike.
+  From W9, a line in the activity's notes in Garmin Connect; it reaches the raw file as
+  `detail.description`.
+- **W9 review, Sun 3 Jan, in the afternoon:** the agenda in `PLAN.md` This week. Then push W10.
+
+**Sources**
+- [Carnegie Mellon on Prather 2015: sleep and catching a cold](https://www.cmu.edu/news/stories/archives/2015/august/sleep-and-sickness.html)
+- [Page & Diehl 2007: upper respiratory tract infections in athletes](https://pmc.ncbi.nlm.nih.gov/articles/PMC7130474),
+  which cites ACSM guidance. The 2022 IOC consensus on the subject wouldn't load, so it wasn't used.
+- [Nutrients 2014: carbohydrate and stomach trouble during exercise](https://www.mdpi.com/2072-6643/6/10/4191),
+  read as a search summary only
+- [New Year 2027: a public holiday on Friday 1 January](https://hatinh.gov.vn/vi/bai-viet/dip-tet-duong-lich-2027-nghi-ba-ngay)
+
+---
+
 ## 2026-12-21 — A purpose for every session; suggested gym weights; the shoes are fine
 
 **What Enri asked** (right after the W7 review)

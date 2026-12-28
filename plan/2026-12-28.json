@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/plan-week.schema.json",
+  "week_of": "2026-12-28",
+  "label": "W9",
+  "phase": "Base 2",
+  "focus": "Base 2 starts as written: the first sweet spot, the first 3×8 min at threshold, 15 km again, and the first efforts inside a long ride, on the road. The 06:30 mornings are back, with a pass mark: three of the five within 30 min of plan. If the sore throat or cough comes back, or resting HR is 64 or more, that day goes easy or off.",
+  "hours": {
+    "low": 14,
+    "high": 15
+  },
+  "guardrails": {
+    "readiness_floor": 30,
+    "readiness_window": 5,
+    "readiness_hits": 3,
+    "hrv_days": 3,
+    "hrv_strain_days": 7,
+    "short_night_h": 5,
+    "acwr_max": 1.5,
+    "easy_run_share": 0.75,
+    "long_run_growth": 0.1
+  },
+  "sessions": [
+    {
+      "date": "2026-12-28",
+      "slot": "am",
+      "discipline": "strength",
+      "title": "Strength · Upper A",
+      "minutes": 45,
+      "why": "Upper-body strength for the swim pull, the riding position and physique. One step up on every lift, because the weights haven't moved since 7 Dec.",
+      "details": "06:30. 3 sets on the main lifts, 2–3 reps in reserve (dumbbells are per dumbbell): **bench 15 kg each × 8–10 · pulldown 30 × 6–8 · shoulder press 12.5 kg each × 8 · row 17.5 kg each × 8–10 · curl 10 kg each × 10 · overhead triceps 17.5 × 10–12 · Pallof 17.5 × 10 each side · knee raise × 12**. If a lift falls under its range, go back one step. Each is on the watch. **Under 5 h of sleep: easy, 2 sets at last time's weights, or do it after the swim.** Weigh in before breakfast: the last weigh-in was 4 Dec."
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · 8×100 + 1,200 continuous",
+      "minutes": 75,
+      "key": true,
+      "why": "The step from 1,000 m to the 1,500 m milestone on 11 Jan. The 100s come first, to practise holding an even pace.",
+      "details": "25 m pool, 16:30–17:00, 2.5 km. 200 easy, 4×50 drill on 15 s, **8×100 at 2:42** (CSS 2:37 + 5 s) on 20 s rest, 1 min rest, **1,200 m continuous** at about 2:45 per 100 m (33:00): 48 lengths, touch-and-go turns. 100 easy. **The watch buzzes and moves on by itself** at 1,200 m, and at the end of the 200 m warm-up: don't press lap there, or it skips the next step. If you've already pushed off, swim on. On 14 Dec the 100s ran 2:32–2:40: hold them back. **Pace by feel:** read the watch after each 100, then repeat that effort in the 1,200. The first 16 lengths should feel too easy; 11–12 strokes of the watch arm a length. On a wall clock, 8 lengths take 5:30 and 16 take 11:00. **Count by jobs:** in every 100, length 1 is hand entry, 2 breathing, 3 kick and body line, 4 stroke count. Then say the hour: 12 o'clock is 1,200 m. If you lose count, take the lower number; if the buzz and your count disagree, the buzz is right. No paddles tonight. If the cough comes back, stop."
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "pm",
+      "discipline": "bike",
+      "title": "Ride · 3×12' sweet spot",
+      "minutes": 90,
+      "key": true,
+      "why": "Base 2's first sweet spot: 36 min just under threshold, to raise FTP from 160 W before the 19 Jan test.",
+      "details": "Zwift, Custom Workouts: \"Ride - 3x12' sweet spot\", ~19:00. **3×12 min at 144 W** (90 %; the band is 141–149), ERG on, 85–90 rpm, 5 min easy between, then 24 min of Z2 and 3 min easy. Expect HR around 155–163. If the last block climbs past 165, finish it at 141 W. Two fans on high, a bottle an hour. If the sore throat or cough comes back: \"Ride - Z2 60'\" instead."
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "pm",
+      "discipline": "run",
+      "title": "Run · Brick 15' jog start",
+      "minutes": 15,
+      "why": "Running off the bike at a truly easy pace, the T2 skill, now for 15 min instead of 10.",
+      "details": "Straight off the bike. **The first 5 min at 8:30–9:00/km** (the watch alerts outside 8:00–9:30), then easy, aim HR ≤ 155. On 27 Dec the first 5 min went about 8:00/km at HR 148. Walk 30 s if HR passes 160."
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "am",
+      "discipline": "strength",
+      "title": "Strength · Legs",
+      "minutes": 55,
+      "why": "Leg strength and durability for the bike and the run. The weights hold because the last Legs was two weeks ago, and Thursday's run is the next day.",
+      "details": "06:30. 3 sets, 2–3 reps in reserve. New in the warm-up: **pogo hops 3×20 and A-skips 2×20 m**. Then **goblet squat, one 17.5 kg dumbbell × 8 · RDL 15 kg each × 8 · split squat, one 7.5 kg dumbbell in the opposite hand, × 8 per leg, 3 sets now · leg curl 15 × 12 · standing calf raise bodyweight × 12–15 · seated calf raise 30 × 12–15 · Copenhagen 20–30 s each side · cable crunch 25 × 12–15**. Under 5 h of sleep: easy, 2 sets."
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Lesson",
+      "minutes": 90,
+      "why": "Technique with the coach. The stroke is the swim's biggest lever: CSS 2:37 toward 2:15.",
+      "details": "Bring the new paddles and ask the coach if your hand entry is ready for them. If yes, 4×50 m easy in the technique part, and stop at any shoulder pain. Note it on the activity: paddles make the lengths faster."
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "pm",
+      "discipline": "run",
+      "title": "Run · 3×8' @ HR 173–180",
+      "minutes": 55,
+      "key": true,
+      "why": "Threshold work that protects your half-marathon speed while the volume grows. Base 2 adds time at this effort, not pace.",
+      "details": "~18:30, or earlier in the day for New Year's Eve, on the gym treadmill at 1 % or the loop. 15 min easy, **3×8 min at HR 173–180** with 3 min easy jog, 10 min easy. Start at 9.8 km/h (6:07/km); if HR is under 173 at minute 4, add 0.2. HR lags, so expect the range from about minute 3; the watch alerts only above 181. This takes about two thirds of the week's allowance above Z2, so the long run and the bricks stay at HR ≤ 155. Outdoors, if feels-like is over 35 °C, start later and do 2 reps. Treadmill: enter the belt's distance when you save."
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "am",
+      "discipline": "bike",
+      "title": "Ride · Z2 2:00",
+      "minutes": 120,
+      "why": "Easy aerobic volume on the bike, the leg with the most minutes to find, on a holiday that probably has no lesson.",
+      "details": "Zwift: \"Ride - Z2 2:00\", 06:30 or when you wake after New Year's Eve. 109 W (68 %), ERG on, 85–90 rpm, HR ≤ 147. 60 g of carbs an hour is enough. Keep spinning under 80 W until HR is about 120. **If the lesson runs on the holiday, ride \"Ride - Z2 60'\" instead.**"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "pm",
+      "discipline": "swim",
+      "title": "Swim · Lesson",
+      "minutes": 90,
+      "optional": true,
+      "why": "Technique with the coach, if the pool and the lesson are on for the holiday.",
+      "details": "If it's on, the morning ride is 1:00 instead of 2:00. If it's off, there's nothing to make up."
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "am",
+      "discipline": "run",
+      "title": "Run · LR 15 km",
+      "minutes": 120,
+      "distance_km": 15,
+      "key": true,
+      "why": "Aerobic endurance at a calm HR, back to W7's distance, and your first sweat rate, which sizes your race drinking.",
+      "details": "~06:30, treadmill at 1 % or outdoors, a fan on you. **Aim HR 150–155**: start at 7.5 km/h, settle near 7.8, and take 0.3 off the belt at 155. No pick-up at the end. The watch alerts only above 160. Two 710 ml bottles of Revive, each with 25 g of sugar and a pinch of salt: about 60 g of carbs an hour. Drink at a walk every 2.5 km. **Sweat test:** weigh nude before and after, and note every drink. When you save, add a line on how your stomach felt to the activity's notes. Treadmill: press lap at the belt's 15.0 km and enter the belt's distance when you save."
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "pm",
+      "discipline": "strength",
+      "title": "Strength · Upper B ×2",
+      "minutes": 45,
+      "why": "The physique session (chest, back, shoulders, arms), at 2 sets so Saturday stays short before Sunday's 04:30 start.",
+      "details": "Afternoon. 2 sets, 2–3 reps in reserve. One step up on seven lifts (dumbbells are per dumbbell): **incline press 17.5 kg each × 8–10 · close-grip pulldown 30 × 8–10 · fly 25 × 12 · cable row 35 × 10 · lateral raise 5 kg each × 15 (holds) · face pull 15 × 12 · rope pushdown 25 × 10 · EZ curl 12.5 × 10–12 · ab wheel × 10, 3 s out**. If a lift falls under its range, go back one step. Lights-out 21:30."
+    },
+    {
+      "date": "2027-01-03",
+      "slot": "am",
+      "discipline": "bike",
+      "title": "Ride · Long 2:45, 2×10' tempo",
+      "minutes": 165,
+      "key": true,
+      "why": "The first efforts inside a long ride, and the first ride on the road since 17 Nov: hold tempo, eat on the move, then run.",
+      "details": "From 04:30, outdoors on the Edge, on the hoods. 55 min of Z2 (100–115 W, HR ≤ 147), **2×10 min at 122–128 W** with 10 min easy between, then Z2 to 2:42 and 3 min easy. 85–90 rpm. About 79 g of carbs an hour: two 710 ml bottles of Revive with 25 g of sugar each, the bag of gummies, and a 500 ml Revive bought on the way. Check the day before that the Edge shows FTP 160 W. **Under 5 h of sleep, or if you'd rather stay in:** Zwift, \"Ride - Long 2:45, 2x10' tempo\". After a short night, ride it easy and stop at 2:00."
+    },
+    {
+      "date": "2027-01-03",
+      "slot": "am",
+      "discipline": "run",
+      "title": "Run · Brick 15' jog start",
+      "minutes": 15,
+      "why": "Running off a long ride in the morning warmth, as on race day: calm for the first 5 min, then easy.",
+      "details": "Straight off the bike, about 07:20. **The first 5 min at 8:30–9:00/km**, then easy, aim HR ≤ 155. Walk 30 s if HR passes 160. When you save, add a line on how your stomach felt to the activity's notes."
+    }
+  ]
+}
