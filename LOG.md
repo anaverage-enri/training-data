@@ -4,6 +4,138 @@ Newest entries at the top. AGENTS (Claude) appends here at the end of each revie
 
 ---
 
+## 2026-12-29 — The Music Half on 4 April; sub-6:00 at Da Nang; W10–W27 rebuilt
+
+**What Enri said**
+- Signed up for the VPBank Ho Chi Minh City Music Half Marathon 2027: "My must goal for this race is
+  sub 2:00, and even sub 1:50 if possible".
+- "I want to elevate the goal of Ironman Da Nang 2027 to be sub 6", and "I'd rather go for the hard
+  training plan and re-adjust race plan on race date if needed, than down play my goal and under train
+  the whole time".
+- Asked back:
+  - Da Nang leads when the two races pull apart.
+  - The gym: "Keep all and up the running volume as needed, I can manage more training hour per week".
+    Offered to end Upper B on 25 January (the recommendation) or now.
+  - The aero bars: "I'll keep looking for one that works. After the end of Jan if nothing fits, we'll
+    race on the hood". Offered a cockpit swap in January (the recommendation).
+- Sent the organiser's new bike course: "maybe we can benefit from the new course".
+
+**Found**
+- **The half** is on Sunday 4 April at 03:30, not the 3rd, from Lê Duẩn to Công viên Sáng Tạo. Cut-off
+  3:30. It sat on W22's race simulation and third sea trip.
+- **Under 2:00** needs 5:41/km. The Galaxy Run went at 6:06 on 1–1.5 h of sleep, with the last three
+  laps at 5:31, 5:32 and 5:05 on HR 175–178, against 171–177 before.
+- **Under 1:50** needs 5:13/km, which is a 5K in about 23:55 on Daniels' formula. The July 5K, 25:10, is
+  worth about 1:56.
+- **Sub-6:00** projects from today's fitness as 6:57 on the hoods and 6:45 on the bars. It takes all of:
+  the bars, FTP about 190 W, CSS about 2:10, a half of about 1:50 and 7 min of transitions. With all
+  that on the hoods, about 6:10.
+  - The run estimate is the rested half plus about 20 %, the ratio behind the old sub-6:30 line.
+  - 31 % of finishers went under 6:00 in 2022 and 28 % in 2023 (added up from the histograms).
+- **The hours, W5–W7:** gym 9.4, run 8.5, swim 13.0 and bike 14.5, at 15 h a week. The run got the least
+  time and has the most to give on both goals.
+- **The bike looks ahead of its last test.** On the trainer, 128 W ran at HR 158 on 1 Dec and 144 W at
+  HR 159 tonight: about 10 % more power in four weeks.
+- **Sleep, 30 Nov – 22 Dec:** 6.0 h a night, and 12 of 23 nights under 6 h.
+- **The course news is for the 180 km full IRONMAN,** whose new Cửa Đại–Võ Chí Công section is reserved
+  for that distance. Nothing published changes the 70.3. `PLAN.md` described an older 70.3 course (two
+  laps, Son Thuy beach): it's now one 90 km loop from East Sea Park, with a 05:45 start.
+- **Clip-ons:** another search found none made for one-piece bars.
+- **Today and yesterday:**
+  - Mon 28: 8×100 at 2:27–2:42, then **1,200 m continuous in 33:03, 2:45/100**, at RPE 4.
+  - Tue 29: Upper A at 10:36, moved from Monday 06:30. Sweet spot 3×12 min at 143 W, HR 151, 160 and 161
+    (max 169). Brick 15 min: the first 5 min at 7:57/km, then lap HR 156–159.
+
+**Agreed**
+- **The goals set the training; the tests set the race pace.** Enri would adjust on race day. The plan
+  adjusts at the March tests, the half and the 18 April simulation.
+- **From W10** (`PLAN.md`, The week and The season):
+  - Run quality moves to Tuesday and bike quality to Thursday, so the two hard runs are three and a half
+    days apart. Thursday's run off the bike grows to 25–40 min.
+  - Weeks alternate between a bike week and a run week, each with one key run and one key ride.
+  - Running goes from about 22 km a week to about 39, and the peak from 15.5 h to about 17.
+- **The simulation and sea trip 3 move** to 16–18 April, the Hùng Kings weekend. The 1.9 km sea swim goes
+  with them, to Sat 17.
+- **New:** a 5K test on 23 January and 13 March, a pace table for the half (set on 28 March), and
+  checkpoints for sub-6:00.
+- **Tết is rebuilt** with the rest: key sessions on the holidays, Thu 4 and Tue 9 February.
+- **The easy-running guardrail** becomes 60 % in a run week and 80 % in a bike week, so 70 % over a pair.
+  The approved plan said 75 % over a pair. Claude corrected it while writing: the planned pairs come to
+  73–75 %, so it would have fired on the plan itself.
+- **W9 stays as written.** The guardrails are back in force at the 3 January review.
+
+**Docs:** `PLAN.md` (Targets, The season, The week, Sessions by phase, Tests, Guardrails, Heat, Equipment
+and admin, Sources) and `ATHLETE.md` (Goals, Bike). No week file and no push: W10 gets both at the
+review.
+
+**Next**
+- **Enri:**
+  - by 31 January, a clip-on that fits
+  - tell the swim coach the goal, 1.9 km in about 45 min on 9 May, and ask for one paced freestyle set a
+    lesson
+  - keep 16–18 April free for Vũng Tàu, and book early
+- **W9 review, 3 January:** write and push W10 in the new order. Add Monday's phantom drill 50 (3 s) to
+  Known bad rows: 2.5 km in the table, 2.45 km swum.
+- **When they're published:** the half's course map, and the 70.3 athlete guide.
+
+**Sources**
+- [iRace: VPBank Music Half 2027](https://irace.vn/su-kien/ho-chi-minh-city-music-half-marathon/) and
+  [the race's own site](https://vpbankhcmcmusichalfmarathon.com.vn/)
+- [Thể thao & Văn hóa: the full IRONMAN's new course](https://thethaovanhoa.vn/ironman-viet-nam-2027-thay-doi-cung-duong-20261229160700311.htm);
+  Enri pasted the organiser's post and map
+- [iRace: IRONMAN 70.3 Da Nang 2027](https://irace.vn/su-kien/ironman-70-3-da-nang/)
+- [Nymiva: the 70.3 course from the organiser's files](https://nymiva.com/races/im703-danang)
+- [endurance-data: 2022](https://www.endurance-data.com/en/statistics/648-ironman-703-vietnam/) and
+  [2023 finish times](https://www.endurance-data.com/en/statistics/827-ironman-703-vietnam/)
+- Read as search summaries only:
+  [Triathlete's 2026 ranking](https://www.triathlete.com/culture/news/fastest-and-slowest-ironman-703-races-2026),
+  [its 70.3 guide](https://www.triathlete.com/training/triathletes-complete-guide-to-training-for-a-half-iron-70-3-triathlon/),
+  [Racinais 2015 on heat](https://pubmed.ncbi.nlm.nih.gov/26069301/),
+  [April weather in the city](https://www.weatherapi.com/history/april/q/ho-chi-minh-city-2718413) and
+  [Hùng Kings' Day 2027](https://ngaydep.com/gio-to-hung-vuong-nam-2027-la-ngay-nao-am-lich-va-duong-lich-con-bao-ngay.html)
+
+---
+
+## 2026-12-29 — Old workouts cleared from Garmin; six Zwift rides to go
+
+**What Enri asked:** go through the workouts created in Garmin Connect and Zwift, remove the ones the
+plan no longer needs, and say whether that has drawbacks.
+
+**Found**
+- Garmin held 84 workouts and Zwift 11 rides. The plan still needs 17 and 5.
+- **Deleting a workout removes its calendar entries too, past ones included.** Tested with a throwaway
+  workout. The workouts the plan no longer needs have 55 of them, from 2 June to 21 December.
+- **Past activities keep their sets, laps, RPE and scores**, but the workout they followed can't be
+  opened any more.
+- **Garmin refuses to delete Garmin Coach workouts**, although the June plans they belong to no longer
+  exist.
+
+**Agreed**
+- The past calendar entries stay, so only workouts without one are deleted.
+- No regular clean-up: only when Enri asks.
+
+**Done**
+- **Deleted in Garmin, 16:** `Run · 3×2 km @ HMP`, `Strength · B bodyweight`, `Run · LR 18 km
+  rehearsal`, `Ride · Long 2:15 Z2`, `Strength · Routine`, `Run · 10 km @ 175 bpm` and TRIwGPT's ten.
+- **Left in Garmin, 68:** the 17 the plan needs, 40 old ones with past calendar entries, and 11 Garmin
+  Coach ones. The calendar is unchanged.
+- **A copy from before the clean-up** is on Enri's Mac, in
+  `~/Documents/training-backups/2026-12-29-workouts`: all 84 workouts, the calendar and the Zwift rides.
+
+**Next**
+- **Enri, after tonight's ride:** delete six rides inside Zwift (Workouts → Custom Workouts), not from
+  the folder, because users report that Zwift's cloud brings those back:
+  - "Ride - 3x10' tempo + spin-ups", "Ride - 3x12' tempo + spin-ups", "Ride - 3x15' tempo + spin-ups"
+  - "Ride - Long 2:15 Z2", "Ride - Long 2:30 Z2", "Ride - Long 2:45 Z2"
+  - Two that stay look alike: "Ride - 3x12' sweet spot" and "Ride - Long 2:45, 2x10' tempo".
+- **W9 review:** check that Zwift lists only the five that stay: those two, "Ride - Z2 2:00",
+  "Ride - Z2 60'" and "Ride - Long 2:00 Z2".
+
+**Sources**
+- [Zwift forum: deleted custom workouts keep coming back](https://forums.zwift.com/t/deleted-custom-workouts-keep-coming-back/599296)
+
+---
+
 ## 2026-12-28 — New hand paddles; pacing the 1,200 m without the watch
 
 **What Enri asked** (Monday morning, before the W9 swim)
