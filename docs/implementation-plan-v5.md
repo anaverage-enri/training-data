@@ -27,14 +27,22 @@ Every file is given complete. Read the "why", type or paste it, run the check, t
   against done.
 - **Every screen,** in Chrome, in light and dark mode, 500 px wide (Chrome's narrowest window).
 
+**Run again** on 2027-01-01, with the new look (decision 9) and that day's data (309 sessions, 221
+days). Part B was rebuilt from these listings one step at a time, with the type-check or build of each
+step, the 12 tests, and every screen at iPhone size in light and dark. It also fixed five flaws of the
+November version: the *Compute* button on Trends never went away, *Hours per week* was drawn too
+narrow, rides were labelled *Pace*, the spacing was tight, and the Home Screen icon had a white border.
+
 **Not run for real**, and marked where they come up:
 - anything on GitHub: creating `training-hub`, turning Pages on, the Actions deploy
 - the install on your iPhone
 - the service worker offline
 - `bin/sync.sh` committing `plan/`, which is a one-word change
+- loading the nightly job into launchd (A9, added on 2026-12-25)
 
-v4 is fully built; Step A0 moves it to `docs/archive/`. The design and its reasons are in the
-brief: `~/.claude/plans/i-want-to-turn-snoopy-book-of-d25f459c-f84a-4fca-9818-0202c15a867f.md`.
+v4 is built, except its Step 8, the nightly job, which is now Step A9. Step A0 moves v4 to
+`docs/archive/`. The design and its reasons are in the brief:
+`~/.claude/plans/i-want-to-turn-snoopy-book-of-d25f459c-f84a-4fca-9818-0202c15a867f.md`.
 
 ---
 
@@ -67,20 +75,26 @@ and no rebuild when the data changes.
 
 | Screen | Shows |
 |---|---|
-| Today | Readiness on waking; last night's sleep, HRV and resting HR against your baseline; any guardrail that has fired; today's and tomorrow's sessions, and why |
+| Today | Readiness on waking, beside the last 14 mornings; last night's sleep, HRV and resting HR against your baseline; any guardrail that has fired; today's and tomorrow's sessions, and why |
 | Week | Planned against done for each day, hours per sport against the plan, % of run time in Z0–2 |
 | Session | The table row as tiles, time in HR zones, HR, pace or speed and power over time, laps, and the planned session it matched |
 | Trends | 7-day HRV in its band, readiness, sleep, resting HR, hours per week by sport, VO2max, half-marathon prediction, and the aerobic trend at HR 150–155 |
 | Race | Days to Da Nang, and the Targets and Season sections of `PLAN.md` |
 | Coach | `LOG.md` as entries, `PLAN.md`, `ATHLETE.md` |
 
+When it's done, with the data of 31 December:
+
+![The finished screens in dark mode](/docs/images/training-hub-dark.webp)
+
+![The finished screens in light mode](/docs/images/training-hub-light.webp)
+
 ### What changes in this repo
 
 | | |
 |---|---|
-| Add | `schema/plan-week.schema.json`, `src/training_data/plan.py`, `plan/2026-11-23.json`, `.nojekyll`; the `jsonschema` dependency; Pages turned on |
+| Add | `schema/plan-week.schema.json`, `src/training_data/plan.py`, `plan/2026-11-23.json`, `.nojekyll`; the `jsonschema` dependency; Pages turned on; the nightly job (`bin/bootstrap.sh`, and its template in `etc/`) |
 | Change | `config.py` gains two paths, `tables.py` one column, and `sync.sh` commits `plan/` too. `CLAUDE.md` explains week files; `README.md` gets the layout and a **Published** section |
-| Keep | Everything else: fetch, the refresh window, the retries, launchd |
+| Keep | Everything else: fetch, the refresh window, the retries, the 22:30 schedule |
 
 ---
 
@@ -113,9 +127,10 @@ and no rebuild when the data changes.
    - The thresholds come from the week file, so the coach can tune them. `PLAN.md`'s values are
      the fallback.
 6. **Charts.**
-   - Observable Plot, with the colours of the dataviz reference palette.
-   - The palette passed the colour-blind validator in light and dark. The HR-zone ramp failed
-     at six steps, so Z0 is grey and Z1–Z5 are five steps of one blue.
+   - Observable Plot, with the colours of the dataviz reference palette, which passed its
+     colour-blind validator in light and dark.
+   - HR zones go from cool to hot: grey, blue, aqua, yellow, red. Every zone's minutes are also
+     written out, so nothing rests on colour alone.
    - One measure per chart, never two y-axes.
    - Every chart has a crosshair tooltip and a table view.
 7. **Offline.** A service worker caches the data network-first with a 4-second timeout, and
@@ -125,13 +140,27 @@ and no rebuild when the data changes.
    - Hash URLs (`#/week`), because Pages can't send every path to `index.html`.
    - Every screen but Today loads on its first visit, so Plot and the FIT SDK (about 700 kB)
      stay off Today.
+9. **The look,** picked on 31 December from rendered options: frosted cards, colour for names and for
+   verdicts, icons everywhere.
+   - **Colour has two jobs.** A measure's name, icon and chart wear its own colour on every screen:
+     sleep violet, heart rate red, each sport its own. A number is coloured only when it has a verdict:
+     readiness in Garmin's level colours, and Garmin's word for sleep, HRV and training status.
+   - **Light and dark** follow the phone. Every colour is written once, as `light-dark(a, b)`.
+   - **The cards have no blur of their own.** Behind them is a smooth glow, so a blur would change
+     nothing. Only the tab bar has a live one, because the page scrolls under it.
+   - **Icons** are Phosphor's, because the set has swim, bike and run figures. Its Vue package is from
+     April 2024 and works with these versions. They add about 30 kB, compressed, to the first load.
+   - **Readable.** On every screen, in both modes, text was measured against the pixels behind it: at
+     least 4.5:1, or 3:1 for the big numbers.
+   - **Not Liquid Glass.** Safari can't draw its lens effect on a web page yet
+     ([WebKit bug 245510](https://bugs.webkit.org/show_bug.cgi?id=245510)).
 
 ---
 
 ## Part 3 — Part A: `training-data`
 
 Prerequisites: on `main` with a clean tree. Steps A0–A7 are one branch and one PR. A8 is a
-setting on GitHub, after the merge.
+setting on GitHub, after the merge. A9 is a branch and a PR of its own.
 
 **The v4 rule still holds: never `git add -A`.** `raw/` and `tables/` belong to `bin/sync.sh`.
 Stage by path.
@@ -684,6 +713,167 @@ Expect `HTTP/2 200`, then the top of the W4 file. A 404 on the first line a minu
 means the publish hasn't finished. The **Actions** tab shows its progress as
 *pages build and deployment*.
 
+### Step A9 — Install the nightly sync
+
+This is v4's Step 8, which was never applied. `README.md` and `CLAUDE.md` both say launchd syncs
+at 22:30, but until you do this, data is committed only when you run `./bin/sync.sh` yourself.
+Both files are the same as in v4.
+
+**What was run,** on 2026-12-25, in a throwaway copy of the repo with its own remote:
+- **The installer,** with `launchctl` replaced by a stand-in. The job file it wrote passed
+  `plutil -lint`.
+- **The job,** twice, with only the environment launchd gives it. The first run fetched three new
+  FIT files, committed and pushed. The second ended with `· nothing new`. Each took about a minute.
+- **The git commands below,** from the new branch to the first sync after the merge.
+
+Signing in to GitHub without a terminal works too: that was a `git push --dry-run` to the real
+remote. **Not run for real:** loading the job into launchd. The `kickstart` below is that test.
+
+Start on `main`. The sync commits whatever is waiting, so the branch holds only this change:
+
+```bash
+git switch main
+./bin/sync.sh
+git switch -c feat/nightly-sync
+mkdir -p etc
+```
+
+Create `etc/com.enri.garmin-sync.plist.tmpl`. The installer replaces `__REPO__` with this repo's
+path, so the job file it writes is not tracked anywhere:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.enri.garmin-sync</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>__REPO__/bin/sync.sh</string>
+  </array>
+
+  <!-- 22:30 daily: an hour after the latest regular session ends, so one run
+       captures the whole day. If the Mac is asleep, launchd runs it on wake.
+       For a second run, replace this <dict> with an <array> of two <dict>s. -->
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key><integer>22</integer>
+    <key>Minute</key><integer>30</integer>
+  </dict>
+
+  <key>StandardOutPath</key><string>__REPO__/.sync.log</string>
+  <key>StandardErrorPath</key><string>__REPO__/.sync.err</string>
+
+  <key>WorkingDirectory</key><string>__REPO__</string>
+
+  <!-- launchd gives a nearly empty environment. Without this, git and uv
+       aren't found and the job fails with a confusing "command not found". -->
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+  </dict>
+</dict>
+</plist>
+```
+
+Create `bin/bootstrap.sh`, which installs it:
+
+```bash
+#!/usr/bin/env bash
+#
+# One-time setup on a machine: dependencies, Garmin login, and the daily job.
+# Usage: ./bin/bootstrap.sh        (safe to run again — it replaces the agent)
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
+REPO="$(pwd)"
+LABEL="com.enri.garmin-sync"
+PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
+
+command -v uv >/dev/null || { echo "Install uv first: brew install uv"; exit 1; }
+
+echo "→ Installing Python dependencies from the lockfile"
+uv sync --frozen        # --frozen = install exactly what's locked, like npm ci
+
+echo "→ Checking Garmin authentication"
+if [[ ! -f "$HOME/.garminconnect/garmin_tokens.json" ]]; then
+  echo "  No token found. Starting interactive login (expect an MFA prompt)."
+  uv run python bin/login.py
+else
+  echo "  Existing token found."
+fi
+
+echo "→ Installing the launchd agent"
+mkdir -p "$HOME/Library/LaunchAgents"
+# The template holds __REPO__ placeholders; the real plist needs absolute paths.
+sed "s|__REPO__|$REPO|g" "etc/$LABEL.plist.tmpl" > "$PLIST"
+
+# bootstrap/bootout are the modern replacements for load/unload.
+launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
+launchctl bootstrap "gui/$(id -u)" "$PLIST"
+
+echo "✓ Done. Syncing daily at 22:30."
+echo "  Run now:  launchctl kickstart -p gui/$(id -u)/$LABEL"
+```
+
+Install it:
+
+```bash
+chmod +x bin/bootstrap.sh
+./bin/bootstrap.sh
+```
+
+It ends with `✓ Done. Syncing daily at 22:30.` and the command that runs it now. macOS may show a
+notice that a background item was added. Leave it on: switching it off under **System Settings →
+General → Login Items & Extensions** stops the job.
+
+**Check it:**
+
+```bash
+launchctl kickstart -p gui/$(id -u)/com.enri.garmin-sync     # run it now: about a minute
+tail -F .sync.log                                            # Ctrl-C after the last line
+launchctl print gui/$(id -u)/com.enri.garmin-sync | grep "last exit"
+```
+
+On the branch, the log ends with
+`· on 'feat/nightly-sync', not main: data refreshed, commit skipped`. You want
+`last exit code = 0`. If you get anything else, `tail -50 .sync.err` says why.
+
+Commit by path, push, open the PR, merge:
+
+```bash
+git add etc/com.enri.garmin-sync.plist.tmpl bin/bootstrap.sh docs/implementation-plan-v5.md
+git commit -m "feat: nightly sync with launchd"
+git push
+```
+
+After the merge, sync once on `main`. It commits the data and pulls the merge:
+
+```bash
+git switch main
+./bin/sync.sh                      # ends with: ✓ pushed, and today's date
+```
+
+**The next morning,** the newest data commit should be from about 22:31:
+
+```bash
+git log -3 --date=format:'%d %b %H:%M' --format='%ad  %s' -- tables
+```
+
+Worth knowing:
+- **If the Mac is asleep at 22:30,** launchd runs the job when it wakes.
+- **A missed or failed night loses nothing.** Every run fetches the last 14 days again. A failed
+  run shows a notification, and `.sync.err` says why.
+- **On a feature branch at 22:30,** the data is refreshed but not committed. The next run on
+  `main` commits it.
+- **To stop the job,** run `launchctl bootout gui/$(id -u)/com.enri.garmin-sync` and delete
+  `~/Library/LaunchAgents/com.enri.garmin-sync.plist`. If you leave the file there, the job loads
+  again at your next login. `./bin/bootstrap.sh` puts it back.
+
 ---
 
 ## Part 4 — Part B: `training-hub`
@@ -893,9 +1083,11 @@ export interface Activity {
 export interface Day {
   date: string
   sleep_score: N
+  sleep_quality: string | null
   sleep_h: N
   hrv: N
   hrv_7d: N
+  hrv_status: string | null
   hrv_baseline_low: N
   hrv_baseline_high: N
   rhr: N
@@ -1015,6 +1207,8 @@ export const markdown = (name: 'PLAN.md' | 'LOG.md' | 'ATHLETE.md') =>
 `src/data/fit.ts`. Decoding uses the same options as `fit.py`.
 - `bucket` averages the samples by elapsed time, not by position, as `fit.py`'s `stream()` does.
 - `speedAtHr` is `PLAN.md`'s aerobic-trend reading.
+- `zones` holds the watch's HR zone limits, so Session can colour heart rate by zone. Zwift's files have
+  none.
 
 ```ts
 import { Decoder, Stream } from '@garmin/fitsdk'
@@ -1039,6 +1233,7 @@ export interface Lap {
 export interface Fit {
   samples: Sample[]
   laps: Lap[]
+  zones: number[] // the top of HR zones 0 to 4, in bpm; empty when the file has none (Zwift)
 }
 
 /** raw/activities/YYYY/MM/<name>. The folder is the first six digits of the name. */
@@ -1074,7 +1269,8 @@ export function decode(bytes: ArrayBuffer): Fit {
       watts: l.avgPower ?? null,
     }))
     .filter((lap) => lap.min >= 0.1) // a lap under 6 s is the stop button just after an auto-lap
-  return { samples, laps }
+  const zones = messages.timeInZoneMesgs?.[0]?.hrZoneHighBoundary?.slice(0, 5) ?? []
+  return { samples, laps, zones }
 }
 
 /** Not cached in memory: a long ride decodes to tens of thousands of samples. The service worker keeps the bytes. */
@@ -1163,8 +1359,8 @@ export const label = (day: string, options: Intl.DateTimeFormatOptions = { weekd
 export const asDate = (day: string) => new Date(`${day}T00:00:00`)
 ```
 
-`src/lib/sports.ts`: the sport groups from `CLAUDE.md`. The order of `DISCIPLINES` is also the
-colour order.
+`src/lib/sports.ts`: the sport groups from `CLAUDE.md`. The stacked chart on Trends
+follows the order of `DISCIPLINES`.
 
 ```ts
 /** Garmin's sport keys grouped into the plan's disciplines, as CLAUDE.md groups them. */
@@ -1183,7 +1379,7 @@ const BY_SPORT: Record<string, Discipline> = {
 
 export const discipline = (sport: string): Discipline => BY_SPORT[sport] ?? 'other'
 
-/** Fixed order. It is also the chart colour order, --series-1 to --series-5: never reorder it. */
+/** Fixed order. The stacked chart follows it, and look.ts chose the colours for it: never reorder it. */
 export const DISCIPLINES: { key: Discipline; label: string }[] = [
   { key: 'swim', label: 'Swim' },
   { key: 'bike', label: 'Bike' },
@@ -1191,8 +1387,6 @@ export const DISCIPLINES: { key: Discipline; label: string }[] = [
   { key: 'strength', label: 'Strength' },
   { key: 'other', label: 'Other' },
 ]
-
-export const color = (d: Discipline) => `var(--series-${DISCIPLINES.findIndex((x) => x.key === d) + 1})`
 ```
 
 `src/lib/format.ts`:
@@ -1559,6 +1753,7 @@ describe('FIT', () => {
     expect(fit.laps.length).toBeGreaterThanOrEqual(21) // auto-lap every km
     const km = fit.laps.reduce((sum, l) => sum + (l.km ?? 0), 0)
     expect(km).toBeCloseTo(21, 0)
+    expect(fit.zones).toEqual([128, 143, 158, 172, 187]) // the watch's zone limits that day
   })
 
   it('buckets by elapsed time', () => {
@@ -1653,10 +1848,11 @@ it fails then, look at the data before the code.
 
 ### Step B6 — The shell, and Today
 
-First, clear out the scaffold's demo:
+First, clear out the scaffold's demo, and add one more package, the icons:
 
 ```bash
 rm -r src/components/HelloWorld.vue src/assets public/icons.svg public/favicon.svg
+npm install @phosphor-icons/vue        # 2.2.1
 ```
 
 `index.html`. `viewport-fit=cover` lets the app draw under the iPhone's notch and home bar. The
@@ -1678,82 +1874,80 @@ CSS pads by the safe-area insets.
 ```
 
 `src/style.css`, replacing the scaffold's.
-- The colours are the dataviz reference palette, light and dark, both validated.
-- A status colour (good, serious, critical) only ever appears beside a word.
+- Every colour comes twice: a mark for icons, lines and bars (`--blue`), and an ink for words
+  (`--blue-ink`).
+- `--hue` and `--hue-ink` are the colour in force. `look.ts`, further down, sets them on a card, and
+  `.label`, `.tint` and `.verdict` wear them.
+- A status colour only ever appears beside a word.
 
 ```css
-/* Colours are the dataviz reference palette: light, and a dark set stepped for the dark surface. */
+/* light-dark(a, b) is a in light mode and b in dark. The hues are the dataviz reference palette. */
 :root {
   color-scheme: light dark;
-  --page: #f9f9f9;
-  --surface: #ffffff;
-  --text: #191919;
-  --text-2: #666666;
-  --grid: #e7e7e7;
-  --axis: #c2c2c2;
-  --border: rgba(11, 11, 11, 0.1);
-  /* Disciplines in fixed order: swim, bike, run, strength, other (src/lib/sports.ts). */
-  --series-1: #257de0;
-  --series-2: #f47230;
-  --series-3: #00b894;
-  --series-4: #f2a600;
-  --series-5: #ee7fac;
-  /* HR zones: Z0 (below zone 1) neutral grey, Z1-Z5 one hue light to dark; the ink is the text on each. */
-  --zone-0: #c2c2c2;
-  --zone-1: #84b9f3;
-  --zone-2: #519ced;
-  --zone-3: #257de0;
-  --zone-4: #1b64be;
-  --zone-5: #0f4a96;
-  --zone-ink-0: #0b0b0b;
-  --zone-ink-1: #0b0b0b;
-  --zone-ink-2: #0b0b0b;
-  --zone-ink-3: #ffffff;
-  --zone-ink-4: #ffffff;
-  --zone-ink-5: #ffffff;
-  /* Status: only ever with an icon and a word. */
-  --good: #0aac23;
-  --serious: #f18a59;
-  --critical: #dc3c3d;
-  --good-text: #006c10;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page: #0b0b0b;
-    --surface: #191919;
-    --text: #efefef;
-    --text-2: #9c9c9c;
-    --grid: #303030;
-    --axis: #474747;
-    --border: rgba(255, 255, 255, 0.1);
-    --series-1: #338ced;
-    --series-2: #e76624;
-    --series-3: #00a888;
-    --series-4: #d28e05;
-    --series-5: #e24d8b;
-    --zone-0: #474747;
-    --zone-1: #b6d5f8;
-    --zone-2: #84b9f3;
-    --zone-3: #519ced;
-    --zone-4: #2370cd;
-    --zone-5: #1757ac;
-    --zone-ink-0: #ffffff;
-    --zone-ink-3: #0b0b0b;
-    --good-text: #53c556;
-  }
+  --page: light-dark(#e9eef6, #0b0e15);
+  --surface: light-dark(rgba(255, 255, 255, 0.64), rgba(255, 255, 255, 0.075));
+  --raised: light-dark(#ffffff, #1f2530); /* tooltips: solid, so no line shows through */
+  --text: light-dark(#191919, #efefef);
+  --text-2: light-dark(#4a5160, #a9b1c2);
+  --grid: light-dark(rgba(30, 45, 80, 0.13), rgba(255, 255, 255, 0.13));
+  --axis: light-dark(rgba(30, 45, 80, 0.32), rgba(255, 255, 255, 0.3));
+  --border: light-dark(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.12));
+  /* Marks: icons, lines and bars. src/lib/look.ts says which is whose. */
+  --blue: light-dark(#257de0, #338ced);
+  --orange: light-dark(#f47230, #e76624);
+  --aqua: light-dark(#00b894, #00a888);
+  --yellow: light-dark(#f2a600, #d28e05);
+  --pink: light-dark(#ee7fac, #e24d8b);
+  --green: light-dark(#008a17, #0aac23);
+  --violet: light-dark(#6a4ce2, #9887ef);
+  --red: light-dark(#ec4647, #dc3c3d);
+  /* Inks: the same colours for words, dark or light enough to read on a card. */
+  --blue-ink: light-dark(#1b64be, #6db3ff);
+  --orange-ink: light-dark(#a8451b, #ff9a62);
+  --aqua-ink: light-dark(#00705a, #35d6b3);
+  --yellow-ink: light-dark(#7d5600, #ffc53d);
+  --pink-ink: light-dark(#a83265, #ff86b8);
+  --green-ink: light-dark(#006c10, #56d364);
+  --violet-ink: light-dark(#5b3fd0, #b9a8ff);
+  --red-ink: light-dark(#a32022, #ff8481);
+  /* HR zones: grey below zone 2, then cool to hot. */
+  --zone-0: light-dark(#a3a3a3, #646970);
+  --zone-1: light-dark(#7c8ca8, #93a1b8);
+  --zone-2: var(--blue);
+  --zone-3: var(--aqua);
+  --zone-4: var(--yellow);
+  --zone-5: var(--red);
+  /* The colour in force. hue() in look.ts sets both on an element; without it, grey. */
+  --hue: var(--text-2);
+  --hue-ink: var(--text-2);
 }
 
 * {
   box-sizing: border-box;
 }
 
+html {
+  background: var(--page);
+}
+
 body {
   margin: 0;
-  background: var(--page);
   color: var(--text);
   font: 15px/1.45 system-ui, -apple-system, 'Segoe UI', sans-serif;
   -webkit-text-size-adjust: 100%;
+}
+
+/* The glow behind the frosted cards. It stays put while the page scrolls, and fades out under the status bar. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(75% 42% at 8% 7%, color-mix(in oklab, var(--blue) 26%, transparent), transparent 72%),
+    radial-gradient(70% 40% at 100% 34%, color-mix(in oklab, var(--aqua) 26%, transparent), transparent 72%),
+    radial-gradient(80% 42% at 20% 100%, color-mix(in oklab, var(--orange) 26%, transparent), transparent 72%);
+  mask-image: linear-gradient(transparent, #000 70px);
 }
 
 a {
@@ -1762,6 +1956,7 @@ a {
 
 h1 {
   font-size: 1.6rem;
+  line-height: 1.2;
   margin: 0;
 }
 
@@ -1778,7 +1973,7 @@ h3 {
 main {
   max-width: 640px;
   margin: 0 auto;
-  padding: calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 80px);
+  padding: calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 90px);
 }
 
 .muted {
@@ -1787,12 +1982,43 @@ main {
   margin: 0.15rem 0 0;
 }
 
+/* The three ways a colour is worn: an icon beside a word, a word, a big number. */
+.label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.label svg {
+  flex: none;
+  color: var(--hue);
+}
+
+.tint {
+  color: var(--hue-ink);
+}
+
+.verdict {
+  color: color-mix(in oklab, var(--hue), var(--hue-ink)); /* brighter than the ink: big numbers can be */
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px light-dark(rgba(30, 45, 80, 0.07), rgba(0, 0, 0, 0.18));
   padding: 14px 16px;
   margin: 0 0 12px;
+}
+
+a.card {
+  text-decoration: none;
+}
+
+.muted + .card,
+.muted + .tiles,
+p + .prose {
+  margin-top: 8px;
 }
 
 .tiles {
@@ -1812,49 +2038,101 @@ main {
   margin-top: 2px;
 }
 
+.note {
+  white-space: pre-line; /* a \n in a note starts a new line */
+}
+
 .hero {
   font-size: 3.5rem;
   font-weight: 600;
   line-height: 1;
 }
 
+/* The last 14 mornings of readiness, beside today's. */
+.bars {
+  flex: none;
+  text-align: right;
+}
+
+.bars > div {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 58px;
+}
+
+.bars i {
+  width: 8px;
+  border-radius: 3px;
+  background: var(--hue);
+}
+
+/* Grey unless the status has a colour, whatever card it sits on. */
 .pill {
+  --hue: var(--text-2);
+  --hue-ink: var(--text);
   display: inline-flex;
   gap: 4px;
   align-items: center;
   font-size: 0.75rem;
   font-weight: 600;
-  padding: 1px 8px;
+  padding: 2px 9px;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--hue) 16%, transparent);
+  color: var(--hue-ink);
   white-space: nowrap;
 }
 
-.pill::before {
-  content: '';
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--axis);
-}
-
-.pill.good::before {
-  background: var(--good);
-}
-
-.pill.serious::before {
-  background: var(--serious);
-}
-
-.pill.critical::before {
-  background: var(--critical);
+button.pill {
+  border: 0;
+  font-family: inherit;
+  margin-top: 8px;
 }
 
 .row {
   display: flex;
   gap: 8px;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
+}
+
+/* A sport's icon, a title that takes the space, and a status. */
+.head {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.head > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.chip {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: color-mix(in oklab, var(--hue) 17%, transparent);
+  color: var(--hue);
+}
+
+/* A small button that leads to another day or week. */
+.step {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 13px;
+  margin-bottom: 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
 }
 
 .swatch {
@@ -1917,7 +2195,7 @@ details > summary {
 .segmented {
   display: inline-flex;
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 10px;
   overflow: hidden;
   margin-bottom: 12px;
 }
@@ -1963,6 +2241,11 @@ details > summary {
   overflow: visible;
 }
 
+.plot figure {
+  margin: 0; /* Plot wraps a chart with a legend in a figure, which browsers indent by 40px */
+}
+
+/* The one place with a real blur: the page scrolls under it. */
 nav.tabs {
   position: fixed;
   bottom: 0;
@@ -1970,21 +2253,30 @@ nav.tabs {
   right: 0;
   display: flex;
   justify-content: space-around;
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-  padding: 8px 0 calc(env(safe-area-inset-bottom) + 8px);
+  background: light-dark(rgba(248, 250, 253, 0.72), rgba(20, 24, 33, 0.66));
+  backdrop-filter: blur(22px) saturate(180%);
+  border-top: 1px solid var(--grid);
+  padding: 7px 0 calc(env(safe-area-inset-bottom) + 6px);
 }
 
 nav.tabs a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
   text-decoration: none;
   color: var(--text-2);
-  font-size: 0.8rem;
+  font-size: 0.68rem;
   font-weight: 600;
-  padding: 4px 10px;
+  padding: 2px 8px;
 }
 
-nav.tabs a.router-link-active {
+nav.tabs a.on {
   color: var(--text);
+}
+
+nav.tabs a.on svg {
+  color: var(--blue-ink);
 }
 ```
 
@@ -2033,16 +2325,29 @@ export const router = createRouter({
 `src/App.vue`: the screen, with the tab bar under it.
 
 ```vue
+<script setup lang="ts">
+import { PhCalendarDots, PhChartLineUp, PhChatCircleText, PhFlagCheckered, PhSun } from '@phosphor-icons/vue'
+import { useRoute } from 'vue-router'
+
+const tabs = [
+  { to: '/', label: 'Today', icon: PhSun },
+  { to: '/week', label: 'Week', icon: PhCalendarDots },
+  { to: '/trends', label: 'Trends', icon: PhChartLineUp },
+  { to: '/race', label: 'Race', icon: PhFlagCheckered },
+  { to: '/coach', label: 'Coach', icon: PhChatCircleText },
+]
+const route = useRoute()
+const on = (to: string) => (to === '/' ? route.path === '/' : route.path.startsWith(to))
+</script>
+
 <template>
   <main>
     <RouterView />
   </main>
   <nav class="tabs">
-    <RouterLink to="/" exact-active-class="router-link-active">Today</RouterLink>
-    <RouterLink to="/week">Week</RouterLink>
-    <RouterLink to="/trends">Trends</RouterLink>
-    <RouterLink to="/race">Race</RouterLink>
-    <RouterLink to="/coach">Coach</RouterLink>
+    <RouterLink v-for="t in tabs" :key="t.to" :to="t.to" :class="{ on: on(t.to) }">
+      <component :is="t.icon" :size="25" :weight="on(t.to) ? 'fill' : 'regular'" />{{ t.label }}
+    </RouterLink>
   </nav>
 </template>
 ```
@@ -2077,18 +2382,94 @@ export function useAsync<T>(source: () => Promise<T>) {
 }
 ```
 
+`src/lib/look.ts`: the icon and colour of each sport and measure, and the colours of Garmin's verdicts.
+Readiness and HRV status use the colours in Garmin's manuals.
+
+```ts
+import {
+  PhBarbell, PhBatteryHigh, PhBed, PhClock, PhFire, PhFlagCheckered, PhGauge, PhHeart, PhHeartbeat, PhLightning, PhMoonStars,
+  PhPersonSimpleBike, PhPersonSimpleRun, PhPersonSimpleSwim, PhPulse, PhRacquet, PhSmiley, PhThermometerHot, PhTimer, PhTrendUp, PhWind,
+} from '@phosphor-icons/vue'
+import type { Component } from 'vue'
+import type { Discipline } from './sports'
+
+// Icons and colours in one place, so a sport or a measure looks the same on every screen.
+
+/** The colours of style.css. Each has a mark (--blue) and an ink for words (--blue-ink). */
+export type Hue = 'blue' | 'orange' | 'aqua' | 'yellow' | 'pink' | 'green' | 'violet' | 'red'
+
+/** Gives an element, and what is inside it, a colour: :style="hue('red')". */
+export const hue = (h?: Hue) => h && { '--hue': `var(--${h})`, '--hue-ink': `var(--${h}-ink)` }
+
+interface Look {
+  icon: Component
+  hue?: Hue
+}
+
+/** The sports. In the order of DISCIPLINES, neighbours in a stacked bar stay apart for colour-blind eyes. */
+export const SPORT: Record<Discipline | 'rest', Look> = {
+  swim: { icon: PhPersonSimpleSwim, hue: 'blue' },
+  bike: { icon: PhPersonSimpleBike, hue: 'orange' },
+  run: { icon: PhPersonSimpleRun, hue: 'aqua' },
+  strength: { icon: PhBarbell, hue: 'yellow' },
+  other: { icon: PhRacquet, hue: 'pink' },
+  rest: { icon: PhBed },
+}
+
+/** A sport's colour, for meters and charts. */
+export const color = (d: Discipline) => `var(--${SPORT[d].hue})`
+
+/** The measures. Time and pace have no colour of their own: on Session they take the sport's. */
+const measures = {
+  readiness: { icon: PhBatteryHigh, hue: 'green' },
+  sleep: { icon: PhMoonStars, hue: 'violet' },
+  hrv: { icon: PhHeartbeat, hue: 'pink' },
+  hr: { icon: PhHeart, hue: 'red' },
+  status: { icon: PhTrendUp, hue: 'green' },
+  time: { icon: PhTimer },
+  pace: { icon: PhGauge },
+  load: { icon: PhFire, hue: 'orange' },
+  power: { icon: PhLightning, hue: 'violet' },
+  heat: { icon: PhThermometerHot, hue: 'orange' },
+  effort: { icon: PhSmiley, hue: 'pink' },
+  hours: { icon: PhClock, hue: 'blue' },
+  vo2max: { icon: PhWind, hue: 'blue' },
+  half: { icon: PhFlagCheckered, hue: 'aqua' },
+  aerobic: { icon: PhPulse, hue: 'aqua' },
+} satisfies Record<string, Look>
+export type Metric = keyof typeof measures
+export const METRIC: Record<Metric, Look> = measures
+
+/** Garmin's readiness colours, as on the watch. */
+export function level(readiness: number | null): Hue | undefined {
+  if (readiness == null) return undefined
+  return readiness < 25 ? 'red' : readiness < 50 ? 'orange' : readiness < 75 ? 'green' : readiness < 95 ? 'blue' : 'violet'
+}
+
+/** The colour of Garmin's other verdicts: sleep quality, HRV status, training status. No entry, no colour. */
+const VERDICTS: Record<string, Hue> = {
+  EXCELLENT: 'green', GOOD: 'green', FAIR: 'yellow', POOR: 'red',
+  BALANCED: 'green', UNBALANCED: 'orange', LOW: 'red',
+  PRODUCTIVE: 'green', PEAKING: 'green', UNPRODUCTIVE: 'orange', STRAINED: 'orange', OVERREACHING: 'orange',
+}
+export const verdict = (word: string | null): Hue | undefined => VERDICTS[word?.split('_')[0] ?? '']
+```
+
 Four components. `src/components/StatTile.vue`:
 
 ```vue
 <script setup lang="ts">
-defineProps<{ label: string; value: string; note?: string }>()
+import { hue, METRIC, type Hue, type Metric } from '../lib/look'
+
+// The label and icon wear the measure's colour. The number gets one only when it has a verdict.
+defineProps<{ metric: Metric; label: string; value: string; note?: string; verdict?: Hue }>()
 </script>
 
 <template>
-  <div class="card">
-    <div class="muted">{{ label }}</div>
-    <div class="tile-value">{{ value }}</div>
-    <div v-if="note" class="muted">{{ note }}</div>
+  <div class="card" :style="hue(METRIC[metric].hue)">
+    <div class="muted label tint"><component :is="METRIC[metric].icon" :size="18" weight="duotone" />{{ label }}</div>
+    <div class="tile-value" :class="{ verdict }" :style="hue(verdict)">{{ value }}</div>
+    <div v-if="note" class="muted note">{{ note }}</div>
   </div>
 </template>
 ```
@@ -2097,22 +2478,28 @@ defineProps<{ label: string; value: string; note?: string }>()
 
 ```vue
 <script setup lang="ts">
+import { PhCalendarBlank, PhCheckCircle, PhClock, PhCoffee, PhWarningCircle, PhXCircle } from '@phosphor-icons/vue'
+import type { Component } from 'vue'
+import { hue, type Hue } from '../lib/look'
 import type { Status } from '../lib/week'
 
-defineProps<{ status: Status }>()
+type Pill = Status | 'fired' | 'clear' // a session's status, or a guardrail's
+defineProps<{ status: Pill }>()
 
 // A status colour never stands alone: the pill always says the word too.
-const look: Record<Status, [string, string]> = {
-  done: ['good', 'Done'],
-  missed: ['serious', 'Missed'],
-  today: ['', 'Today'],
-  upcoming: ['', 'Planned'],
-  rest: ['', 'Rest'],
+const look: Record<Pill, { word: string; icon: Component; hue?: Hue }> = {
+  done: { word: 'Done', icon: PhCheckCircle, hue: 'green' },
+  missed: { word: 'Missed', icon: PhXCircle, hue: 'orange' },
+  today: { word: 'Today', icon: PhClock },
+  upcoming: { word: 'Planned', icon: PhCalendarBlank },
+  rest: { word: 'Rest', icon: PhCoffee },
+  fired: { word: 'Fired', icon: PhWarningCircle, hue: 'red' },
+  clear: { word: 'Clear', icon: PhCheckCircle, hue: 'green' },
 }
 </script>
 
 <template>
-  <span class="pill" :class="look[status][0]">{{ look[status][1] }}</span>
+  <span class="pill" :style="hue(look[status].hue)"><component :is="look[status].icon" :size="13" weight="fill" />{{ look[status].word }}</span>
 </template>
 ```
 
@@ -2122,6 +2509,7 @@ const look: Record<Status, [string, string]> = {
 <script setup lang="ts">
 import { computed } from 'vue'
 import { hm } from '../lib/format'
+import { hue, SPORT } from '../lib/look'
 import { render } from '../lib/markdown'
 import type { Row } from '../lib/week'
 import StatusPill from './StatusPill.vue'
@@ -2137,12 +2525,15 @@ const when = computed(() =>
 </script>
 
 <template>
-  <div class="card">
-    <div class="row">
-      <h3>{{ s.title }}</h3>
+  <div class="card" :style="hue(SPORT[s.discipline].hue)">
+    <div class="head">
+      <span class="chip"><component :is="SPORT[s.discipline].icon" :size="23" weight="fill" /></span>
+      <div>
+        <h3 class="tint">{{ s.title }}</h3>
+        <p v-if="when" class="muted">{{ when }}</p>
+      </div>
       <StatusPill :status="row.status" />
     </div>
-    <p v-if="when" class="muted">{{ when }}</p>
     <p style="margin: 6px 0 0">{{ s.why }}</p>
     <details v-if="s.details">
       <summary>Details</summary>
@@ -2161,7 +2552,10 @@ const when = computed(() =>
 
 ```vue
 <script setup lang="ts">
+import { PhShieldCheck, PhShieldWarning } from '@phosphor-icons/vue'
 import type { Check } from '../lib/guardrails'
+import { hue } from '../lib/look'
+import StatusPill from './StatusPill.vue'
 
 // The checks from PLAN.md's Guardrails, fired ones first.
 const props = defineProps<{ checks: Check[]; onlyFired?: boolean }>()
@@ -2169,10 +2563,10 @@ const shown = () => [...props.checks].filter((c) => !props.onlyFired || c.fired)
 </script>
 
 <template>
-  <div v-for="c in shown()" :key="c.id" class="card">
+  <div v-for="c in shown()" :key="c.id" class="card" :style="hue(c.fired ? 'red' : 'green')">
     <div class="row">
-      <h3>{{ c.title }}</h3>
-      <span class="pill" :class="c.fired ? 'critical' : 'good'">{{ c.fired ? 'Fired' : 'Clear' }}</span>
+      <h3 class="label"><component :is="c.fired ? PhShieldWarning : PhShieldCheck" :size="18" weight="duotone" />{{ c.title }}</h3>
+      <StatusPill :status="c.fired ? 'fired' : 'clear'" />
     </div>
     <p class="muted">{{ c.detail }}</p>
     <p v-if="c.fired" style="margin: 6px 0 0">{{ c.action }}</p>
@@ -2181,22 +2575,26 @@ const shown = () => [...props.checks].filter((c) => !props.onlyFired || c.fired)
 ```
 
 `src/views/TodayView.vue`.
-- Readiness is the one big number on the screen.
+- Readiness is the one big number on the screen, in its level's colour. The last 14 mornings stand
+  beside it, because the trend says more than one day.
 - "Not synced yet today" shows until a sync brings today's row. Until then, the tiles say which
   day they're from.
 - Tomorrow's sessions come from tomorrow's own week file, because on a Sunday that's next week's.
 
 ```vue
 <script setup lang="ts">
+import { PhBatteryHigh } from '@phosphor-icons/vue'
 import { computed } from 'vue'
 import GuardrailList from '../components/GuardrailList.vue'
 import SessionItem from '../components/SessionItem.vue'
 import StatTile from '../components/StatTile.vue'
+import StatusPill from '../components/StatusPill.vue'
 import { defaultGuardrails, week } from '../data/plan'
 import { activities, days } from '../data/tables'
 import { addDays, label, mondayOf, today } from '../lib/dates'
 import { checks } from '../lib/guardrails'
 import { n0, n1 } from '../lib/format'
+import { hue, level, verdict } from '../lib/look'
 import { useAsync } from '../lib/useAsync'
 import { match } from '../lib/week'
 
@@ -2210,6 +2608,7 @@ const { data, error } = useAsync(async () => {
 
 const last = computed(() => data.value?.days.at(-1))
 const fresh = computed(() => last.value?.date === day) // true once a sync has run today
+const mornings = computed(() => data.value?.days.slice(-14) ?? [])
 
 /** The planned sessions on `date`, from its own week's file: on a Sunday, tomorrow is next week. */
 const sessions = (date: string) => {
@@ -2232,27 +2631,35 @@ const fired = computed(() => all.value.filter((c) => c.fired))
   <p v-if="error" class="card">Couldn't load the data: {{ error }}</p>
 
   <template v-if="data && last">
-    <div class="card" style="margin-top: 12px">
-      <div class="muted">Readiness on waking</div>
-      <template v-if="fresh">
-        <div class="hero">{{ n0(last.readiness) }}</div>
-        <div class="muted">{{ last.readiness_level?.toLowerCase() }}</div>
-      </template>
-      <p v-else class="muted">Not synced yet today. The newest day is {{ label(last.date) }}.</p>
+    <div class="card row" style="margin-top: 12px" :style="fresh && hue(level(last.readiness))">
+      <div>
+        <div class="muted label tint"><PhBatteryHigh :size="18" weight="duotone" />Readiness on waking</div>
+        <template v-if="fresh">
+          <div class="hero verdict">{{ n0(last.readiness) }}</div>
+          <strong class="muted tint">{{ last.readiness_level?.toLowerCase() }}</strong>
+        </template>
+        <p v-else class="muted">Not synced yet today. The newest day is {{ label(last.date) }}.</p>
+      </div>
+      <div class="bars" role="img" :aria-label="`Readiness on the last 14 mornings: ${mornings.map((d) => n0(d.readiness)).join(', ')}`">
+        <div>
+          <i v-for="d in mornings" :key="d.date" :style="[hue(level(d.readiness)), { height: d.readiness == null ? 0 : `max(3px, ${d.readiness}%)` }]" />
+        </div>
+        <p class="muted">last 14 mornings</p>
+      </div>
     </div>
 
     <p v-if="!fresh" class="muted">The tiles below are from {{ label(last.date) }}.</p>
     <div class="tiles">
-      <StatTile label="Sleep" :value="n1(last.sleep_h, ' h')" :note="`score ${n0(last.sleep_score)}`" />
-      <StatTile label="Overnight HRV" :value="n0(last.hrv, ' ms')" :note="`7-day ${n0(last.hrv_7d)} · range ${n0(last.hrv_baseline_low)}–${n0(last.hrv_baseline_high)}`" />
-      <StatTile label="Resting HR" :value="n0(last.rhr, ' bpm')" :note="`7-day ${n0(last.rhr_7d)}`" />
-      <StatTile label="Training status" :value="last.training_status?.split('_')[0].toLowerCase() ?? '–'" :note="`ACWR ${last.acwr ?? '–'}`" />
+      <StatTile metric="sleep" label="Sleep" :value="n1(last.sleep_h, ' h')" :note="`score ${n0(last.sleep_score)}`" :verdict="verdict(last.sleep_quality)" />
+      <StatTile metric="hrv" label="Overnight HRV" :value="n0(last.hrv, ' ms')" :note="`7-day ${n0(last.hrv_7d)}\nrange ${n0(last.hrv_baseline_low)}–${n0(last.hrv_baseline_high)}`" :verdict="verdict(last.hrv_status)" />
+      <StatTile metric="hr" label="Resting HR" :value="n0(last.rhr, ' bpm')" :note="`7-day ${n0(last.rhr_7d)}`" />
+      <StatTile metric="status" label="Training status" :value="last.training_status?.split('_')[0].toLowerCase() ?? '–'" :note="`ACWR ${last.acwr ?? '–'}`" :verdict="verdict(last.training_status)" />
     </div>
 
     <h2>Guardrails</h2>
     <p class="muted">Computed from Garmin's numbers with the thresholds in the week file.</p>
     <GuardrailList v-if="fired.length" :checks="all" only-fired />
-    <div v-else class="card"><span class="pill good">All clear</span></div>
+    <div v-else class="card row">Nothing has fired.<StatusPill status="clear" /></div>
     <details>
       <summary>Every check</summary>
       <GuardrailList :checks="all" />
@@ -2290,19 +2697,23 @@ the coach, not for the code.
 <script setup lang="ts">
 import type { Activity } from '../data/tables'
 import { hm } from '../lib/format'
+import { hue, SPORT } from '../lib/look'
+import { discipline } from '../lib/sports'
 
-defineProps<{ activity: Activity }>()
+const props = defineProps<{ activity: Activity }>()
+const look = SPORT[discipline(props.activity.sport)]
 </script>
 
 <template>
-  <RouterLink :to="`/session/${activity.activity_id}`" class="card" style="display: block; text-decoration: none">
-    <div class="row">
-      <h3>{{ activity.name ?? activity.sport }}</h3>
-      <span class="muted">{{ activity.start }}</span>
+  <RouterLink :to="`/session/${activity.activity_id}`" class="card head" :style="hue(look.hue)">
+    <span class="chip"><component :is="look.icon" :size="23" weight="fill" /></span>
+    <div>
+      <h3 class="tint">{{ activity.name ?? activity.sport }}</h3>
+      <p class="muted">
+        {{ hm(activity.duration_min) }}{{ activity.distance_km ? ` · ${activity.distance_km} km` : '' }}{{ activity.avg_hr ? ` · ${activity.avg_hr} bpm` : '' }}{{ activity.load ? ` · load ${Math.round(activity.load)}` : '' }}
+      </p>
     </div>
-    <p class="muted">
-      {{ hm(activity.duration_min) }}{{ activity.distance_km ? ` · ${activity.distance_km} km` : '' }}{{ activity.avg_hr ? ` · ${activity.avg_hr} bpm` : '' }}{{ activity.load ? ` · load ${Math.round(activity.load)}` : '' }}
-    </p>
+    <span class="muted">{{ activity.start }}</span>
   </RouterLink>
 </template>
 ```
@@ -2313,15 +2724,17 @@ defineProps<{ activity: Activity }>()
 
 ```vue
 <script setup lang="ts">
+import { PhCaretLeft, PhCaretRight } from '@phosphor-icons/vue'
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import ActivityItem from '../components/ActivityItem.vue'
 import SessionItem from '../components/SessionItem.vue'
+import StatusPill from '../components/StatusPill.vue'
 import { defaultGuardrails, week } from '../data/plan'
 import { activities } from '../data/tables'
 import { addDays, label, mondayOf, today, weekDates } from '../lib/dates'
 import { hm } from '../lib/format'
-import { color } from '../lib/sports'
+import { color, hue, SPORT } from '../lib/look'
 import { useAsync } from '../lib/useAsync'
 import { between, easyRunShare, match, totals } from '../lib/week'
 
@@ -2351,8 +2764,8 @@ const meter = (value: number, of: number) => `${Math.min(100, of ? (value / of) 
 
 <template>
   <div class="row">
-    <RouterLink :to="`/week/${addDays(monday, -7)}`" class="muted">← Prev</RouterLink>
-    <RouterLink :to="`/week/${addDays(monday, 7)}`" class="muted">Next →</RouterLink>
+    <RouterLink :to="`/week/${addDays(monday, -7)}`" class="step"><PhCaretLeft :size="15" weight="bold" />Prev</RouterLink>
+    <RouterLink :to="`/week/${addDays(monday, 7)}`" class="step">Next<PhCaretRight :size="15" weight="bold" /></RouterLink>
   </div>
   <h1>{{ data?.week ? `${data.week.label} · ${data.week.phase}` : 'Week' }}</h1>
   <p class="muted">{{ label(monday) }} – {{ label(sunday) }}</p>
@@ -2363,14 +2776,12 @@ const meter = (value: number, of: number) => `${Math.min(100, of ? (value / of) 
     <div class="card">
       <div class="row">
         <h3>Hours</h3>
-        <span>
-          {{ hm(actual) }} done<template v-if="planned"> of {{ hm(planned) }} planned</template>
-          <template v-if="data.week?.hours"> · target {{ data.week.hours.low }}–{{ data.week.hours.high }} h</template>
-        </span>
+        <span>{{ hm(actual) }} done<template v-if="planned"> of {{ hm(planned) }} planned</template></span>
       </div>
+      <p v-if="data.week?.hours" class="muted">Target {{ data.week.hours.low }}–{{ data.week.hours.high }} h</p>
       <template v-for="t in byDiscipline" :key="t.discipline">
-        <div v-if="t.planned || t.done" class="row muted" style="margin-top: 6px">
-          <span><span class="swatch" :style="{ background: color(t.discipline) }" />{{ t.label }}</span>
+        <div v-if="t.planned || t.done" class="row muted" style="margin-top: 6px" :style="hue(SPORT[t.discipline].hue)">
+          <span class="label"><component :is="SPORT[t.discipline].icon" :size="18" weight="fill" />{{ t.label }}</span>
           <span>{{ hm(t.done) }}<template v-if="t.planned"> / {{ hm(t.planned) }}</template></span>
         </div>
         <div v-if="t.planned" class="meter">
@@ -2379,19 +2790,19 @@ const meter = (value: number, of: number) => `${Math.min(100, of ? (value / of) 
       </template>
     </div>
 
-    <div v-if="easy" class="card">
+    <div v-if="easy" class="card" :style="hue(easy.share < target ? 'orange' : 'green')">
       <div class="row">
         <h3>Easy running</h3>
-        <span>{{ Math.round(easy.share * 100) }}% in Z0–2</span>
+        <strong class="tint">{{ Math.round(easy.share * 100) }}% in Z0–2</strong>
       </div>
       <p class="muted">Of {{ hm(easy.minutes) }} run time; at least {{ target * 100 }}% (computed)</p>
-      <div class="meter"><div :style="{ width: meter(easy.share, 1), background: 'var(--series-3)' }" /></div>
+      <div class="meter"><div :style="{ width: meter(easy.share, 1), background: color('run') }" /></div>
     </div>
 
     <p v-if="!data.week" class="card muted">No week file for this week. Showing what was done.</p>
 
     <template v-for="date in weekDates(monday)" :key="date">
-      <h2>{{ label(date) }}<span v-if="date === today()" class="pill" style="margin-left: 8px">Today</span></h2>
+      <h2>{{ label(date) }}<StatusPill v-if="date === today()" status="today" style="margin-left: 8px" /></h2>
       <SessionItem v-for="(row, i) in dayRows(date)" :key="i" :row="row" />
       <ActivityItem v-for="a in dayExtras(date)" :key="a.activity_id" :activity="a" />
       <p v-if="!dayRows(date).length && !dayExtras(date).length" class="muted">Nothing.</p>
@@ -2415,22 +2826,27 @@ Add its route to `src/router.ts`, under Today's:
 
 ### Step B8 — Charts, and Session
 
-`src/lib/charts.ts`: the chrome every chart shares, and the hover layer. The hover layer is a
-crosshair that snaps to the nearest point, a marker, and a tooltip.
+`src/lib/charts.ts`: the chrome every chart shares, and the hover layer.
+- A line is drawn in its card's colour. A chart can pass a `tone` instead, which colours each point by
+  what its value means.
+- The hover layer is a crosshair that snaps to the nearest point, a marker, and a tooltip.
 
 ```ts
 import * as Plot from '@observablehq/plot'
 
 // Shared chart chrome: a transparent background, axes in the secondary ink, hairline gridlines,
-// 2px lines. Every chart sits in a ChartCard, which also gives it a table view.
+// 2px lines. Every chart sits in a ChartCard, which gives it its colour (--hue) and a table view.
 
-export const frame = (width: number, height = 150): Plot.PlotOptions => ({
+const HEIGHT = 150
+const BOTTOM = 24
+
+export const frame = (width: number, height = HEIGHT): Plot.PlotOptions => ({
   width,
   height,
   marginLeft: 36,
   marginRight: 12,
   marginTop: 12,
-  marginBottom: 24,
+  marginBottom: BOTTOM,
   style: { background: 'transparent', color: 'var(--text-2)', fontSize: '11px', fontFamily: 'inherit' },
   x: { label: null },
   y: { label: null, nice: true },
@@ -2438,16 +2854,23 @@ export const frame = (width: number, height = 150): Plot.PlotOptions => ({
 
 export const grid = () => Plot.gridY({ stroke: 'var(--grid)', strokeOpacity: 1 })
 
-/** A 2px line in one colour. */
-export const line = <T>(data: T[], x: (d: T) => unknown, y: (d: T) => unknown, stroke = 'var(--series-1)') =>
-  Plot.lineY(data, { x, y, stroke, strokeWidth: 2, curve: 'monotone-x' })
+/** A soft fill from the line down to the axis. `scale: null` means pixels, so it never stretches the y-axis. */
+export const fill = <T>(data: T[], x: (d: T) => unknown, y: (d: T) => unknown) =>
+  Plot.areaY(data, { x, y1: { value: () => HEIGHT - BOTTOM, scale: null }, y2: y, fill: 'var(--hue)', fillOpacity: 0.13, curve: 'monotone-x' })
+
+/** The card's colour. A chart can pass its own `tone` instead, to show what each value means. */
+const plain = () => 'var(--hue)'
+
+/** A 2px line, each point in its tone. */
+export const line = <T>(data: T[], x: (d: T) => unknown, y: (d: T) => unknown, tone: (d: T) => string = plain) =>
+  Plot.lineY(data, { x, y, z: null, stroke: { value: tone, scale: null }, strokeWidth: 2, strokeLinecap: 'round', curve: 'monotone-x' })
 
 /** The hover layer for a line: a crosshair that snaps to the nearest x, a marker, and a tooltip. */
-export function hover<T>(data: T[], x: (d: T) => unknown, y: (d: T) => unknown, title: (d: T) => string, fill = 'var(--series-1)') {
+export function hover<T>(data: T[], x: (d: T) => unknown, y: (d: T) => unknown, title: (d: T) => string, tone: (d: T) => string = plain) {
   return [
     Plot.ruleX(data, Plot.pointerX({ x, stroke: 'var(--axis)' })),
-    Plot.dot(data, Plot.pointerX({ x, y, r: 4, fill, stroke: 'var(--surface)', strokeWidth: 2 })),
-    Plot.tip(data, Plot.pointerX({ x, y, title, fill: 'var(--surface)', stroke: 'var(--axis)' })),
+    Plot.dot(data, Plot.pointerX({ x, y, r: 4, fill: { value: tone, scale: null }, stroke: 'var(--raised)', strokeWidth: 2 })),
+    Plot.tip(data, Plot.pointerX({ x, y, title, fill: 'var(--raised)', stroke: 'var(--axis)' })),
   ]
 }
 ```
@@ -2473,7 +2896,7 @@ const observer = new ResizeObserver(([entry]) => {
   const next = Math.floor(entry.contentRect.width)
   if (next !== width) {
     width = next
-    draw()
+    requestAnimationFrame(draw) // in the next frame: drawing here would resize what is being observed
   }
 })
 
@@ -2492,8 +2915,11 @@ reachable only by hovering.
 
 ```vue
 <script setup lang="ts" generic="Row">
+import { hue, METRIC, type Metric } from '../lib/look'
+
 // A chart with its title and its table view: every value stays readable without hovering.
 defineProps<{
+  metric: Metric
   title: string
   note?: string
   rows: Row[]
@@ -2502,8 +2928,8 @@ defineProps<{
 </script>
 
 <template>
-  <figure class="card" style="margin-inline: 0">
-    <h3>{{ title }}</h3>
+  <figure class="card" style="margin-inline: 0" :style="hue(METRIC[metric].hue)">
+    <h3 class="label tint"><component :is="METRIC[metric].icon" :size="18" weight="duotone" />{{ title }}</h3>
     <p v-if="note" class="muted">{{ note }}</p>
     <slot />
     <details>
@@ -2550,7 +2976,7 @@ const zones = computed(() => {
 <template>
   <div class="zonebar" role="img" :aria-label="zones.map((z) => `${z.name} ${n1(z.min)} min`).join(', ')">
     <template v-for="z in zones" :key="z.name">
-      <div v-if="z.min > 0" :style="{ flexGrow: z.min, background: `var(--zone-${z.i})`, color: `var(--zone-ink-${z.i})` }" :title="`${z.name}: ${n1(z.min)} min`">
+      <div v-if="z.min > 0" :style="{ flexGrow: z.min, background: `var(--zone-${z.i})`, color: z.i ? '#000' : 'var(--text)' }" :title="`${z.name}: ${n1(z.min)} min`">
         <span v-if="z.share >= 0.12">{{ Math.round(z.share * 100) }}%</span>
       </div>
     </template>
@@ -2589,10 +3015,12 @@ const zones = computed(() => {
 - One small chart per measure, all on the same time axis: never two y-scales on one chart.
 - Water stops would stretch a pace axis to 15:00 /km, so pace frames the middle 96% and clips
   the rest.
+- Heart rate takes each zone's colour, when the file has the zone limits.
 
 ```vue
 <script setup lang="ts">
 import * as Plot from '@observablehq/plot'
+import { PhCaretLeft } from '@phosphor-icons/vue'
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import ChartCard from '../components/ChartCard.vue'
@@ -2602,9 +3030,10 @@ import ZoneBar from '../components/ZoneBar.vue'
 import { bucket, fit, type Point } from '../data/fit'
 import { week } from '../data/plan'
 import { activities } from '../data/tables'
-import { frame, grid, hover, line } from '../lib/charts'
+import { fill, frame, grid, hover, line } from '../lib/charts'
 import { label, mondayOf, today } from '../lib/dates'
 import { feelWord, hm, mss, n0, n1, speed } from '../lib/format'
+import { hue, SPORT, type Metric } from '../lib/look'
 import { render } from '../lib/markdown'
 import { discipline } from '../lib/sports'
 import { useAsync } from '../lib/useAsync'
@@ -2629,19 +3058,23 @@ const minutes = computed(() => (data.value?.file ? bucket(data.value.file.sample
 
 /** One small chart per measure, all on the same time axis: never two scales on one chart. */
 interface Measure {
+  metric: Metric
   title: string
   value: (p: Point) => number | null
   text: (v: number) => string
   reverse?: boolean
+  tone?: (d: { y: number }) => string
 }
+/** Heart rate wears its zone's colour, when the file has the zone limits. */
+const zone = (d: { y: number }) => (data.value?.file?.zones.length ? `var(--zone-${data.value.file.zones.filter((top) => d.y > top).length})` : 'var(--hue)')
 const measures = computed((): Measure[] => {
-  const list: Measure[] = [{ title: 'Heart rate', value: (p) => p.hr, text: (v) => `${Math.round(v)} bpm` }]
+  const list: Measure[] = [{ metric: 'hr', title: 'Heart rate', value: (p) => p.hr, text: (v) => `${Math.round(v)} bpm`, tone: zone }]
   if (kind.value === 'run') {
-    list.push({ title: 'Pace', value: (p) => (p.kmh && p.kmh > 3 ? 60 / p.kmh : null), text: (v) => `${mss(v)} /km`, reverse: true })
+    list.push({ metric: 'pace', title: 'Pace', value: (p) => (p.kmh && p.kmh > 3 ? 60 / p.kmh : null), text: (v) => `${mss(v)} /km`, reverse: true })
   } else if (kind.value === 'bike') {
-    list.push({ title: 'Speed', value: (p) => p.kmh, text: (v) => `${v.toFixed(1)} km/h` })
+    list.push({ metric: 'pace', title: 'Speed', value: (p) => p.kmh, text: (v) => `${v.toFixed(1)} km/h` })
   }
-  list.push({ title: 'Power', value: (p) => p.watts, text: (v) => `${Math.round(v)} W` })
+  list.push({ metric: 'power', title: 'Power', value: (p) => p.watts, text: (v) => `${Math.round(v)} W` })
   return list.filter((m) => points.value.some((p) => m.value(p) != null))
 })
 
@@ -2654,30 +3087,33 @@ const chart = (m: Measure) => (width: number) => {
   const ys = series.map((d) => d.y).sort((p, q) => p - q)
   const domain = m.reverse && ys.length > 50 ? [ys[Math.floor(ys.length * 0.02)], ys[Math.floor(ys.length * 0.98)]] : undefined
   return Plot.plot({
-    ...frame(width, 130),
+    ...frame(width),
     clip: domain !== undefined,
     x: { label: null, tickFormat: (v: number) => hm(v) },
     y: { label: null, nice: true, reverse: m.reverse, domain, tickFormat: m.reverse ? (v: number) => mss(v) : undefined },
-    marks: [grid(), line(series, (d) => d.min, (d) => d.y), ...hover(series, (d) => d.min, (d) => d.y, (d) => `${m.text(d.y)}  ·  ${hm(d.min)}`)],
+    marks: [grid(), fill(series, (d) => d.min, (d) => d.y), line(series, (d) => d.min, (d) => d.y, m.tone), ...hover(series, (d) => d.min, (d) => d.y, (d) => `${m.text(d.y)}  ·  ${hm(d.min)}`, m.tone)],
   })
 }
 </script>
 
 <template>
   <p v-if="error" class="card">{{ error }}</p>
-  <template v-if="a">
-    <RouterLink :to="`/week/${mondayOf(a.date)}`" class="muted">← {{ label(a.date) }}</RouterLink>
-    <h1>{{ a.name ?? a.sport }}</h1>
+  <div v-if="a" :style="hue(SPORT[kind].hue)">
+    <RouterLink :to="`/week/${mondayOf(a.date)}`" class="step"><PhCaretLeft :size="15" weight="bold" />{{ label(a.date) }}</RouterLink>
+    <div class="head">
+      <span class="chip"><component :is="SPORT[kind].icon" :size="23" weight="fill" /></span>
+      <h1>{{ a.name ?? a.sport }}</h1>
+    </div>
     <p class="muted">{{ label(a.date, { weekday: 'long', day: 'numeric', month: 'long' }) }} at {{ a.start }} · {{ a.sport.replaceAll('_', ' ') }}</p>
 
     <div class="tiles" style="margin-top: 12px">
-      <StatTile label="Time" :value="hm(a.duration_min)" :note="a.distance_km ? `${a.distance_km} km` : undefined" />
-      <StatTile v-if="a.speed_kmh" label="Pace" :value="speed(kind, a.speed_kmh)" :note="a.cadence ? `cadence ${a.cadence}` : undefined" />
-      <StatTile label="Heart rate" :value="n0(a.avg_hr, ' bpm')" :note="`max ${n0(a.max_hr)}`" />
-      <StatTile label="Load" :value="n0(a.load)" :note="`TE ${n1(a.te_aerobic)} aerobic · ${n1(a.te_anaerobic)} anaerobic`" />
-      <StatTile v-if="a.avg_power" label="Power" :value="n0(a.avg_power, ' W')" :note="`normalized ${n0(a.norm_power)} W`" />
-      <StatTile v-if="a.weather_feels_c != null" label="Feels like" :value="n0(a.weather_feels_c, ' °C')" />
-      <StatTile v-if="a.rpe != null" label="RPE" :value="`${a.rpe / 10}/10`" :note="a.feel != null ? `felt ${feelWord(a.feel)}` : undefined" />
+      <StatTile metric="time" label="Time" :value="hm(a.duration_min)" :note="a.distance_km ? `${a.distance_km} km` : undefined" />
+      <StatTile v-if="a.speed_kmh" metric="pace" :label="kind === 'bike' ? 'Speed' : 'Pace'" :value="speed(kind, a.speed_kmh)" :note="a.cadence ? `cadence ${a.cadence}` : undefined" />
+      <StatTile metric="hr" label="Heart rate" :value="n0(a.avg_hr, ' bpm')" :note="`max ${n0(a.max_hr)}`" />
+      <StatTile metric="load" label="Load" :value="n0(a.load)" :note="`TE ${n1(a.te_aerobic)} aerobic\n${n1(a.te_anaerobic)} anaerobic`" />
+      <StatTile v-if="a.avg_power" metric="power" label="Power" :value="n0(a.avg_power, ' W')" :note="`normalized ${n0(a.norm_power)} W`" />
+      <StatTile v-if="a.weather_feels_c != null" metric="heat" label="Feels like" :value="n0(a.weather_feels_c, ' °C')" />
+      <StatTile v-if="a.rpe != null" metric="effort" label="RPE" :value="`${a.rpe / 10}/10`" :note="a.feel != null ? `felt ${feelWord(a.feel)}` : undefined" />
     </div>
 
     <div class="card">
@@ -2695,6 +3131,7 @@ const chart = (m: Measure) => (width: number) => {
     <ChartCard
       v-for="m in measures"
       :key="m.title"
+      :metric="m.metric"
       :title="m.title"
       :rows="minutes.filter((p) => m.value(p) != null)"
       :columns="[
@@ -2710,7 +3147,7 @@ const chart = (m: Measure) => (width: number) => {
       <div class="scroll">
         <table>
           <thead>
-            <tr><th>#</th><th>Time</th><th>km</th><th>Pace</th><th>HR</th><th>W</th></tr>
+            <tr><th>#</th><th>Time</th><th>km</th><th>{{ kind === 'bike' ? 'Speed' : 'Pace' }}</th><th>HR</th><th>W</th></tr>
           </thead>
           <tbody>
             <tr v-for="(lap, i) in data.file.laps" :key="i">
@@ -2725,7 +3162,7 @@ const chart = (m: Measure) => (width: number) => {
         </table>
       </div>
     </div>
-  </template>
+  </div>
 </template>
 ```
 
@@ -2747,6 +3184,8 @@ A session on a day with a week file also shows the planned session it matched. T
 
 One range control for every chart, so the numbers on the screen always agree.
 - **Hours per week:** colour follows the sport, never its rank.
+- **Signals:** readiness wears its level's colour, HRV turns orange under its range, and nights under 5 h
+  are red.
 - **Aerobic trend:** this one needs the stream of every long run. The first time, a button reads
   those FIT files; each result is kept in `localStorage` under its file name, and after that the
   chart draws at once.
@@ -2762,9 +3201,10 @@ import PlotChart from '../components/PlotChart.vue'
 import { fit, speedAtHr } from '../data/fit'
 import { activities, days } from '../data/tables'
 import { addDays, asDate, label, mondayOf, today } from '../lib/dates'
-import { frame, grid, hover, line } from '../lib/charts'
+import { fill, frame, grid, hover, line } from '../lib/charts'
 import { clockMinutes, hm, mss, n0, n1 } from '../lib/format'
-import { color, discipline, DISCIPLINES } from '../lib/sports'
+import { color, level } from '../lib/look'
+import { discipline, DISCIPLINES } from '../lib/sports'
 import { useAsync } from '../lib/useAsync'
 
 const { data, error } = useAsync(async () => ({ days: await days(), activities: await activities() }))
@@ -2788,14 +3228,20 @@ const daily = (value: (d: (typeof shownDays.value)[number]) => number | null) =>
   })
 
 type Series = ReturnType<typeof daily>
-const lineChart = (series: Series, text: (y: number) => string, extra: Plot.Markish[] = [], tickFormat?: (y: number) => string) => (width: number) =>
+interface Options {
+  extra?: Plot.Markish[]
+  tickFormat?: (y: number) => string
+  tone?: (d: { y: number }) => string
+}
+const lineChart = (series: Series, text: (y: number) => string, { extra = [], tickFormat, tone }: Options = {}) => (width: number) =>
   Plot.plot({
     ...frame(width),
     y: { label: null, nice: true, tickFormat },
-    marks: [grid(), ...extra, line(series, (d) => d.date, (d) => d.y), ...hover(series, (d) => d.date, (d) => d.y, (d) => `${text(d.y)}  ·  ${label(d.day)}`)],
+    marks: [grid(), fill(series, (d) => d.date, (d) => d.y), ...extra, line(series, (d) => d.date, (d) => d.y, tone), ...hover(series, (d) => d.date, (d) => d.y, (d) => `${text(d.y)}  ·  ${label(d.day)}`, tone)],
   })
 
-// HRV: the 7-day average against Garmin's balanced range, with each night as a grey dot.
+// HRV: the 7-day average against Garmin's balanced range, orange below it, with each night as a grey dot.
+const hrvTone = (d: { y: number; low: number | null }) => (d.low != null && d.y < d.low ? 'var(--orange)' : 'var(--hue)')
 const hrv = computed(() =>
   shownDays.value.flatMap((d) => (d.hrv_7d == null ? [] : [{ day: d.date, date: asDate(d.date), y: d.hrv_7d, night: d.hrv, low: d.hrv_baseline_low, high: d.hrv_baseline_high }])),
 )
@@ -2803,11 +3249,11 @@ const hrvChart = (width: number) =>
   Plot.plot({
     ...frame(width),
     marks: [
-      Plot.areaY(hrv.value, { x: (d) => d.date, y1: (d) => d.low, y2: (d) => d.high, fill: 'var(--series-1)', fillOpacity: 0.1, curve: 'step' }),
+      Plot.areaY(hrv.value, { x: (d) => d.date, y1: (d) => d.low, y2: (d) => d.high, fill: 'var(--hue)', fillOpacity: 0.13, curve: 'step' }),
       grid(),
       Plot.dot(hrv.value, { x: (d) => d.date, y: (d) => d.night, r: 2, fill: 'var(--axis)' }),
-      line(hrv.value, (d) => d.date, (d) => d.y),
-      ...hover(hrv.value, (d) => d.date, (d) => d.y, (d) => `${d.y} ms 7-day  ·  ${d.night ?? '–'} that night  ·  range ${d.low}–${d.high}  ·  ${label(d.day)}`),
+      line(hrv.value, (d) => d.date, (d) => d.y, hrvTone),
+      ...hover(hrv.value, (d) => d.date, (d) => d.y, (d) => `${d.y} ms 7-day  ·  ${d.night ?? '–'} that night  ·  range ${d.low}–${d.high}  ·  ${label(d.day)}`, hrvTone),
     ],
   })
 
@@ -2824,19 +3270,19 @@ const vo2Chart = (width: number) =>
     ...frame(width),
     marks: [
       grid(),
-      line(vo2.value.filter((p) => p.kind === 'Run'), (d) => d.date, (d) => d.y, color('run')),
-      line(vo2.value.filter((p) => p.kind === 'Bike'), (d) => d.date, (d) => d.y, color('bike')),
-      Plot.tip(vo2.value, Plot.pointer({ x: (d) => d.date, y: (d) => d.y, title: (d) => `${d.y.toFixed(1)} ${d.kind}  ·  ${label(d.day)}`, fill: 'var(--surface)', stroke: 'var(--axis)' })),
+      line(vo2.value.filter((p) => p.kind === 'Run'), (d) => d.date, (d) => d.y, () => color('run')),
+      line(vo2.value.filter((p) => p.kind === 'Bike'), (d) => d.date, (d) => d.y, () => color('bike')),
+      Plot.tip(vo2.value, Plot.pointer({ x: (d) => d.date, y: (d) => d.y, title: (d) => `${d.y.toFixed(1)} ${d.kind}  ·  ${label(d.day)}`, fill: 'var(--raised)', stroke: 'var(--axis)' })),
     ],
   })
 
-// Sleep, one column per night, with the short-night line.
+// Sleep, one column per night, with the short-night line. Nights under it are red.
 const sleepChart = (width: number) =>
   Plot.plot({
     ...frame(width),
     marks: [
       grid(),
-      Plot.rectY(sleep.value, { x: (d) => d.date, y: (d) => d.y, interval: 'day', fill: 'var(--series-1)', inset: 0.5, ry2: 2, title: (d) => `${d.y.toFixed(1)} h  ·  ${label(d.day)}`, tip: { fill: 'var(--surface)', stroke: 'var(--axis)' } }),
+      Plot.rectY(sleep.value, { x: (d) => d.date, y: (d) => d.y, interval: 'day', fill: { value: (d) => (d.y < 5 ? 'var(--red)' : 'var(--hue)'), scale: null }, inset: 0.5, ry2: 2, title: (d) => `${d.y.toFixed(1)} h  ·  ${label(d.day)}`, tip: { fill: 'var(--raised)', stroke: 'var(--axis)' } }),
       Plot.ruleY([5], { stroke: 'var(--text-2)' }),
     ],
   })
@@ -2870,7 +3316,7 @@ const weeklyChart = (width: number) =>
         insetTop: 1,
         insetBottom: 1, // a 2px gap between stacked segments
         title: (d) => `${hm(d.hours * 60)} ${d.label}  ·  week of ${label(d.monday)}`,
-        tip: { fill: 'var(--surface)', stroke: 'var(--axis)' },
+        tip: { fill: 'var(--raised)', stroke: 'var(--axis)' },
       }),
     ],
   })
@@ -2879,7 +3325,8 @@ const weeklyChart = (width: number) =>
 // Each FIT file is fetched and decoded once; the result is kept in localStorage under its file name.
 const KEY = 'speed-at-hr-150-155:'
 const longRuns = computed(() => shownActivities.value.filter((a) => a.sport === 'running' && a.duration_min >= 60 && a.fit))
-const missing = computed(() => longRuns.value.filter((a) => localStorage.getItem(KEY + a.fit) === null).length)
+const saved = ref(0) // localStorage isn't reactive: each save bumps this, so `missing` counts again
+const missing = computed(() => (saved.value, longRuns.value.filter((a) => localStorage.getItem(KEY + a.fit) === null).length))
 const aerobic = ref<{ day: string; date: Date; y: number; feels: number | null }[]>([])
 const busy = ref(false)
 
@@ -2891,6 +3338,7 @@ async function computeAerobic() {
     if (localStorage.getItem(KEY + a.fit) === null) {
       kmh = speedAtHr((await fit(a.fit!)).samples)
       localStorage.setItem(KEY + a.fit, JSON.stringify(kmh))
+      saved.value++
     }
     if (kmh) out.push({ day: a.date, date: asDate(a.date), y: 60 / kmh, feels: a.weather_feels_c })
   }
@@ -2906,8 +3354,9 @@ const aerobicChart = (width: number) =>
     y: { label: null, nice: true, reverse: true, tickFormat: (v: number) => mss(v) },
     marks: [
       grid(),
+      fill(aerobic.value, (d) => d.date, (d) => d.y),
       line(aerobic.value, (d) => d.date, (d) => d.y),
-      Plot.dot(aerobic.value, { x: (d) => d.date, y: (d) => d.y, r: 4, fill: 'var(--series-1)', stroke: 'var(--surface)', strokeWidth: 2 }),
+      Plot.dot(aerobic.value, { x: (d) => d.date, y: (d) => d.y, r: 4, fill: 'var(--hue)', stroke: 'var(--raised)', strokeWidth: 2 }),
       ...hover(aerobic.value, (d) => d.date, (d) => d.y, (d) => `${mss(d.y)} /km  ·  feels ${n0(d.feels)} °C  ·  ${label(d.day)}`),
     ],
   })
@@ -2926,26 +3375,26 @@ const dayColumns = (name: string, text: (y: number) => string) => [
   </div>
 
   <template v-if="data">
-    <ChartCard title="HRV" note="7-day average in ms; the band is Garmin's balanced range, the dots single nights." :rows="hrv" :columns="dayColumns('7-day', (y) => `${y} ms`)">
+    <ChartCard metric="hrv" title="HRV" note="7-day average in ms; the band is Garmin's balanced range, the dots single nights." :rows="hrv" :columns="dayColumns('7-day', (y) => `${y} ms`)">
       <PlotChart :render="hrvChart" />
     </ChartCard>
-    <ChartCard title="Readiness on waking" note="The line at 30 is the guardrail floor." :rows="readiness" :columns="dayColumns('Readiness', (y) => `${y}`)">
-      <PlotChart :render="lineChart(readiness, (y) => `${y}`, [Plot.ruleY([30], { stroke: 'var(--text-2)' })])" />
+    <ChartCard metric="readiness" title="Readiness on waking" note="In Garmin's level colours; the line at 30 is the guardrail floor." :rows="readiness" :columns="dayColumns('Readiness', (y) => `${y}`)">
+      <PlotChart :render="lineChart(readiness, (y) => `${y}`, { extra: [Plot.ruleY([30], { stroke: 'var(--text-2)' })], tone: (d) => `var(--${level(d.y)})` })" />
     </ChartCard>
-    <ChartCard title="Sleep" note="Hours per night; the line at 5 h is a short night." :rows="sleep" :columns="dayColumns('Sleep', (y) => `${y.toFixed(1)} h`)">
+    <ChartCard metric="sleep" title="Sleep" note="Hours per night; under 5 h is a short night." :rows="sleep" :columns="dayColumns('Sleep', (y) => `${y.toFixed(1)} h`)">
       <PlotChart :render="sleepChart" />
     </ChartCard>
-    <ChartCard title="Resting heart rate" note="Beats per minute." :rows="rhr" :columns="dayColumns('Resting HR', (y) => `${y} bpm`)">
+    <ChartCard metric="hr" title="Resting heart rate" note="Beats per minute." :rows="rhr" :columns="dayColumns('Resting HR', (y) => `${y} bpm`)">
       <PlotChart :render="lineChart(rhr, (y) => `${y} bpm`)" />
     </ChartCard>
-    <ChartCard title="Hours per week" :rows="weekly" :columns="[
+    <ChartCard metric="hours" title="Hours per week" :rows="weekly" :columns="[
       { label: 'Week of', value: (d) => label(d.monday) },
       { label: 'Discipline', value: (d) => d.label },
       { label: 'Hours', value: (d) => hm(d.hours * 60) },
     ]">
       <PlotChart :render="weeklyChart" />
     </ChartCard>
-    <ChartCard title="VO2max" :rows="vo2" :columns="[
+    <ChartCard metric="vo2max" title="VO2max" :rows="vo2" :columns="[
       { label: 'Day', value: (d) => label(d.day) },
       { label: 'Sport', value: (d) => d.kind },
       { label: 'VO2max', value: (d) => n1(d.y) },
@@ -2956,10 +3405,10 @@ const dayColumns = (name: string, text: (y: number) => string) => [
       </p>
       <PlotChart :render="vo2Chart" />
     </ChartCard>
-    <ChartCard title="Half marathon prediction" note="Garmin's estimate, h:mm." :rows="halfMarathon" :columns="dayColumns('Prediction', (y) => hm(y))">
-      <PlotChart :render="lineChart(halfMarathon, (y) => hm(y), [], (y) => hm(y))" />
+    <ChartCard metric="half" title="Half marathon prediction" note="Garmin's estimate, h:mm." :rows="halfMarathon" :columns="dayColumns('Prediction', (y) => hm(y))">
+      <PlotChart :render="lineChart(halfMarathon, (y) => hm(y), { tickFormat: (y) => hm(y) })" />
     </ChartCard>
-    <ChartCard title="Aerobic trend" note="Pace at HR 150–155 in the first 30 min of each outdoor run of an hour or more (computed). Read it against feels-like." :rows="aerobic" :columns="[
+    <ChartCard metric="aerobic" title="Aerobic trend" note="Pace at HR 150–155 in the first 30 min of each outdoor run of an hour or more (computed). Read it against feels-like." :rows="aerobic" :columns="[
       { label: 'Day', value: (d) => label(d.day) },
       { label: 'Pace', value: (d) => `${mss(d.y)} /km` },
       { label: 'Feels like', value: (d) => n0(d.feels, ' °C') },
@@ -2979,8 +3428,8 @@ Add its route:
 ```
 
 **Check it:** open `#/trends`. Eight charts on the 12-week range. On 2026-11-28 the aerobic
-trend's button read *Compute: reads 12 FIT files once*. Afterwards, the 27 Sep 18 km run sits at
-7:26 /km.
+trend's button read *Compute: reads 12 FIT files once*. Afterwards the button is gone, and the
+27 Sep 18 km run sits at 7:26 /km.
 
 ### Step B10 — Race and Coach
 
@@ -3104,7 +3553,16 @@ and Android want is generated from it at build time.
 import { defineConfig, minimal2023Preset } from '@vite-pwa/assets-generator/config'
 
 // Every icon size iOS and Android want, generated from one SVG at build time.
-export default defineConfig({ preset: minimal2023Preset, images: ['public/icon.svg'] })
+// Phones cut their own corners, so these two fill the square with the icon's dark, not the preset's white border.
+const fill = { padding: 0, resizeOptions: { background: '#191919' } }
+export default defineConfig({
+  preset: {
+    ...minimal2023Preset,
+    apple: { ...minimal2023Preset.apple, ...fill },
+    maskable: { ...minimal2023Preset.maskable, ...fill },
+  },
+  images: ['public/icon.svg'],
+})
 ```
 
 `vite.config.ts`, the whole file again. It is B2's, plus the import and the `VitePWA` block.
@@ -3155,8 +3613,8 @@ export default defineConfig({
         name: 'Training Hub',
         short_name: 'Training',
         description: 'Plan, recovery and sessions, from training-data.',
-        theme_color: '#191919',
-        background_color: '#0b0b0b',
+        theme_color: '#0b0e15',
+        background_color: '#0b0e15',
         display: 'standalone',
       },
       workbox: {
@@ -3180,7 +3638,8 @@ export default defineConfig({
 })
 ```
 
-`index.html`: a theme colour per mode, for the status bar.
+`index.html`: a theme colour per mode, for the status bar. They are the two values of `--page`, so the
+bar and the page read as one.
 
 ```html
 <!doctype html>
@@ -3188,8 +3647,8 @@ export default defineConfig({
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#f9f9f9" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#e9eef6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0e15" media="(prefers-color-scheme: dark)" />
     <title>Training Hub</title>
   </head>
   <body>
@@ -3281,8 +3740,10 @@ npm run preview   # the built app, service worker included
   shows.
 - Numbers the app computes itself are labelled as computed: guardrails, planned vs done,
   weekly totals, zone shares, the aerobic trend. Everything else is Garmin's own.
-- The colours are the dataviz reference palette in `src/style.css`. Disciplines keep a fixed
-  order (`src/lib/sports.ts`), which is also their colour order.
+- Colours live in `src/style.css`, and `src/lib/look.ts` gives each sport and measure its icon and
+  colour. Names, icons and charts wear their measure's colour; a number is coloured only when it has a
+  verdict.
+- Every screen works in light and dark. Check both before calling a change done.
 - Every chart sits in a `ChartCard`, so it has a table view.
 - The user types the code in from a plan doc (`docs/implementation-plan-vN.md`); write the doc,
   not `src/`, unless asked.
@@ -3379,6 +3840,7 @@ git push -u origin main
 2. Tap **Share → Add to Home Screen**. On iOS 26 it opens as a web app by default.
 3. Open it from the icon. It runs full screen, without Safari's bars.
 4. Turn on airplane mode and reopen it. The last data is still there.
+5. Switch the phone between light and dark. The app follows.
 
 ---
 
@@ -3394,6 +3856,7 @@ git push -u origin main
 | The guardrails match `LOG.md` | `checks(…, '2026-11-24')`, which a test pins | HRV under the floor 4 days running, readiness under 30 on 4 of 5 mornings |
 | Install and offline | B13 | opens from the icon; airplane mode shows the last data |
 | Fresh data, no deploy | after the next sync push, reopen Today | the new day within about 10 minutes (Pages caches files for 10) |
+| The nightly job runs | `git log -1 --format=%cd -- tables`, the morning after A9 | last night, about 22:31 |
 
 ---
 
@@ -3406,6 +3869,8 @@ git push -u origin main
   morning run does it for you.
 - **W5 is the next week file.** From Monday, Today and Week show no plan until it exists. The new
   section in `CLAUDE.md` asks Claude to write it at tomorrow's review.
+- **Zwift rides have a heart-rate line in one colour.** Their files carry no zone limits. Every other
+  sport's files do.
 - **Pool swims have no pace chart.** Their records carry no speed. The laps table has each
   interval's pace per 100 m.
 - **Sports Garmin adds later fall into Other.** For example, if a ride ever records as
