@@ -26,7 +26,7 @@
     },
     {
       "changeState": "UNCHANGED",
-      "lactateThresholdHeartRateUsed": 189,
+      "lactateThresholdHeartRateUsed": 186,
       "maxHeartRateUsed": 200,
       "restingHeartRateUsed": 53,
       "restingHrAutoUpdateUsed": true,
@@ -41,16 +41,16 @@
     {
       "changeState": "UNCHANGED",
       "lactateThresholdHeartRateUsed": 163,
-      "maxHeartRateUsed": 188,
+      "maxHeartRateUsed": 190,
       "restingHeartRateUsed": 53,
       "restingHrAutoUpdateUsed": true,
       "sport": "CYCLING",
       "trainingMethod": "HR_RESERVE",
-      "zone1Floor": 122,
-      "zone2Floor": 134,
-      "zone3Floor": 148,
-      "zone4Floor": 161,
-      "zone5Floor": 175
+      "zone1Floor": 123,
+      "zone2Floor": 135,
+      "zone3Floor": 149,
+      "zone4Floor": 163,
+      "zone5Floor": 176
     },
     {
       "changeState": "UNCHANGED",
@@ -69,25 +69,25 @@
   ],
   "lactate_threshold": {
     "power": {
-      "calendarDate": "2026-12-15T20:41:44.0",
-      "ftpCreateTime": "2026-12-15T20:41:44.0",
-      "functionalThresholdPower": 263,
+      "calendarDate": "2026-12-31T19:06:46.0",
+      "ftpCreateTime": "2026-12-31T19:06:46.0",
+      "functionalThresholdPower": 261,
       "isStale": false,
       "origin": "power",
-      "powerToWeight": 4.2973856209150325,
+      "powerToWeight": 4.264705882352941,
       "sport": "RUNNING",
       "userProfilePk": 146756319,
       "weight": 61.2,
       "weightCreateTime": "2026-12-04T08:59:36.0"
     },
     "speed_and_heart_rate": {
-      "calendarDate": "2026-12-24T18:30:25.491",
-      "heartRate": 189,
+      "calendarDate": "2026-12-31T19:07:47.373",
+      "heartRate": 186,
       "heartRateCycling": 163,
-      "sequence": 1798111825540,
-      "speed": 0.29999916,
+      "sequence": 1798718867400,
+      "speed": 0.29722139,
       "userProfilePK": 146756319,
-      "version": 1798111825540
+      "version": 1798718867400
     }
   },
   "personal_records": [
@@ -367,14 +367,14 @@
       "activityType": null,
       "id": 2938770805,
       "poolLengthUnit": null,
-      "prStartTimeGmt": 1798563600000,
-      "prStartTimeGmtFormatted": "2026-12-29T17:00:00.0",
-      "prStartTimeLocal": 1798588800000,
-      "prStartTimeLocalFormatted": "2026-12-30T00:00:00.0",
+      "prStartTimeGmt": 1798650000000,
+      "prStartTimeGmtFormatted": "2026-12-30T17:00:00.0",
+      "prStartTimeLocal": 1798675200000,
+      "prStartTimeLocalFormatted": "2026-12-31T00:00:00.0",
       "prTypeLabelKey": null,
       "status": "ACCEPTED",
       "typeId": 16,
-      "value": 37.0
+      "value": 38.0
     },
     {
       "actStartDateTimeInGMTFormatted": "2026-12-30T10:34:18.0",
@@ -518,14 +518,14 @@
       "zone7Floor": 144.0
     },
     {
-      "functionalThresholdPower": 263.0,
+      "functionalThresholdPower": 261.0,
       "sport": "RUNNING",
       "userLocalTime": null,
-      "zone1Floor": 170.0,
-      "zone2Floor": 210.0,
-      "zone3Floor": 237.0,
-      "zone4Floor": 263.0,
-      "zone5Floor": 301.0,
+      "zone1Floor": 169.0,
+      "zone2Floor": 208.0,
+      "zone3Floor": 235.0,
+      "zone4Floor": 261.0,
+      "zone5Floor": 299.0,
       "zone6Floor": 0.0,
       "zone7Floor": 0.0
     },
